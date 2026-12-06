@@ -49,7 +49,7 @@ function buildPages(): { pages: PageDef[]; chapter: Record<number, number> } {
             <div key={s.label}><b>{s.value.toLocaleString("en-IN")}{s.suffix}</b><span>{s.label}</span></div>
           ))}
         </div>
-        <Foot no={no} label="SDG · Sustainable Development Goals · SRIHER 2025–26" />
+        <Foot no={no} label="SDG · SRIHER Impact Report 2025–26" />
       </div>
     ),
   });
@@ -109,7 +109,7 @@ function buildPages(): { pages: PageDef[]; chapter: Record<number, number> } {
                 <a key={e.code + e.url} href={e.url} target="_blank" rel="noopener noreferrer">Evidence {e.code} ↗</a>
               ))}
             </div>
-            <Foot no={no} label={`SDG · Sustainable Development Goal ${g.n} – ${g.name}`} />
+            <Foot no={no} label={`SDG ${g.n} · ${g.name}`} />
           </div>
         ),
       });
@@ -133,7 +133,7 @@ function buildPages(): { pages: PageDef[]; chapter: Record<number, number> } {
             </li>
           ))}
         </ol>
-        <Foot no={no} label="SDG · Sustainable Development Goals · SRIHER 2025–26" />
+        <Foot no={no} label="SDG · SRIHER Impact Report 2025–26" />
       </div>
     ),
   };
