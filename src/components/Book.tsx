@@ -49,7 +49,7 @@ function buildPages(): { pages: PageDef[]; chapter: Record<number, number> } {
             <div key={s.label}><b>{s.value.toLocaleString("en-IN")}{s.suffix}</b><span>{s.label}</span></div>
           ))}
         </div>
-        <span className="pno">{no}</span>
+        <Foot no={no} label="SDG · Sustainable Development Goals · SRIHER 2025–26" />
       </div>
     ),
   });
@@ -109,7 +109,7 @@ function buildPages(): { pages: PageDef[]; chapter: Record<number, number> } {
                 <a key={e.code + e.url} href={e.url} target="_blank" rel="noopener noreferrer">Evidence {e.code} ↗</a>
               ))}
             </div>
-            <span className="pno">{no}</span>
+            <Foot no={no} label={`SDG · Sustainable Development Goal ${g.n} – ${g.name}`} />
           </div>
         ),
       });
@@ -133,7 +133,7 @@ function buildPages(): { pages: PageDef[]; chapter: Record<number, number> } {
             </li>
           ))}
         </ol>
-        <span className="pno">{no}</span>
+        <Foot no={no} label="SDG · Sustainable Development Goals · SRIHER 2025–26" />
       </div>
     ),
   };
@@ -339,6 +339,17 @@ export default function Book({ startGoal, onClose }: { startGoal?: number; onClo
           <span>{pages.length}</span>
         </label>
       </div>
+    </div>
+  );
+}
+
+function Foot({ no, label }: { no: number; label: string }) {
+  return (
+    <div className="pg-foot">
+      <Image className="pf-logo" src="/img/sriher-emblem.png" alt="" width={110} height={65} />
+      <span className="pf-line" />
+      <span className="pf-txt">{label}</span>
+      <span className="pf-no">{no}</span>
     </div>
   );
 }

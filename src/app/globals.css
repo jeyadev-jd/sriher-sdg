@@ -842,3 +842,22 @@ main img:not([src*="sdg-"]):not([src*="logo"]):not([src*="/icons/"]) {
   main img { transition: none !important; }
   .rv img { opacity: 1 !important; transform: none !important; filter: none !important; }
 }
+/* ───── Book: branded page footer + tinted paper ───── */
+.pg:not(.pg-cover):not(.pg-div):not(.pg-back) { background: linear-gradient(#fff8f6, #fdf1ee); }
+.pg::after { display: none !important; }
+.pg .pno { display: none; }
+.pg-foot { position: absolute; left: 0; right: 0; bottom: 3.2%; height: 7%; display: flex; align-items: center; gap: .9em; padding: 0 5%; font-size: .6em; }
+.pg-foot .pf-logo { height: 100%; width: auto; flex: none; order: 3; }
+.pg-foot .pf-line { flex: 1; height: 1.5px; background: #d1262c; order: 2; }
+.pg-foot .pf-txt { order: 1; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; color: #2b2f36; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 62%; }
+.pg-foot .pf-no { position: absolute; bottom: -1.6em; right: 5%; color: #9aa4ae; font-weight: 700; }
+/* left-hand pages mirror: logo at outer left, text by the spine */
+.bk-face.back .pg-foot { flex-direction: row; }
+.bk-face.back .pg-foot .pf-logo { order: 1; }
+.bk-face.back .pg-foot .pf-line { order: 2; }
+.bk-face.back .pg-foot .pf-txt { order: 3; }
+.bk-face.back .pg-foot .pf-no { right: auto; left: 5%; }
+/* red outer edge */
+.bk-face.front .pg:not(.pg-cover)::before { content: ""; position: absolute; top: 0; bottom: 0; right: 0; width: 6px; background: #d1262c; }
+.bk-face.back .pg:not(.pg-cover)::before { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 6px; background: #d1262c; }
+.pg.pg-div::before, .pg.pg-back::before { display: none; }
