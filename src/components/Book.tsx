@@ -111,7 +111,7 @@ export function buildPages(): { pages: PageDef[]; chapter: Record<number, number
             )}
             <span className="eb">SDG {g.n} · {String(i + 1).padStart(2, "0")}</span>
             <h3>{s.title}</h3>
-            <p>{s.brief}</p>
+            <p className={s.brief.length > 420 ? "long" : s.brief.length > 330 ? "mid" : undefined}>{s.brief}</p>
             <div className="codes">
               {s.evidence.map((e) => (
                 <a key={e.code + e.url} href={e.url} target="_blank" rel="noopener noreferrer">Evidence {e.code} ↗</a>
