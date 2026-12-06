@@ -536,7 +536,7 @@
    "name": "Gender Equality",
    "color": "#FF3A21",
    "icon": "/img/icons/sdg05.webp",
-   "intro": "Under SDG 5 (Gender Equality), SRIHER works to remove systemic barriers to gender equality: it tracks women's applications, access and graduation, builds women's leadership through mentoring, prevents discrimination and gender-based violence, and supports women and families with maternity, paternity leave and childcare policies.",
+   "intro": "Under SDG 5 (Gender Equality), SRIHER works to remove systemic barriers to gender equality: it tracks women's applications, access and graduation, builds women's leadership through mentoring, prevents discrimination and sexual harassment, and supports women and families with maternity, paternity leave and childcare policies.",
    "featured": true,
    "sections": [
     {
@@ -636,7 +636,7 @@
     },
     {
      "title": "Non-discrimination & anti-harassment policy",
-     "brief": "SDG 5.1 removing systemic barriers: non-discrimination and prevention of gender-based violence and harassment: Policy STU2504, the Internal Complaints Committee and the Equal Opportunity Cell protect women and transgender people and those who report discrimination.",
+     "brief": "SDG 5.1 removing systemic barriers: non-discrimination and prevention of sexual harassment: Policy STU2504, the Internal Complaints Committee and the Equal Opportunity Cell protect women and transgender people and those who report discrimination.",
      "photos": [
       {
        "src": "/img/photos/5-3-x0.webp",
@@ -787,7 +787,7 @@
    "name": "Clean Water and Sanitation",
    "color": "#26BDE2",
    "icon": "/img/icons/sdg06.webp",
-   "intro": "Under SDG 6 (Clean Water and Sanitation), SRIHER practises sustainable management of water on its 149.48-acre campus, measuring water consumption, treating all wastewater, recycling more than half its water with zero liquid discharge, harvesting rainwater and providing free drinking water, and builds water security and water resilience by restoring the lakes around Chennai with local communities.",
+   "intro": "Under SDG 6 (Clean Water and Sanitation), SRIHER practises sustainable management of water on its 149.48-acre campus, measuring water consumption, treating all wastewater, recycling more than half its water, harvesting rainwater and providing free drinking water, and builds water security and water resilience by restoring the lakes around Chennai with local communities.",
    "featured": true,
    "sections": [
     {
@@ -863,8 +863,8 @@
      "orig_brief": "A 3,000 KLD Combined Effluent Treatment Plant treats all sewage and hospital effluent; treated water meets TNPCB standards (BOD ≤ 10, COD ≤ 50, TSS ≤ 20 mg/L)."
     },
     {
-     "title": "Water recycling & zero liquid discharge",
-     "brief": "SDG 6.3 water efficiency through treated-water reuse with zero liquid discharge: 2,280.5 KLD (53.4% of demand) is recycled, 838.39 KLD for toilet flushing, 300 KLD for HVAC and 1,142.11 KLD for the green belt, with zero external discharge.",
+     "title": "Water recycling & treated-water reuse",
+     "brief": "SDG 6.3 water efficiency through treated-water reuse: 2,280.5 KLD (53.4% of demand) is recycled, 838.39 KLD for toilet flushing, 300 KLD for HVAC and 1,142.11 KLD for the green belt, with zero external discharge.",
      "photos": [
       {
        "src": "/img/photos/6-2-x0.webp",
