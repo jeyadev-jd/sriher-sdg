@@ -1,0 +1,20 @@
+import { NextResponse } from "next/server";
+import type { NextRequest } from "next/server";
+
+const GOALS = new Set(["3", "4", "5", "6", "13", "17"]);
+
+/** Real 404 status for unknown pages; /sdg6 and /SDG-6 style links redirect to /sdg-6. */
+export function proxy(req: NextRequest) {
+  const path = req.nextUrl.pathname;
+  if (["/", "/about", "/impact", "/evidence", "/campus", "/learning", "/recognition", "/stories"].includes(path)) return NextResponse.next();
+  const m = path.match(/^\/sdg-?(\d+)\/?$/i);
+  if (m && GOALS.has(m[1])) {
+    const canonical = `/sdg-${m[1]}`;
+    return path === canonical ? NextResponse.next() : NextResponse.redirect(new URL(canonical, req.url), 308);
+  }
+  return NextResponse.rewrite(new URL("/_not-found", req.url), { status: 404 });
+}
+
+export const config = {
+  matcher: ["/((?!_next/|img/|favicon|robots.txt|sitemap.xml|llms.txt|llms-full.txt|ai/|manifest.webmanifest|opengraph-image|sdg-data.json).*)"],
+};

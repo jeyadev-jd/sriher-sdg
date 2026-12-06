@@ -1,0 +1,170 @@
+import type { Metadata } from "next";
+import { goals, keywords, site, slugOf, tagline, type Goal } from "@/data/site";
+import { extraKeywords, targets } from "@/data/targets";
+import stories from "@/data/stories.json";
+
+export const BASE = process.env.SITE_URL ?? "https://sdg.sriramachandra.edu";
+export const ORG = "Sri Ramachandra Institute of Higher Education and Research";
+export const MAIN = "https://sriramachandra.edu";
+
+/** Search terms people use for university SDG work, in addition to per-goal vocabularies. */
+export const coreKeywords = [
+  "SRIHER SDG", "SRIHER sustainability", "Sri Ramachandra SDG", "Sri Ramachandra sustainability report",
+  "Sustainable Development Goals university India", "SDG university Chennai", "THE Impact Rankings SRIHER",
+  "Times Higher Education Impact Rankings", "UN SDGs higher education", "university sustainability report 2025-26",
+  "SDG 3 good health", "SDG 4 quality education", "SDG 5 gender equality", "SDG 6 clean water and sanitation",
+  "SDG 13 climate action", "SDG 17 partnerships for the goals", "green campus Chennai", "UI GreenMetric",
+  "deemed university Porur", "NAAC A++ university Chennai",
+  "Sustainable Development Goals", "SDGs", "UN SDG", "2030 Agenda", "SDG report", "SDG impact report",
+  "sustainability in higher education", "university social responsibility", "ESG university", "SDG mapping",
+  "SDG keywords", "THE Impact Rankings India", "QS sustainability ranking", "green university India",
+  "best university for sustainability Chennai", "Tamil Nadu university SDG", "medical university sustainability",
+];
+
+/** Every search term for a goal: core vocabulary, THE metric names, long-tail terms and UN target names. */
+export const goalKeywords = (n: number) => [
+  `SDG ${n}`, `SDG${n}`, `Goal ${n}`, `Sustainable Development Goal ${n}`, `SRIHER SDG ${n}`,
+  ...keywords[n], ...extraKeywords[n], ...targets[n].map(([t, l]) => `SDG target ${t} ${l.toLowerCase()}`),
+];
+
+type PageSeo = { path: string; title: string; description: string; image?: string; keywords?: string[] };
+
+/** One place that builds canonical, Open Graph, Twitter and keyword metadata for a page. */
+export function pageMeta({ path, title, description, image = "/img/photos/campus-aerial.webp", keywords: kw = [] }: PageSeo): Metadata {
+  const url = `${BASE}${path}`;
+  return {
+    title,
+    description,
+    keywords: [...kw, ...coreKeywords],
+    alternates: { canonical: url },
+    openGraph: {
+      type: "website", url, siteName: "SRIHER SDG Impact", locale: "en_IN",
+      title: `${title} | SRIHER SDG`, description,
+      images: [{ url: image, width: 1200, height: 675, alt: title }],
+    },
+    twitter: { card: "summary_large_image", title: `${title} | SRIHER SDG`, description, images: [image] },
+  };
+}
+
+export const orgLd = {
+  "@type": "CollegeOrUniversity",
+  "@id": `${MAIN}/#org`,
+  name: ORG,
+  alternateName: ["SRIHER", "Sri Ramachandra University", "Sri Ramachandra"],
+  url: MAIN,
+  logo: `${BASE}/img/sriher-logo-color.png`,
+  address: { "@type": "PostalAddress", streetAddress: "No.1, Ramachandra Nagar", addressLocality: "Porur, Chennai", addressRegion: "Tamil Nadu", postalCode: "600116", addressCountry: "IN" },
+  sameAs: [MAIN, "https://www.instagram.com/sriher.official/"],
+};
+
+export function websiteLd() {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      orgLd,
+      {
+        "@type": "WebSite", "@id": `${BASE}/#site`, url: BASE, name: "SRIHER SDG Impact",
+        description: `How ${ORG} works on SDG 3, 4, 5, 6, 13 and 17 — verified activity and evidence for ${site.period}.`,
+        publisher: { "@id": `${MAIN}/#org` }, inLanguage: "en-IN",
+        about: goals.map((g) => ({ "@type": "Thing", name: `SDG ${g.n}: ${g.name}` })),
+      },
+    ],
+  };
+}
+
+export function crumbs(items: [string, string][]) {
+  return {
+    "@type": "BreadcrumbList",
+    itemListElement: items.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: `${BASE}${path}` })),
+  };
+}
+
+/** Question-and-answer pairs built from verified highlights: good for rich results and for AI answer engines. */
+export function goalFaq(g: Goal) {
+  const qa: [string, string][] = [
+    [`What is SRIHER doing for SDG ${g.n} (${g.name})?`, g.intro],
+    ...g.sections.map((s) => [`${s.title}: what has SRIHER done?`, s.brief] as [string, string]),
+    [`Where is the evidence for SRIHER's SDG ${g.n} work?`, `${g.reports.length} evidence documents for SDG ${g.n} are listed at ${BASE}/${slugOf(g.n)}, covering ${site.period}.`],
+  ];
+  return { "@type": "FAQPage", mainEntity: qa.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) };
+}
+
+export function goalLd(g: Goal) {
+  const url = `${BASE}/${slugOf(g.n)}`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage", "@id": url, url, name: `SDG ${g.n}: ${g.name} at SRIHER`,
+        description: g.intro, inLanguage: "en-IN", isPartOf: { "@id": `${BASE}/#site` },
+        about: { "@type": "Thing", name: `Sustainable Development Goal ${g.n}: ${g.name}`, description: tagline[g.n] },
+        keywords: goalKeywords(g.n).join(", "), temporalCoverage: "2025-07/2026-06",
+        publisher: { "@id": `${MAIN}/#org` },
+        mentions: targets[g.n].map(([t, l]) => ({ "@type": "Thing", name: `SDG target ${t}: ${l}` })),
+        hasPart: g.sections.map((s, i) => ({ "@type": "CreativeWork", name: s.title, abstract: s.brief, url: `${url}#h-${i}`, citation: s.evidence.map((e) => e.url) })),
+      },
+      crumbs([["Home", "/"], [`SDG ${g.n}`, `/${slugOf(g.n)}`]]),
+      goalFaq(g),
+    ],
+  };
+}
+
+
+/** Generic page graph: WebPage + breadcrumb, optionally with an ItemList of highlights. */
+export function pageLd(o: { path: string; name: string; description: string; type?: string; items?: { name: string; description?: string; url?: string; image?: string }[] }) {
+  const url = `${BASE}${o.path}`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": o.type ?? "WebPage", "@id": url, url, name: o.name, description: o.description, inLanguage: "en-IN",
+        isPartOf: { "@id": `${BASE}/#site` }, publisher: { "@id": `${MAIN}/#org` }, temporalCoverage: "2025-07/2026-06",
+        about: goals.map((g) => ({ "@type": "Thing", name: `SDG ${g.n}: ${g.name}` })),
+        ...(o.items ? { mainEntity: { "@type": "ItemList", numberOfItems: o.items.length, itemListElement: o.items.map((it, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "CreativeWork", ...it, ...(it.image ? { image: `${BASE}${it.image}` } : {}) } })) } } : {}),
+      },
+      crumbs([["Home", "/"], [o.name, o.path]]),
+    ],
+  };
+}
+
+export function storiesLd() {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage", "@id": `${BASE}/stories`, url: `${BASE}/stories`, name: "SDG stories & news from SRIHER", isPartOf: { "@id": `${BASE}/#site` },
+        mainEntity: {
+          "@type": "ItemList",
+          itemListElement: stories.map((s, i) => ({
+            "@type": "ListItem", position: i + 1,
+            item: {
+              "@type": "NewsArticle", headline: s.title, url: s.url, image: `${BASE}${s.img}`,
+              about: { "@type": "Thing", name: `SDG ${s.goal}` }, keywords: [`SDG ${s.goal}`, s.tag, "SRIHER"].join(", "),
+              publisher: { "@id": `${MAIN}/#org` }, author: { "@id": `${MAIN}/#org` },
+            },
+          })),
+        },
+      },
+      crumbs([["Home", "/"], ["Stories", "/stories"]]),
+    ],
+  };
+}
+
+export function evidenceLd() {
+  const docs = goals.flatMap((g) => g.reports.map((r) => ({ g: g.n, ...r })));
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Dataset", "@id": `${BASE}/evidence`, url: `${BASE}/evidence`,
+        name: `SRIHER SDG evidence documents, ${site.period}`,
+        description: `${docs.length} evidence documents for SDG 3, 4, 5, 6, 13 and 17, as submitted to the Times Higher Education Impact Rankings.`,
+        creator: { "@id": `${MAIN}/#org` }, temporalCoverage: "2025-07/2026-06", isAccessibleForFree: true,
+        keywords: ["SDG evidence", "THE Impact Rankings", ...goals.map((g) => `SDG ${g.n}`)],
+        distribution: [{ "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${BASE}/sdg-data.json` }],
+        hasPart: docs.map((d) => ({ "@type": "DigitalDocument", name: `SDG ${d.g} · ${d.code} ${d.title}`, url: d.url, encodingFormat: "application/pdf" })),
+      },
+      crumbs([["Home", "/"], ["Evidence", "/evidence"]]),
+    ],
+  };
+}

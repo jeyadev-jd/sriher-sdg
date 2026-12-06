@@ -1,0 +1,145 @@
+"use client";
+
+import Image from "next/image";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
+import type { CSSProperties } from "react";
+import { goals, shortName, slugOf, tagline } from "@/data/site";
+
+const links = [
+  { href: "/campus", label: "Campus" },
+  { href: "/learning", label: "Learning" },
+  { href: "/impact", label: "Impact" },
+];
+const more = [
+  { href: "/stories", label: "Stories", d: "News of SDG action at SRIHER" },
+  { href: "/about", label: "About", d: "Our approach and how we report" },
+  { href: "/recognition", label: "Recognition & partners", d: "Accreditations, awards, MoUs" },
+  { href: "/evidence", label: "Evidence & reports", d: "All evidence files, searchable" },
+];
+const all = [...links, ...more];
+
+export const openBook = () => window.dispatchEvent(new Event("open-book"));
+
+export default function Header() {
+  const path = usePathname();
+  const [solid, setSolid] = useState(false);
+  const [hide, setHide] = useState(false);
+  const [open, setOpen] = useState(false);
+  const [mega, setMega] = useState(false);
+  const bar = useRef<HTMLDivElement>(null);
+  const t = useRef<number>(0);
+
+  useEffect(() => {
+    setOpen(false);
+    setMega(false);
+  }, [path]);
+
+  useEffect(() => {
+    let last = window.scrollY;
+    let raf = 0;
+    const onScroll = () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        const y = window.scrollY;
+        setSolid(y > 40);
+        if (y > 400 && y > last + 4) setHide(true);
+        if (y < last - 4) setHide(false);
+        last = y;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        if (bar.current) bar.current.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
+      });
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  const onDark = !solid && !open && !mega && (path === "/" || path.startsWith("/sdg-") || all.some((l) => l.href === path));
+  const enter = () => { clearTimeout(t.current); setMega(true); };
+  const leave = () => { t.current = window.setTimeout(() => setMega(false), 160); };
+  const goalActive = path.startsWith("/sdg-");
+
+  return (
+    <>
+      <div className="progress" ref={bar} aria-hidden />
+      <header className={`hdr ${onDark ? "dark" : "light"}`}>
+        <div className="wrap hdr-bar">
+          <div className="hdr-brand">
+            <a href="https://sriramachandra.edu/" aria-label="Sri Ramachandra main website">
+            <Image src={onDark ? "/img/sriher-logo-white-v2.png" : "/img/sriher-logo-color.png"} alt="Sri Ramachandra Institute of Higher Education and Research" width={593} height={95} priority />
+            </a>
+            <Link href="/" className="hdr-tag" aria-label="SDG Impact home">SDG<br />Impact</Link>
+          </div>
+
+          <nav className="hdr-nav" aria-label="Main">
+            <Link href="/" aria-current={path === "/" ? "page" : undefined}>Home</Link>
+            <div className="hdr-dd" onMouseEnter={enter} onMouseLeave={leave}>
+              <button aria-expanded={mega} aria-haspopup="true" onClick={() => setMega((m) => !m)} className={goalActive ? "active" : ""}>
+                Our Goals <i className={`chev ${mega ? "up" : ""}`} />
+              </button>
+            </div>
+            {links.map((l) => (
+              <Link key={l.href} href={l.href} aria-current={path === l.href ? "page" : undefined}>{l.label}</Link>
+            ))}
+            <div className="hdr-more hdr-dd">
+              <button aria-haspopup="true" className={more.some((m) => m.href === path) ? "active" : ""}>More <i className="chev" /></button>
+              <div className="hdr-more-menu">
+                {more.map((m) => <Link key={m.href} href={m.href}>{m.label}<small>{m.d}</small></Link>)}
+              </div>
+            </div>
+          </nav>
+
+          <div className="hdr-cta">
+            <button className="hdr-book" onClick={openBook}>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M2 4h6a4 4 0 014 4v12a3 3 0 00-3-3H2zM22 4h-6a4 4 0 00-4 4v12a3 3 0 013-3h7z" /></svg>
+              Report Book
+            </button>
+            <a className="hdr-contact" href="https://sriramachandra.edu/">Main site ↗</a>
+            <button className="menu-btn" aria-label="Menu" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
+              <div><span /><span /><span /></div>
+            </button>
+          </div>
+        </div>
+
+        <div className={`mega ${mega ? "open" : ""}`} onMouseEnter={enter} onMouseLeave={leave} inert={!mega}>
+          <div className="wrap mega-in">
+            <div className="mega-intro">
+              <span className="eyebrow">Six goals · 2025–26</span>
+              <p>SRIHER reports on six UN Sustainable Development Goals, with verified activity and {goals.reduce((n, g) => n + g.reports.length, 0)} evidence documents.</p>
+              <Link href="/evidence" className="btn btn-navy">All evidence <span className="arrow">→</span></Link>
+            </div>
+            <div className="mega-grid">
+              {goals.map((g) => (
+                <Link key={g.n} href={`/${slugOf(g.n)}`} className="mega-item" style={{ "--g": g.color } as CSSProperties}>
+                  <Image src={g.icon} alt="" width={52} height={52} />
+                  <span>
+                    <b>SDG {g.n} · {g.name}</b>
+                    <small>{tagline[g.n]}</small>
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <nav className={`drawer ${open ? "open" : ""}`} aria-label="Mobile" inert={!open}>
+        <Link href="/">Home</Link>
+        <span className="drawer-label">Our goals</span>
+        <div className="drawer-goals">
+          {goals.map((g) => (
+            <Link key={g.n} href={`/${slugOf(g.n)}`} style={{ "--g": g.color } as CSSProperties}>
+              <Image src={g.icon} alt="" width={40} height={40} />
+              <span>SDG {g.n}<small>{shortName[g.n]}</small></span>
+            </Link>
+          ))}
+        </div>
+        {all.map((l) => <Link key={l.href} href={l.href}>{l.label}</Link>)}
+        <a href="https://sriramachandra.edu/">Main website: sriramachandra.edu ↗</a>
+        <button className="btn btn-red" onClick={() => { setOpen(false); openBook(); }} style={{ justifyContent: "center", marginTop: ".5rem" }}>Open the Report Book</button>
+      </nav>
+    </>
+  );
+}
