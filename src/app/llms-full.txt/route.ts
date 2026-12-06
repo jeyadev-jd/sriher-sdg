@@ -7,7 +7,7 @@ import { BASE, ORG } from "@/lib/seo";
 /** Every verified highlight, figure and evidence link as clean Markdown, so AI answers can quote and cite it. */
 export function GET() {
   const parts = [
-    `# ${ORG} — Sustainable Development Goals report, ${site.period}`,
+    `# ${ORG}, Sustainable Development Goals report, ${site.period}`,
     `Source: ${BASE} · Main website: https://sriramachandra.edu`,
     site.about.join("\n\n"),
     `## Key figures\n${site.stats.map((s) => `- ${s.value.toLocaleString("en-IN")}${s.suffix} ${s.label.toLowerCase()}`).join("\n")}`,

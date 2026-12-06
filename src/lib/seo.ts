@@ -64,7 +64,7 @@ export function websiteLd() {
       orgLd,
       {
         "@type": "WebSite", "@id": `${BASE}/#site`, url: BASE, name: "SRIHER SDG Impact",
-        description: `How ${ORG} works on SDG 3, 4, 5, 6, 13 and 17 — verified activity and evidence for ${site.period}.`,
+        description: `How ${ORG} works on SDG 3, 4, 5, 6, 13 and 17, verified activity and evidence for ${site.period}.`,
         publisher: { "@id": `${MAIN}/#org` }, inLanguage: "en-IN",
         about: goals.map((g) => ({ "@type": "Thing", name: `SDG ${g.n}: ${g.name}` })),
       },
