@@ -25,7 +25,7 @@ export function buildPages(): { pages: PageDef[]; chapter: Record<number, number
           <Image className="cv-logo" src="/img/sriher-logo-hd.png" alt="Sri Ramachandra Institute of Higher Education and Research" width={1582} height={181} />
           <span className="cv-kicker">Sustainable Development Goals</span>
           <h1>Impact <em>Report</em></h1>
-          <p>Verified activity across six goals · {site.period}</p>
+          <p>Verified activity across seven goals · {site.period}</p>
           <div className="cv-goals">
             {goals.map((g) => (
               <span key={g.n} style={{ color: g.color }}>
@@ -84,34 +84,49 @@ export function buildPages(): { pages: PageDef[]; chapter: Record<number, number
       ),
     });
     g.sections.forEach((s, i) => {
+      const no2 = String(i + 1).padStart(2, "0");
+      const size = s.brief.length > 1050 ? "xl" : s.brief.length > 800 ? "long" : s.brief.length > 520 ? "mid" : undefined;
+      // Spread: photos on one page, full text and evidence on the facing page.
+      if (s.photos[0]) {
+        pages.push({
+          key: `s-${g.n}-${i}-ph`,
+          goal: g.n,
+          color: g.color,
+          render: (no) => (
+            <div className="pg pg-photos">
+              <span className="eb">SDG {g.n} · {no2}</span>
+              <div className="ph big">
+                <Image src={s.photos[0].src} alt={s.photos[0].label} fill sizes="(max-width: 700px) 90vw, 40vw" />
+                <small>{s.photos[0].label}</small>
+              </div>
+              {s.photos.length > 1 && (
+                <div className="ph-grid">
+                  {s.photos.slice(1, 7).map((p) => (
+                    <div key={p.src}><Image src={p.src} alt={p.label} fill sizes="14vw" /></div>
+                  ))}
+                </div>
+              )}
+              {s.photos.length > 7 && <p className="ph-more">+{s.photos.length - 7} more photos on the website</p>}
+              <Foot no={no} label={`SDG ${g.n} · ${g.name}`} />
+            </div>
+          ),
+        });
+      }
       pages.push({
         key: `s-${g.n}-${i}`,
         goal: g.n,
         color: g.color,
         render: (no) => (
-          <div className="pg">
+          <div className="pg pg-text">
             {!s.photos[0] && (
               <div className="ph-none">
                 <Image src={g.icon} alt="" width={70} height={70} />
-                <b>{String(i + 1).padStart(2, "0")}</b>
+                <b>{no2}</b>
               </div>
             )}
-            {s.photos[0] && (
-              <div className="ph">
-                <Image src={s.photos[0].src} alt={s.photos[0].label} fill sizes="(max-width: 700px) 90vw, 40vw" />
-                <small>{s.photos[0].label}</small>
-              </div>
-            )}
-            {s.photos.length > 1 && (
-              <div className="strip">
-                {s.photos.slice(1, 4).map((p) => (
-                  <div key={p.src}><Image src={p.src} alt={p.label} fill sizes="12vw" /></div>
-                ))}
-              </div>
-            )}
-            <span className="eb">SDG {g.n} · {String(i + 1).padStart(2, "0")}</span>
+            <span className="eb">SDG {g.n} · Highlight {no2}</span>
             <h3>{s.title}</h3>
-            <p className={s.brief.length > 420 ? "long" : s.brief.length > 330 ? "mid" : undefined}>{s.brief}</p>
+            <p className={size}>{s.brief}</p>
             <div className="codes">
               {s.evidence.map((e) => (
                 <a key={e.code + e.url} href={e.url} target="_blank" rel="noopener noreferrer">Evidence {e.code} ↗</a>
@@ -129,7 +144,7 @@ export function buildPages(): { pages: PageDef[]; chapter: Record<number, number
     render: (no, go) => (
       <div className="pg pg-toc">
         <span className="eb">Contents</span>
-        <h2>Six goals, one campus.</h2>
+        <h2>Seven goals, one campus.</h2>
         <ol>
           {goals.map((g) => (
             <li key={g.n}>
@@ -216,7 +231,7 @@ export default function Book({ startGoal, onClose }: { startGoal?: number; onClo
       const t = Math.max(0, Math.min(maxFlip, target));
       if (t === flipped) return;
       setTurning(t > flipped ? flipped : t);
-      window.setTimeout(() => setTurning(null), 1000);
+      window.setTimeout(() => setTurning(null), 900);
       setFlipped(t);
     },
     [maxFlip, flipped],
@@ -370,3 +385,4 @@ function Ico({ d }: { d: string }) {
     </svg>
   );
 }
+

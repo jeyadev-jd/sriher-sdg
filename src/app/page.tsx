@@ -10,15 +10,19 @@ import KeywordTabs from "@/components/KeywordTabs";
 import { goals, heroSlides, keywords, pillars, shortName, site, slugOf, goalHero } from "@/data/site";
 
 export const metadata: Metadata = {
-  ...pageMeta({ path: "/", title: "SRIHER SDG Impact Report 2025–26", description: "How Sri Ramachandra Institute of Higher Education and Research (SRIHER), Chennai, works on SDG 3, 4, 5, 6, 13 and 17, verified activity, photographs and evidence for July 2025 – June 2026." }),
+  ...pageMeta({ path: "/", title: "SRIHER SDG Impact Report 2025–26", description: "How Sri Ramachandra Institute of Higher Education and Research (SRIHER), Chennai, works on SDG 3, 4, 5, 6, 9, 13 and 17, verified activity, photographs and evidence for July 2025 – June 2026." }),
   title: { absolute: "SRIHER SDG Impact Report 2025–26 | Sustainable Development Goals" },
 };
 
 export default function Home() {
   const stories = [
     { g: 3, s: 1 },
+    { g: 4, s: 3 },
+    { g: 5, s: 2 },
     { g: 6, s: 0 },
+    { g: 9, s: 0 },
     { g: 13, s: 0 },
+    { g: 17, s: 1 },
   ]
     .map(({ g, s }) => ({ goal: goals.find((x) => x.n === g)!, sec: goals.find((x) => x.n === g)!.sections[s] }))
     .filter((x) => x.sec);
@@ -35,7 +39,7 @@ export default function Home() {
               <span style={{ color: "var(--sun)" }}>Action</span> for the planet.
             </h1>
             <p>
-              How Sri Ramachandra turns six UN Sustainable Development Goals: SDG 3, 4, 5, 6, 13 and 17, into everyday work:
+              How Sri Ramachandra turns seven UN Sustainable Development Goals: SDG 3, 4, 5, 6, 9, 13 and 17, into everyday work:
               in its hospital, its classrooms, its villages and its 149-acre green campus.
             </p>
             <div className="ctas">
@@ -96,7 +100,7 @@ export default function Home() {
       <section className="section" id="goals">
         <div className="wrap">
           <div className="sec-head">
-            <span className="eyebrow rv">Our six goals</span>
+            <span className="eyebrow rv">Our seven goals</span>
             <h2 className="h-lg rv">Six Sustainable Development Goals. <span className="accent">One shared commitment.</span></h2>
             <div className="squiggle rv" />
             <p className="lead rv">Verified SDG work from {site.period} on good health, quality education, gender equality, clean water, climate action and partnerships, with photographs and the evidence submitted to THE Impact Rankings.</p>
@@ -136,7 +140,7 @@ export default function Home() {
               <div className="rv">
                 <span className="eyebrow">{goal.name}</span>
                 <h3 className="h-md">{sec.title}</h3>
-                <p>{sec.brief}</p>
+                <p>{lead(sec.brief)}</p>
                 <Link href={`/${slugOf(goal.n)}`} className="btn btn-navy" style={{ marginTop: "1.4rem", background: goal.color }}>
                   More on SDG {goal.n} <span className="arrow">→</span>
                 </Link>
@@ -175,4 +179,16 @@ export default function Home() {
       </section>
     </>
   );
+}
+
+/** Home-page teaser: whole sentences up to about 360 characters. */
+function lead(text: string): string {
+  if (text.length <= 380) return text;
+  const parts = text.split(/(?<=[.!?])\s+(?=[A-Z])/);
+  let out = "";
+  for (const p of parts) {
+    if (out && (out + " " + p).length > 360) break;
+    out = out ? `${out} ${p}` : p;
+  }
+  return out;
 }

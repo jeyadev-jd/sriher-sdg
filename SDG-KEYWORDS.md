@@ -65,6 +65,26 @@ SRIHER SDG · SRIHER sustainability · Sri Ramachandra SDG · Sustainable Develo
 
 **Gaps vs leaders (add only with evidence):** nature-based solutions / constructed wetlands; PFAS testing
 
+## SDG 9: Industry, Innovation and Infrastructure
+
+**How THE scores SDG 9 (Sustainability Impact Ratings 2026, formerly THE Impact Rankings):** research income from industry 38.4% · university spin-offs 34.6% · patents citing university research 15.4% · SDG 9 research output 11.6%. Two-thirds of the score is industry income and spin-offs, so those are the keywords with the most ranking impact.
+
+**Joint #1 in 2025 (12-way tie):** University of Edinburgh, TU Darmstadt, TU Dresden, FAU Erlangen-Nürnberg and others. Their pages lead with technology transfer, spin-out companies, industry research income and innovation hubs.
+
+**High-impact keywords (used in titles, meta and intro):** industry, innovation and infrastructure · innovation ecosystem · university–industry collaboration · technology transfer · knowledge exchange · research commercialisation · translational research · patents · intellectual property · faculty-led start-ups · start-up incubation · BIRAC BioNEST · MedTech innovation · digital health · AI in healthcare · robotic-assisted surgery · simulation-based training · GLP pre-clinical research · sponsored research laboratories · resilient infrastructure
+
+**Search / long-tail keywords:** SDG 9 university India · industry innovation and infrastructure university Chennai · THE Impact Rankings SDG 9 · THE Sustainability Impact Ratings SDG 9 · research income from industry · university spin-offs · patents citing university research · industry-academia collaboration India · healthcare innovation Chennai · medical university innovation India · health-tech start-ups Chennai · SRIIF incubation · Student Venture Development Program · Agentic AI digital health centre · Generative AI in healthcare certification · robotic surgery training Chennai · VR simulation lab medical education · GLP accredited preclinical centre India · MSME IDEA Hackathon · Tech Expo SRET · Med-Tech Project Contest · Make in India medtech · Startup India healthcare
+
+**Highlight titles on the page:** (1) Industry partnerships, AI & digital health innovation · (2) Patents, intellectual property & technology transfer · (3) Research infrastructure & sponsored laboratories · (4) Skills, simulation & medical-technology training · (5) Student innovation, hackathons & entrepreneurship · (6) Incubation & start-up ecosystem (SRIIF) · (7) Research output, translation & GLP pre-clinical infrastructure
+
+**UN targets:** 9.1 Quality, reliable, sustainable and resilient infrastructure · 9.3 Access of small enterprises to finance and value chains · 9.4 Upgrade infrastructure and industries for sustainability · 9.5 Enhance research and upgrade technological capabilities · 9.b Domestic technology development, research and innovation · 9.c Access to ICT
+
+**Evidence:** 17.3.9 (IQAC file, filed under SDG 17); 41st Convocation press release and Tamil PR (April 2026); Meduora press release and The Hindu (May 2026); BioSpectrum and DT Next (Agilisium MoU); SRIIF and SRET Instagram posts; Medisim VR news.
+
+**To confirm with IQAC:** patent figure to lead with: IQAC register (109 patent and copyright filings in 2025-26) or convocation report (65 patents + 71 copyrights). Page shows both, each credited. Convocation claim that CEFTE is the "only" GLP centre in India.
+
+**Gaps vs leaders, the two heaviest THE metrics (add only with evidence):** research income from industry (rupee figure for 2025-26) · number of spin-off companies (start-ups founded on SRIHER research or by SRIHER staff, with incorporation dates) · patents cited by others · installed MERAI robot (planned) · signed Agilisium MoU copy
+
 ## SDG 13: Climate Action
 
 **Top 3 in THE Sustainability Impact Ratings (current table):** University of Tasmania, University of Newcastle, Western Sydney University

@@ -8,7 +8,7 @@ import { goals, site } from "@/data/site";
 export const metadata: Metadata = pageMeta({
   path: "/evidence",
   title: "SDG evidence & reports",
-  description: "Every evidence document behind SRIHER's SDG 3, 4, 5, 6, 13 and 17 reporting, searchable by goal, code and keyword, as submitted to THE Impact Rankings.",
+  description: "Every evidence document behind SRIHER's SDG 3, 4, 5, 6, 9, 13 and 17 reporting, searchable by goal, code and keyword, as submitted to THE Impact Rankings.",
   image: "/img/photos/17-2-web0.webp",
   keywords: ["THE Impact Rankings evidence","SDG evidence documents","sustainability reports PDF"],
 });

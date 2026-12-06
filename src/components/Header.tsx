@@ -28,13 +28,26 @@ export default function Header() {
   const [hide, setHide] = useState(false);
   const [open, setOpen] = useState(false);
   const [mega, setMega] = useState(false);
+  const [moreOpen, setMoreOpen] = useState(false);
+  const moreRef = useRef<HTMLDivElement>(null);
+  const mt = useRef<number>(0);
   const bar = useRef<HTMLDivElement>(null);
   const t = useRef<number>(0);
 
   useEffect(() => {
     setOpen(false);
     setMega(false);
+    setMoreOpen(false);
   }, [path]);
+
+  useEffect(() => {
+    if (!moreOpen) return;
+    const onDown = (e: PointerEvent) => { if (!moreRef.current?.contains(e.target as Node)) setMoreOpen(false); };
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setMoreOpen(false); };
+    document.addEventListener("pointerdown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => { document.removeEventListener("pointerdown", onDown); document.removeEventListener("keydown", onKey); };
+  }, [moreOpen]);
 
   useEffect(() => {
     let last = window.scrollY;
@@ -83,10 +96,15 @@ export default function Header() {
             {links.map((l) => (
               <Link key={l.href} href={l.href} aria-current={path === l.href ? "page" : undefined}>{l.label}</Link>
             ))}
-            <div className="hdr-more hdr-dd">
-              <button aria-haspopup="true" className={more.some((m) => m.href === path) ? "active" : ""}>More <i className="chev" /></button>
+            <div
+              ref={moreRef}
+              className={`hdr-more hdr-dd ${moreOpen ? "open" : ""}`}
+              onMouseEnter={() => { clearTimeout(mt.current); setMega(false); setMoreOpen(true); }}
+              onMouseLeave={() => { mt.current = window.setTimeout(() => setMoreOpen(false), 250); }}
+            >
+              <button aria-haspopup="true" aria-expanded={moreOpen} onClick={() => setMoreOpen((o) => !o)} className={more.some((m) => m.href === path) ? "active" : ""}>More <i className={`chev ${moreOpen ? "up" : ""}`} /></button>
               <div className="hdr-more-menu">
-                {more.map((m) => <Link key={m.href} href={m.href}>{m.label}<small>{m.d}</small></Link>)}
+                {more.map((m) => <Link key={m.href} href={m.href} onClick={() => setMoreOpen(false)}>{m.label}<small>{m.d}</small></Link>)}
               </div>
             </div>
           </nav>
@@ -107,7 +125,7 @@ export default function Header() {
           <div className="wrap mega-in">
             <div className="mega-intro">
               <span className="eyebrow">Six goals · 2025–26</span>
-              <p>SRIHER reports on six UN Sustainable Development Goals, with verified activity and {goals.reduce((n, g) => n + g.reports.length, 0)} evidence documents.</p>
+              <p>SRIHER reports on seven UN Sustainable Development Goals, with verified activity and {goals.reduce((n, g) => n + g.reports.length, 0)} evidence documents.</p>
               <Link href="/evidence" className="btn btn-navy">All evidence <span className="arrow">→</span></Link>
             </div>
             <div className="mega-grid">

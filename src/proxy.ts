@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
-const GOALS = new Set(["3", "4", "5", "6", "13", "17"]);
+const GOALS = new Set(["3", "4", "5", "6", "9", "13", "17"]);
 
 /** Real 404 status for unknown pages; /sdg6 and /SDG-6 style links redirect to /sdg-6. */
 export function proxy(req: NextRequest) {

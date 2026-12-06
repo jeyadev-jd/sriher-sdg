@@ -64,7 +64,7 @@ export default function About() {
             {[
               ["01", "Collect", "Each faculty and office records activity for the reporting year, July 2025 – June 2026."],
               ["02", "Verify", "Figures are checked against the source documents before they are written up."],
-              ["03", "Publish", `Every claim links to its evidence file: ${goals.reduce((n, g) => n + g.reports.length, 0)} documents across six goals.`],
+              ["03", "Publish", `Every claim links to its evidence file: ${goals.reduce((n, g) => n + g.reports.length, 0)} documents across seven goals.`],
               ["04", "Submit", "The same evidence is submitted to the Times Higher Education Impact Rankings."],
             ].map(([n, t, b], i) => (
               <div className="step rv" key={n} style={{ "--d": `${i * 0.08}s` } as CSSProperties}>
@@ -77,7 +77,7 @@ export default function About() {
 
       <section className="section tight">
         <div className="wrap">
-          <div className="sec-head"><span className="eyebrow rv">The six goals</span></div>
+          <div className="sec-head"><span className="eyebrow rv">The seven goals</span></div>
           <div className="goal-strip">
             {goals.map((g) => (
               <Link key={g.n} href={`/${slugOf(g.n)}`} className="rv-s" style={{ "--g": g.color } as CSSProperties}>

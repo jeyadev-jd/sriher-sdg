@@ -24,8 +24,8 @@ export const site = raw as unknown as {
   goals: Goal[];
 };
 
-/** Only these six goals are part of this site. */
-export const GOAL_NUMBERS = [3, 4, 5, 6, 13, 17] as const;
+/** Only these seven goals are part of this site. */
+export const GOAL_NUMBERS = [3, 4, 5, 6, 9, 13, 17] as const;
 
 export const goals: Goal[] = GOAL_NUMBERS.map((n) => {
   const g = site.goals.find((x) => x.n === n);
@@ -49,6 +49,7 @@ export const tagline: Record<number, string> = {
   4: "Ensure inclusive and equitable quality education and promote lifelong learning opportunities for all.",
   5: "Achieve gender equality and empower all women and girls.",
   6: "Ensure availability and sustainable management of water and sanitation for all.",
+  9: "Build resilient infrastructure, promote inclusive and sustainable industrialisation and foster innovation.",
   13: "Take urgent action to combat climate change and its impacts.",
   17: "Strengthen the means of implementation and revitalise the global partnership for sustainable development.",
 };
@@ -59,6 +60,7 @@ export const shortName: Record<number, string> = {
   4: "Quality Education",
   5: "Gender Equality",
   6: "Clean Water",
+  9: "Industry & Innovation",
   13: "Climate Action",
   17: "Partnerships",
 };
@@ -69,6 +71,7 @@ export const goalHero: Record<number, string> = {
   4: "/img/photos/w-32.webp",
   5: "/img/photos/w-123.webp",
   6: "/img/photos/w-20.webp",
+  9: "/img/photos/9-meduora-launch.webp",
   13: "/img/photos/w-0.webp",
   17: "/img/photos/w-62.webp",
 };
@@ -107,6 +110,14 @@ export const keywords: Record<number, string[]> = {
     "water conservation", "water efficiency", "water security", "lake restoration",
     "sewage treatment plant", "water-conscious planting", "hygiene", "WASH",
     "integrated water resources management",
+  ],
+  9: [
+    "industry, innovation and infrastructure", "innovation ecosystem", "university–industry collaboration",
+    "industry partnerships", "technology transfer", "knowledge exchange", "research commercialisation",
+    "translational research", "patents", "intellectual property", "faculty-led start-ups", "start-up incubation",
+    "entrepreneurship", "research infrastructure", "sponsored research laboratories", "MedTech innovation",
+    "digital health", "AI in healthcare", "robotic-assisted surgery", "simulation-based training",
+    "GLP pre-clinical research", "resilient infrastructure",
   ],
   13: [
     "climate action", "climate change", "climate adaptation", "climate mitigation",

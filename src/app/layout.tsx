@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     template: "%s | SRIHER SDG",
   },
   description:
-    "How Sri Ramachandra Institute of Higher Education and Research (SRIHER), Chennai, works on SDG 3, 4, 5, 6, 13 and 17: verified activity, photographs and evidence for July 2025 – June 2026.",
+    "How Sri Ramachandra Institute of Higher Education and Research (SRIHER), Chennai, works on SDG 3, 4, 5, 6, 9, 13 and 17: verified activity, photographs and evidence for July 2025 – June 2026.",
   applicationName: "SRIHER SDG Impact",
   keywords: coreKeywords,
   authors: [{ name: "Sri Ramachandra Institute of Higher Education and Research", url: "https://sriramachandra.edu" }],
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website", siteName: "SRIHER SDG Impact", locale: "en_IN", url: BASE,
     title: "SRIHER SDG Impact Report 2025–26",
-    description: "Verified SDG 3, 4, 5, 6, 13 and 17 activity at Sri Ramachandra, Chennai.",
+    description: "Verified SDG 3, 4, 5, 6, 9, 13 and 17 activity at Sri Ramachandra, Chennai.",
     images: [{ url: "/img/photos/campus-aerial.webp", width: 1024, height: 576, alt: "SRIHER campus, Porur, Chennai" }],
   },
   twitter: { card: "summary_large_image", title: "SRIHER SDG Impact Report 2025–26", images: ["/img/photos/campus-aerial.webp"] },

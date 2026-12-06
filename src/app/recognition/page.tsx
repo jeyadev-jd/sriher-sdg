@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { pageMeta, pageLd } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
@@ -15,12 +16,12 @@ export const metadata: Metadata = pageMeta({
 });
 
 const marks = [
-  { t: "NAAC A++", d: "Highest accreditation grade from the National Assessment and Accreditation Council." },
-  { t: "UGC Category I", d: "Graded Category I deemed-to-be university by the University Grants Commission." },
-  { t: "Green Champion Award", d: "Ministry of Education award for campus sustainability work." },
-  { t: "WHO Collaborating Centre", d: "Recognised centre informing climate and health planning." },
-  { t: "THE Impact Rankings", d: "Evidence on all six goals submitted to Times Higher Education." },
-  { t: "UI GreenMetric", d: "Campus sustainability data reported to the UI GreenMetric World University Rankings." },
+  { t: "NAAC A++", d: "Highest accreditation grade from the National Assessment and Accreditation Council.", links: [{ l: "AQAR 2020-21", u: "https://media.sriramachandra.edu/ms/storage/2024/05/aqar_2020-21.pdf" }, { l: "SRIHER university profile", u: "https://sriramachandra.edu/university_profile/" }] },
+  { t: "UGC Category I", d: "Graded Category I deemed-to-be university by the University Grants Commission.", links: [{ l: "UGC list of Category I deemed universities", u: "https://deemed.ugc.ac.in/Home/ListOfAutonomyCategory" }, { l: "UGC mandatory disclosure", u: "https://sriramachandra.edu/ugc-mandatory-disclosure/" }] },
+  { t: "Green Champion Award", d: "District Green Champion for Chennai (2020-21), awarded by the Ministry of Education under the Swachhta Action Plan for sanitation, waste, water and green-campus work.", links: [{ l: "Annual Report 2020-21", u: "https://media.sriramachandra.edu/ms/storage/2024/05/annual-report-2020-21_compressed.pdf" }, { l: "AQAR 2021-22", u: "https://media.sriramachandra.edu/ms/storage/2024/05/aqar_2021-22.pdf" }, { l: "Annual Report 2021-22", u: "https://media.sriramachandra.edu/ms/storage/2025/07/annual-report-2021-22.pdf" }, { l: "Annual Report 2022-23", u: "https://media.sriramachandra.edu/ms/storage/2025/07/annual-report-2022-23.pdf" }, { l: "SDG 13", u: "/sdg-13" }] },
+  { t: "WHO Collaborating Centre", d: "WHO Collaborating Centre for Research and Training in Occupational and Environmental Health, designated in 2007.", links: [{ l: "WHO SEARO institute record", u: "https://apps.searo.who.int/PHI/Institute/Details/211" }, { l: "SRIHER Office of Dean Research", u: "https://sriramachandra.edu/sriher-research/about/office-of-dean-research/" }] },
+  { t: "THE Impact Rankings", d: "Evidence on all seven goals submitted to Times Higher Education.", links: [{ l: "SRIHER on Times Higher Education", u: "https://www.timeshighereducation.com/world-university-rankings/sri-ramachandra-institute-higher-education-and-research" }, { l: "THE participation in AQAR 2021-22", u: "https://media.sriramachandra.edu/ms/storage/2024/05/aqar_2021-22.pdf" }, { l: "SDG evidence files", u: "/evidence" }] },
+  { t: "UI GreenMetric", d: "Campus sustainability data reported to the UI GreenMetric World University Rankings.", links: [{ l: "UI GreenMetric", u: "https://greenmetric.ui.ac.id/" }] },
 ];
 
 export default function Recognition() {
@@ -35,7 +36,18 @@ export default function Recognition() {
               <li key={m.t} className="rv" style={{ ["--d" as string]: `${i * 0.05}s` }}>
                 <span className="n">{String(i + 1).padStart(2, "0")}</span>
                 <h3>{m.t}</h3>
-                <p>{m.d}</p>
+                <p>
+                  {m.d}
+                  <span className="mk-links">
+                    {m.links.map((k) =>
+                      k.u.startsWith("/") ? (
+                        <Link key={k.u} href={k.u}>{k.l} →</Link>
+                      ) : (
+                        <a key={k.u} href={k.u} target="_blank" rel="noopener noreferrer">{k.l} ↗</a>
+                      ),
+                    )}
+                  </span>
+                </p>
               </li>
             ))}
           </ol>

@@ -13,7 +13,7 @@ export const coreKeywords = [
   "Sustainable Development Goals university India", "SDG university Chennai", "THE Impact Rankings SRIHER",
   "Times Higher Education Impact Rankings", "UN SDGs higher education", "university sustainability report 2025-26",
   "SDG 3 good health", "SDG 4 quality education", "SDG 5 gender equality", "SDG 6 clean water and sanitation",
-  "SDG 13 climate action", "SDG 17 partnerships for the goals", "green campus Chennai", "UI GreenMetric",
+  "SDG 9 industry innovation and infrastructure", "SDG 13 climate action", "SDG 17 partnerships for the goals", "green campus Chennai", "UI GreenMetric",
   "deemed university Porur", "NAAC A++ university Chennai",
   "Sustainable Development Goals", "SDGs", "UN SDG", "2030 Agenda", "SDG report", "SDG impact report",
   "sustainability in higher education", "university social responsibility", "ESG university", "SDG mapping",
@@ -64,7 +64,7 @@ export function websiteLd() {
       orgLd,
       {
         "@type": "WebSite", "@id": `${BASE}/#site`, url: BASE, name: "SRIHER SDG Impact",
-        description: `How ${ORG} works on SDG 3, 4, 5, 6, 13 and 17, verified activity and evidence for ${site.period}.`,
+        description: `How ${ORG} works on SDG 3, 4, 5, 6, 9, 13 and 17, verified activity and evidence for ${site.period}.`,
         publisher: { "@id": `${MAIN}/#org` }, inLanguage: "en-IN",
         about: goals.map((g) => ({ "@type": "Thing", name: `SDG ${g.n}: ${g.name}` })),
       },
@@ -158,7 +158,7 @@ export function evidenceLd() {
       {
         "@type": "Dataset", "@id": `${BASE}/evidence`, url: `${BASE}/evidence`,
         name: `SRIHER SDG evidence documents, ${site.period}`,
-        description: `${docs.length} evidence documents for SDG 3, 4, 5, 6, 13 and 17, as submitted to the Times Higher Education Impact Rankings.`,
+        description: `${docs.length} evidence documents for SDG 3, 4, 5, 6, 9, 13 and 17, as submitted to the Times Higher Education Impact Rankings.`,
         creator: { "@id": `${MAIN}/#org` }, temporalCoverage: "2025-07/2026-06", isAccessibleForFree: true,
         keywords: ["SDG evidence", "THE Impact Rankings", ...goals.map((g) => `SDG ${g.n}`)],
         distribution: [{ "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${BASE}/sdg-data.json` }],

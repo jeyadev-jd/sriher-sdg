@@ -23,6 +23,7 @@ const metaDesc: Record<number, string> = {
   4: "SDG 4 Quality Education at SRIHER: expanding access to quality education, lifelong learning, vocational training, free resources and inclusive education.",
   5: "SDG 5 Gender Equality at SRIHER: women's access and leadership, mentoring, non-discrimination, maternity, paternity leave and childcare.",
   6: "SDG 6 Clean Water and Sanitation at SRIHER: sustainable water management, wastewater treatment, 53.4% water recycling and lake restoration.",
+  9: "SDG 9 Industry, Innovation and Infrastructure at SRIHER, Chennai: university–industry partnerships in AI digital health and robotic surgery, patents and technology transfer, a BIRAC BioNEST incubator with 40+ start-ups, sponsored research labs and GLP pre-clinical research.",
   13: "SDG 13 Climate Action at SRIHER: Climate Action Plan, low-carbon energy audits, climate resilience, climate education and air-quality monitoring.",
   17: "SDG 17 Partnerships for the Goals at SRIHER: government policy engagement, cross-sector collaboration, international research partnerships and NGOs.",
 };

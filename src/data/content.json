@@ -1107,6 +1107,548 @@
    }
   },
   {
+   "n": 9,
+   "name": "Industry, Innovation and Infrastructure",
+   "color": "#FD6925",
+   "icon": "/img/icons/sdg09.webp",
+   "intro": "Under SDG 9 (Industry, Innovation and Infrastructure), SRIHER turns clinical and research strength into innovation that reaches patients and industry. It builds university–industry partnerships in AI-driven digital health and robotic-assisted surgery, protects and transfers ideas through patents and technology transfer, runs sponsored research laboratories, a GLP-accredited pre-clinical centre and simulation-based skills training, and grows a start-up ecosystem through its BIRAC BioNEST incubator, which supports more than 40 start-ups.",
+   "reports": [
+    {
+     "code": "17.3.9",
+     "title": "SDG 9 Industry, Innovation and Infrastructure",
+     "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/1b7914d5-f96e-4875-9f74-5341bd4b9596.pdf"
+    },
+    {
+     "code": "PR",
+     "title": "Launch of health app Meduora at SRIHER (press release, May 2026)",
+     "url": "https://media.sriramachandra.edu/ms/storage/2026/05/English-PR-Launch-of-Health-app-at-SRIHER-1.pdf"
+    },
+    {
+     "code": "News",
+     "title": "The Hindu: Students of Sri Ramachandra Institute develop health app",
+     "url": "https://media.sriramachandra.edu/ms/storage/2026/05/Students-of-Sri-Ramachandra-Sri-Ramachandra-Institute-develop-health-app-The-Hindu-1-1.pdf"
+    },
+    {
+     "code": "PR",
+     "title": "41st Convocation, April 2026: patents, start-ups and research figures (Tamil press release)",
+     "url": "https://media.sriramachandra.edu/ms/storage/2026/04/Tamil-PR-CONVOCATION-APRIL-2026.pdf"
+    }
+   ],
+   "progressReport": null,
+   "sections": [
+    {
+     "title": "Industry partnerships, AI & digital health innovation",
+     "brief": "SDG 9.5 university–industry collaboration for research and innovation: on 21 July 2025 SRIHER signed an MoU with Agilisium, a life-sciences Agentic AI company, to set up what the partners describe as India's first Agentic AI-Powered Digital Health and Research Centre. Agilisium brings AI, data-science and analytics capability; SRIHER provides clinical datasets, domain specialists and hospital infrastructure, with planned work on AI-assisted clinical research, a Clean Health Data Initiative and a certification programme on Generative AI in Healthcare. On 11 March 2026 the Department of General Surgery signed an MoU with MERAI Newage Pvt. Ltd. to advance training in robotic-assisted surgery, with a MIZZO ORION robotic machine planned for Sri Ramachandra Hospital, supported by cadaver-based and dry-lab sessions.",
+     "photos": [
+      {
+       "src": "/img/photos/9-agilisium-mou.webp",
+       "label": "Agilisium founder and CEO Raj Babu and SRIHER Vice-Chancellor Dr Uma Sekar exchange the MoU for an Agentic AI digital health and research centre, July 2025"
+      },
+      {
+       "src": "/img/photos/9-merai-mou.webp",
+       "label": "MoU with MERAI Newage for robotic-assisted surgical training, 11 March 2026"
+      }
+     ],
+     "evidence": [
+      {
+       "code": "17.3.9",
+       "title": "SDG 9 Industry, Innovation and Infrastructure",
+       "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/1b7914d5-f96e-4875-9f74-5341bd4b9596.pdf"
+      },
+      {
+       "code": "News",
+       "title": "Agilisium and SRIHER to set up India's first agentic AI-powered digital health & research centre (BioSpectrum)",
+       "url": "https://www.biospectrumindia.com/news/16/26408/agilisium-and-sriher-to-set-up-indias-first-agentic-ai-powered-digital-health-research-centre.html"
+      },
+      {
+       "code": "News",
+       "title": "DT Next Campus: Agilisium, SRIHER sign MoU",
+       "url": "https://www.dtnext.in/news/chennai/dt-campus-agilisium-sriher-sign-mou-840905"
+      }
+     ]
+    },
+    {
+     "title": "Patents, intellectual property & technology transfer",
+     "brief": "SDG 9.5 research translation and technology development: SRIHER's patent and copyright register records 127 filings across 43 departments, 109 of them filed or published in 2025-26. The largest contributors are Critical Care Medicine (12), the Faculty of Pharmacy (11 and 8), General Surgery (10) and Oral Pathology (10). On 12 September 2025 the Department of Cardiology was granted a patent for a hospital waste management technique for the safe disposal of biomedical waste, developed with scientists from CIPET Chennai under a Department of Science and Technology project. A training-of-trainers programme on patent awareness on 26 February 2026 built intellectual property capacity among 33 faculty members. SRIHER's 41st Convocation report (April 2026) adds that 65 patents were filed, 29 published and 3 granted in the year, along with 71 copyrights.",
+     "photos": [
+      {
+       "src": "/img/photos/9-tech-transfer-ccamp.webp",
+       "label": "Technology transfer and IP awareness programme with C-CAMP at SRIHER (July 2024)"
+      },
+      {
+       "src": "/img/photos/9-convocation-2026.webp",
+       "label": "SRIHER's 41st Convocation, April 2026, where the university reported 65 patents filed, 3 granted, 71 copyrights and 40+ incubated start-ups for 2025–26"
+      },
+      {
+       "src": "/img/photos/9-patent-tot.webp",
+       "label": "Training-of-trainers programme on patent awareness, 26 February 2026"
+      },
+      {
+       "src": "/img/photos/9-research-lab.webp",
+       "label": "Research laboratory at SRIHER, where patented work is developed"
+      }
+     ],
+     "evidence": [
+      {
+       "code": "17.3.9",
+       "title": "SDG 9 Industry, Innovation and Infrastructure",
+       "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/1b7914d5-f96e-4875-9f74-5341bd4b9596.pdf"
+      },
+      {
+       "code": "News",
+       "title": "41st Convocation of SRIHER, April 2026: research and innovation figures for 2025–26 (SRIHER press release)",
+       "url": "https://sriramachandra.edu/press-release/41-st-convocation-of-sri-ramachandra-institute-of-higher-education-and-research-sriher/"
+      },
+      {
+       "code": "PR",
+       "title": "Tamil press release: 41st Convocation, April 2026 (PDF)",
+       "url": "https://media.sriramachandra.edu/ms/storage/2026/04/Tamil-PR-CONVOCATION-APRIL-2026.pdf"
+      },
+      {
+       "code": "News",
+       "title": "The Hindu: 41st Convocation coverage (clipping)",
+       "url": "https://media.sriramachandra.edu/ms/storage/2026/04/The-Hindu-41st-Convocation.jpg"
+      },
+      {
+       "code": "News",
+       "title": "The New Indian Express: 41st Convocation coverage (clipping)",
+       "url": "https://media.sriramachandra.edu/ms/storage/2026/04/The-New-Indian-Express-41st-Convocation.jpg"
+      }
+     ]
+    },
+    {
+     "title": "Research infrastructure & sponsored laboratories",
+     "brief": "SDG 9.1 and 9.5 quality research infrastructure: SRIHER operates four special research laboratories set up with external sponsors: the P-CARRS Core Laboratory for non-invasive imaging (PHFI, September 2022, Cardiology), the Technical Resource Centre of the Centre for Evidence Based Guidelines (Ministry of Health and Family Welfare, September 2024, grant of Rs. 16.45 lakh, Medical Surgical Nursing), a Tissue Engineering laboratory (University of Sydney, November 2025, Rs. 5 lakh, Biotechnology) and a Kinanthropometry laboratory (July 2025, Rs. 25,000, Physiology). The P-CARRS core laboratory is the Chennai imaging core lab SRIHER runs under its Precision-CARRS collaboration with Emory University and the University of California.",
+     "photos": [
+      {
+       "src": "/img/photos/9-cardiology-cathlab-imaging.webp",
+       "label": "Coronary imaging in the Department of Cardiology, SRIHER, home of the P-CARRS imaging core lab"
+      },
+      {
+       "src": "/img/photos/9-research-lab.webp",
+       "label": "Research laboratory at SRIHER"
+      },
+      {
+       "src": "/img/photos/9-biosafety-cabinet.webp",
+       "label": "Biosafety cabinet work in a SRIHER research lab"
+      },
+      {
+       "src": "/img/photos/9-lab-fumehood.webp",
+       "label": "Fume-hood bench in a SRIHER research lab"
+      },
+      {
+       "src": "/img/photos/9-cath-lab.webp",
+       "label": "Cardiac catheterisation lab at Sri Ramachandra Medical Centre"
+      },
+      {
+       "src": "/img/photos/9-srmc-hospital.webp",
+       "label": "Sri Ramachandra Medical Centre, the teaching hospital that hosts SRIHER's clinical research infrastructure"
+      }
+     ],
+     "evidence": [
+      {
+       "code": "17.3.9",
+       "title": "SDG 9 Industry, Innovation and Infrastructure",
+       "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/1b7914d5-f96e-4875-9f74-5341bd4b9596.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Skills, simulation & medical-technology training",
+     "brief": "SDG 9.5 upgrading technological capability through skills: departmental skills and simulation laboratories, equipped with advanced patient simulators and used for cadaver-based surgical workshops and structured clinical-skills training, delivered 64 programmes across 28 departments. Nursing Foundation led with 8 programmes, followed by Arthroscopy and Sports Medicine and General Surgery with 5 each, and Medical Surgical Nursing and Psychiatric Nursing with 4 each. This builds on SRIHER's clinical skills laboratory (medicine and surgery stations with high-fidelity mannequins) and a virtual-reality skill training lab set up with Medisim VR in 2024.",
+     "photos": [
+      {
+       "src": "/img/photos/9-medisim-vr-mou.webp",
+       "label": "SRIHER and Medisim VR sign the MoU for a virtual-reality skill training lab (March 2024)"
+      },
+      {
+       "src": "/img/photos/9-clinical-research-unit.webp",
+       "label": "Clinical research and training workstations at SRIHER"
+      },
+      {
+       "src": "/img/photos/9-hospital-ward.webp",
+       "label": "Ward and nursing station at Sri Ramachandra Medical Centre, where clinical-skills training continues at the bedside"
+      },
+      {
+       "src": "/img/photos/9-radiotherapy.webp",
+       "label": "Radiotherapy suite at Sri Ramachandra Medical Centre"
+      },
+      {
+       "src": "/img/photos/9-mammography.webp",
+       "label": "Mammography unit at Sri Ramachandra Medical Centre"
+      }
+     ],
+     "evidence": [
+      {
+       "code": "17.3.9",
+       "title": "SDG 9 Industry, Innovation and Infrastructure",
+       "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/1b7914d5-f96e-4875-9f74-5341bd4b9596.pdf"
+      },
+      {
+       "code": "News",
+       "title": "SRIHER sets up VR simulation lab in tie-up with Medisim (SRIHER news)",
+       "url": "https://sriramachandra.edu/news/sriher-sets-up-vr-simulation-lab-in-tie-up-with-medisim/"
+      }
+     ]
+    },
+    {
+     "title": "Student innovation, hackathons & entrepreneurship",
+     "brief": "SDG 9.5 and 9.b innovation culture among students: the Sri Ramachandra Faculty of Engineering and Technology hosted Tech Expo'25 ('Engineering the Future'), an inter-school technical event, on 29 and 30 August 2025: 431 students of classes 11 and 12 presented models and competed in the Biodesign Challenge, Bioquest, NextGen Code Fest, Project Demo and Idea Contest. Under the MSME IDEA Hackathon 5.0, 24 innovation and start-up proposals were evaluated by external experts, including an angel investor, on 3 September 2025. At the final review of the Med-Tech Project Contest 2025, 13 student teams presented healthcare solutions built on AI, data analytics, IoT, cybersecurity and biomedical technology. On 13 May 2026 final-year Pharm D students and incubatees of the Sri Ramachandra Innovation Incubation Foundation launched Meduora, a digital health app connecting patients with doctors, pharmacies and diagnostic laboratories in tier 2 and tier 3 hospitals. Further events included Money Moves on entrepreneurship by the Rotaract Club (17 March 2026, 30 students), a visit by 22 dental students, scholars and faculty to the additive manufacturing (3D printing) facility of Zoriox Innovation Labs at IIT Madras (May 2026), and a start-up mentoring event led by pharmaceutical founders on 29 June 2026 for 130 students and faculty.",
+     "photos": [
+      {
+       "src": "/img/photos/9-techexpo-poster.webp",
+       "label": "Tech Expo'25 'Engineering the Future': inter-school technical event poster, SRET, 29–30 August 2025"
+      },
+      {
+       "src": "/img/photos/9-techexpo-full.webp",
+       "label": "SRET Tech Expo'25, 29–30 August 2025: 431 school students presented models; prize winners with faculty (IQAC evidence 17.3.9)"
+      },
+      {
+       "src": "/img/photos/9-meduora-launch.webp",
+       "label": "Launch of the Meduora digital health app, developed by Pharm D students and SRIIF incubatees, 13 May 2026"
+      },
+      {
+       "src": "/img/photos/9-meduora-press.webp",
+       "label": "Meduora launch at SRIHER (press coverage)"
+      },
+      {
+       "src": "/img/photos/9-hackathon.webp",
+       "label": "MSME IDEA Hackathon 5.0 proposal scrutiny, 3 September 2025"
+      },
+      {
+       "src": "/img/photos/9-ig-medtech-contest.webp",
+       "label": "Final review of the Med-Tech Project Contest 2025 at SRET: 13 student teams"
+      },
+      {
+       "src": "/img/photos/9-iitm-visit.webp",
+       "label": "Visit to the additive manufacturing facility at IIT Madras, May 2026"
+      },
+      {
+       "src": "/img/photos/9-mentoring.webp",
+       "label": "Start-up mentoring event, 29 June 2026"
+      }
+     ],
+     "evidence": [
+      {
+       "code": "17.3.9",
+       "title": "SDG 9 Industry, Innovation and Infrastructure",
+       "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/1b7914d5-f96e-4875-9f74-5341bd4b9596.pdf"
+      },
+      {
+       "code": "News",
+       "title": "Sri Ramachandra students' incubation centre launches health app 'Meduora' (SRIHER press release)",
+       "url": "https://sriramachandra.edu/press-release/sri-ramachandra-students-incubation-centre-launches-health-app-meduora/"
+      },
+      {
+       "code": "Web",
+       "title": "Sri Ramachandra Innovation Incubation Centre (SRIIC)",
+       "url": "https://sriramachandra.edu/sriher-research/about-sriic/"
+      },
+      {
+       "code": "Instagram",
+       "title": "Med-Tech Project Contest 2025, final review (Instagram)",
+       "url": "https://www.instagram.com/p/DU8BYkLj3JI/"
+      },
+      {
+       "code": "PR",
+       "title": "Press release: Launch of health app Meduora at SRIHER (May 2026, PDF)",
+       "url": "https://media.sriramachandra.edu/ms/storage/2026/05/English-PR-Launch-of-Health-app-at-SRIHER-1.pdf"
+      },
+      {
+       "code": "News",
+       "title": "The Hindu: Students of Sri Ramachandra Institute develop health app (PDF)",
+       "url": "https://media.sriramachandra.edu/ms/storage/2026/05/Students-of-Sri-Ramachandra-Sri-Ramachandra-Institute-develop-health-app-The-Hindu-1-1.pdf"
+      },
+      {
+       "code": "Instagram",
+       "title": "Tech Expo'25 announcement (SRET Instagram)",
+       "url": "https://www.instagram.com/p/DNGZKefP-EJ/"
+      }
+     ]
+    },
+    {
+     "title": "Incubation & start-up ecosystem (SRIIF)",
+     "brief": "SDG 9.3 support for small enterprises and start-ups: the Sri Ramachandra Innovation Incubation Foundation (SRIIF), a BIRAC BioNEST bio-incubator supported by the Department of Biotechnology, incubates more than 40 start-ups in digital health, diagnostics, medical technology, clean energy and waste management. Its first one-year Student Venture Development Program (SVDP) ran sessions through 2025-26 on storytelling and pitch decks (Session 8, December 2025), start-up law and financial discipline (Session 9, 20 December 2025) and a progress review on 4 April 2026, and SVDP 2.0 has since begun. Incubatees reached national platforms: Inger Therapeutics and Tabs Learning took part in a round-table meeting with the Prime Minister at Bharat Mandapam, New Delhi, on 27 January 2026, and Asphear Technologies, a faculty-led start-up co-incubated at SRIIF, won a ₹5 lakh seed grant from the Mphasis Assistive Technology Hub for affordable hearing-testing technology. SRIIF also hosted the TN-RISE Women Startup Council (November 2025), fourth-year medical students for an innovation immersion (December 2025) and VIT Chennai students for an academic–industry immersion programme (June 2026).",
+     "photos": [
+      {
+       "src": "/img/photos/9-ig-tn-rise-visit.webp",
+       "label": "TN-RISE Women Startup Council project lead at the Sri Ramachandra Innovation Incubation Centre, November 2025"
+      },
+      {
+       "src": "/img/photos/9-ig-medstudents-lab.webp",
+       "label": "Fourth-year medical students in an innovation and entrepreneurship immersion at SRIIF, December 2025"
+      },
+      {
+       "src": "/img/photos/9-ig-svdp-session9.webp",
+       "label": "Student Venture Development Program, Session 9: legal aspects of start-ups and financial discipline, 20 December 2025"
+      },
+      {
+       "src": "/img/photos/9-ig-svdp-review.webp",
+       "label": "Student Venture Development Program review meeting, 4 April 2026"
+      },
+      {
+       "src": "/img/photos/9-ig-asphear-seed-grant.webp",
+       "label": "Faculty-led start-up Asphear, co-incubated at SRIIF, wins a ₹5 lakh seed grant from the Mphasis Assistive Technology Hub"
+      },
+      {
+       "src": "/img/photos/9-ig-vit-immersion.webp",
+       "label": "VIT Chennai students at SRIIF for an academic–industry immersion programme, June 2026"
+      },
+      {
+       "src": "/img/photos/9-ig-svdp-session8.webp",
+       "label": "Student Venture Development Program, Session 8: storytelling for start-ups, December 2025"
+      },
+      {
+       "src": "/img/photos/9-ig-pm-roundtable.webp",
+       "label": "SRIIF incubatees Inger Therapeutics and Tabs Learning at a round-table with the Prime Minister, 27 January 2026"
+      }
+     ],
+     "evidence": [
+      {
+       "code": "17.3.9",
+       "title": "SDG 9 Industry, Innovation and Infrastructure",
+       "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/1b7914d5-f96e-4875-9f74-5341bd4b9596.pdf"
+      },
+      {
+       "code": "News",
+       "title": "41st Convocation of SRIHER, April 2026 (SRIHER press release)",
+       "url": "https://sriramachandra.edu/press-release/41-st-convocation-of-sri-ramachandra-institute-of-higher-education-and-research-sriher/"
+      },
+      {
+       "code": "News",
+       "title": "Meduora launch and SVDP (SRIHER press release)",
+       "url": "https://sriramachandra.edu/press-release/sri-ramachandra-students-incubation-centre-launches-health-app-meduora/"
+      },
+      {
+       "code": "Web",
+       "title": "Sri Ramachandra Innovation Incubation Centre (SRIIC)",
+       "url": "https://sriramachandra.edu/sriher-research/about-sriic/"
+      },
+      {
+       "code": "Instagram",
+       "title": "Incubatees at Prime Minister's round-table (Instagram)",
+       "url": "https://www.instagram.com/p/DUF69TpD0iL/"
+      },
+      {
+       "code": "Instagram",
+       "title": "Asphear ₹5 lakh seed grant (Instagram)",
+       "url": "https://www.instagram.com/p/DZ61P0IjPeL/"
+      },
+      {
+       "code": "Instagram",
+       "title": "SVDP Session 9 (Instagram)",
+       "url": "https://www.instagram.com/p/DSo9DIVD2m9/"
+      },
+      {
+       "code": "Instagram",
+       "title": "SVDP review meeting (Instagram)",
+       "url": "https://www.instagram.com/p/DZ9qVqKkXcV/"
+      },
+      {
+       "code": "Instagram",
+       "title": "TN-RISE Women Startup Council visit (Instagram)",
+       "url": "https://www.instagram.com/p/DRbg83ED9iy/"
+      },
+      {
+       "code": "Instagram",
+       "title": "VIT Chennai immersion (Instagram)",
+       "url": "https://www.instagram.com/p/DaAce6KjBd5/"
+      },
+      {
+       "code": "PR",
+       "title": "Press release: Launch of health app Meduora at SRIHER (May 2026, PDF)",
+       "url": "https://media.sriramachandra.edu/ms/storage/2026/05/English-PR-Launch-of-Health-app-at-SRIHER-1.pdf"
+      },
+      {
+       "code": "News",
+       "title": "The Hindu: Students of Sri Ramachandra Institute develop health app (PDF)",
+       "url": "https://media.sriramachandra.edu/ms/storage/2026/05/Students-of-Sri-Ramachandra-Sri-Ramachandra-Institute-develop-health-app-The-Hindu-1-1.pdf"
+      },
+      {
+       "code": "PR",
+       "title": "Tamil press release: 41st Convocation, April 2026 (PDF)",
+       "url": "https://media.sriramachandra.edu/ms/storage/2026/04/Tamil-PR-CONVOCATION-APRIL-2026.pdf"
+      },
+      {
+       "code": "News",
+       "title": "The Hindu: 41st Convocation coverage (clipping)",
+       "url": "https://media.sriramachandra.edu/ms/storage/2026/04/The-Hindu-41st-Convocation.jpg"
+      },
+      {
+       "code": "News",
+       "title": "The New Indian Express: 41st Convocation coverage (clipping)",
+       "url": "https://media.sriramachandra.edu/ms/storage/2026/04/The-New-Indian-Express-41st-Convocation.jpg"
+      }
+     ]
+    },
+    {
+     "title": "Research output, translation & GLP pre-clinical infrastructure",
+     "brief": "SDG 9.5 enhancing scientific research: SRIHER has passed 14,034 publications with more than 1,56,000 citations and an h-index of 111, adding 1,811 publications in 2025. Its Centre for Toxicology and Developmental Research (CEFTE) supports postgraduate teaching and pre-clinical research, holds Good Laboratory Practice (GLP) accreditation and is running 22 funded research projects, giving start-ups and industry partners a route from laboratory idea to tested product. These figures were reported at SRIHER's 41st Convocation in April 2026 and carried by more than 25 newspapers, TV channels and news sites.",
+     "photos": [
+      {
+       "src": "/img/photos/9-instrument-lab.webp",
+       "label": "Shared instrumentation laboratory at SRIHER"
+      },
+      {
+       "src": "/img/photos/9-faculty-clinical-research.webp",
+       "label": "Sri Ramachandra Faculty of Clinical Research"
+      },
+      {
+       "src": "/img/photos/9-convocation-2026.webp",
+       "label": "SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-andra-jothi-41st-convocation.webp",
+       "label": "Andhra Jyothi: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-chennai-glitz-convocations.webp",
+       "label": "Chennai Glitz: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-dinakaran-41st-convocation.webp",
+       "label": "Dinakaran: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-dinamalar-41st-convocation-1.webp",
+       "label": "Dinamalar: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-dinamalar-41st-convocation.webp",
+       "label": "Dinamalar: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-dinamani-41st-convocation.webp",
+       "label": "Dinamani: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-edex-41st-convocation.webp",
+       "label": "Edex (The New Indian Express): media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-edex-convocation-2026.webp",
+       "label": "Edex (The New Indian Express): media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-education21-convocation-2026.webp",
+       "label": "Education21: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-eenadu-41st-convocation.webp",
+       "label": "Eenadu: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-express-news-asia-convocation-2026.webp",
+       "label": "Express News Asia: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-gem-tv-41st-convocation-2048x922.webp",
+       "label": "Gem TV: TV coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-jaya-plus-news-41st-convocation-2048x922.webp",
+       "label": "Jaya Plus News: TV coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-live-on-heaven-online-2048x1105.webp",
+       "label": "Live on Heaven: TV coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-msn-online-convocation-2026.webp",
+       "label": "MSN: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-makkal-kural-41st-convocation.webp",
+       "label": "Makkal Kural: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-nav-jeevan-express-41st-convocation.webp",
+       "label": "Nav Jeevan Express: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-news-tamil-24x7-41st-convocation-2048x92.webp",
+       "label": "News Tamil 24x7: TV coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-raj-news-41st-convocation.webp",
+       "label": "Raj News TV: TV coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-rajasthan-pathrika-41st-convocation.webp",
+       "label": "Rajasthan Patrika: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-sakshi-41st-convocation.webp",
+       "label": "Sakshi: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-the-hindu-41st-convocation.webp",
+       "label": "The Hindu: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-the-hindu-tamil-41st-convocation.webp",
+       "label": "The Hindu Tamil: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-the-new-indian-express-41st-convocation.webp",
+       "label": "The New Indian Express: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-the-new-indian-express-online-41st-convo.webp",
+       "label": "The New Indian Express (online): media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-trinity-mirror-41st-convocation.webp",
+       "label": "Trinity Mirror: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-uni-41st-convocation.webp",
+       "label": "UNI: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-vr-news.webp",
+       "label": "VR News: media coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-z-tamil-41st-convocation-2048x922.webp",
+       "label": "Zee Tamil: TV coverage of SRIHER's 41st Convocation, April 2026"
+      },
+      {
+       "src": "/img/photos/9-conv-medical-buyer-convocation-2026.webp",
+       "label": "Medical Buyer: media coverage of SRIHER's 41st Convocation, April 2026"
+      }
+     ],
+     "evidence": [
+      {
+       "code": "News",
+       "title": "41st Convocation of SRIHER, April 2026 (SRIHER press release)",
+       "url": "https://sriramachandra.edu/press-release/41-st-convocation-of-sri-ramachandra-institute-of-higher-education-and-research-sriher/"
+      },
+      {
+       "code": "17.3.9",
+       "title": "SDG 9 Industry, Innovation and Infrastructure",
+       "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/1b7914d5-f96e-4875-9f74-5341bd4b9596.pdf"
+      },
+      {
+       "code": "PR",
+       "title": "Tamil press release: 41st Convocation, April 2026 (PDF)",
+       "url": "https://media.sriramachandra.edu/ms/storage/2026/04/Tamil-PR-CONVOCATION-APRIL-2026.pdf"
+      },
+      {
+       "code": "News",
+       "title": "The Hindu: 41st Convocation coverage (clipping)",
+       "url": "https://media.sriramachandra.edu/ms/storage/2026/04/The-Hindu-41st-Convocation.jpg"
+      },
+      {
+       "code": "News",
+       "title": "The New Indian Express: 41st Convocation coverage (clipping)",
+       "url": "https://media.sriramachandra.edu/ms/storage/2026/04/The-New-Indian-Express-41st-Convocation.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "n": 13,
    "name": "Climate Action",
    "color": "#3F7E44",
