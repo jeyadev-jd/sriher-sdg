@@ -925,3 +925,6 @@ body:has(.print-book) main { padding: 0; }
 .pg .ph { aspect-ratio: 16/9; }
 .pg .strip { max-height: 5.2em; }
 .pg .strip > * { aspect-ratio: 16/10 !important; height: auto; }
+/* cover: kicker sits right under logo, icons go to bottom */
+.pg-cover .cv-kicker { margin-top: 1.1em; }
+.pg-cover .cv-goals { margin-top: auto; }

@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="wrap grid">
         <div>
           <span style={{ display: "inline-flex" }}>
-            <Image src="/img/sriher-logo-hd-white.png" alt="SRIHER" width={1600} height={181} style={{ width: 230, height: "auto" }} />
+            <Image src="/img/sriher-logo-hd-white.png" alt="SRIHER" width={1582} height={181} style={{ width: 230, height: "auto" }} />
           </span>
           <p style={{ marginTop: "1rem", lineHeight: 1.7, fontSize: ".92rem", maxWidth: "44ch" }}>
             {site.university} (Deemed to be University), Porur, Chennai. NAAC A++, UGC Category I.
