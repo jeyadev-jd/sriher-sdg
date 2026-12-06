@@ -879,3 +879,12 @@ main img:not([src*="sdg-"]):not([src*="logo"]):not([src*="/icons/"]) {
 .pg-stats b { font-size: 1.15em !important; }
 .pg-stats span { font-size: .5em !important; }
 .bk-face .pg:not(.pg-cover)::before { z-index: 4; }
+/* book: smaller body text, slimmer footer */
+.pg p { font-size: .68em; line-height: 1.55; }
+.pg h3 { font-size: .95em; }
+.pg h2 { font-size: 1.35em; }
+.pg .codes a { font-size: .58em; }
+.pg-foot { font-size: .4em; padding: 1em 6% 1.3em; gap: .8em; }
+.pg-foot .pf-logo { height: 2.2em !important; }
+.pg-foot .pf-line { border-top-width: 1.5px; }
+.pg:not(.pg-cover):not(.pg-div):not(.pg-back) { padding-bottom: 10% !important; }
