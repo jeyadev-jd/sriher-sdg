@@ -15,7 +15,7 @@ const links = [
 const more = [
   { href: "/stories", label: "Stories", d: "News of SDG action at SRIHER" },
   { href: "/about", label: "About", d: "Our approach and how we report" },
-  { href: "/recognition", label: "Recognition & partners", d: "Accreditations, awards, MoUs" },
+  { href: "/recognition", label: "Recognition", d: "Accreditations, awards, MoUs" },
   { href: "/evidence", label: "Evidence & reports", d: "All evidence files, searchable" },
 ];
 const all = [...links, ...more];
@@ -136,9 +136,14 @@ export default function Header() {
             </Link>
           ))}
         </div>
-        {all.map((l) => <Link key={l.href} href={l.href}>{l.label}</Link>)}
-        <a href="https://sriramachandra.edu/">Main website: sriramachandra.edu ↗</a>
-        <button className="btn btn-red" onClick={() => { setOpen(false); openBook(); }} style={{ justifyContent: "center", marginTop: ".5rem" }}>Open the Report Book</button>
+        <span className="drawer-label">Explore</span>
+        <div className="drawer-links">
+          {all.map((l) => <Link key={l.href} href={l.href}>{l.label}</Link>)}
+        </div>
+        <div className="drawer-foot">
+          <a className="drawer-main" href="https://sriramachandra.edu/">sriramachandra.edu ↗</a>
+          <button className="btn btn-red" onClick={() => { setOpen(false); openBook(); }}>Open the Report Book</button>
+        </div>
       </nav>
     </>
   );
