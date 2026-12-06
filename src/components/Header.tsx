@@ -68,7 +68,7 @@ export default function Header() {
         <div className="wrap hdr-bar">
           <div className="hdr-brand">
             <a href="https://sriramachandra.edu/" aria-label="Sri Ramachandra main website">
-            <Image src={onDark ? "/img/sriher-logo-white-v2.png" : "/img/sriher-logo-color.png"} alt="Sri Ramachandra Institute of Higher Education and Research" width={593} height={95} priority />
+            <Image src={onDark ? "/img/sriher-logo-hd-white.png" : "/img/sriher-logo-hd.png"} alt="Sri Ramachandra Institute of Higher Education and Research" width={1600} height={181} priority />
             </a>
             <Link href="/" className="hdr-tag" aria-label="SDG Impact home">SDG<br />Impact</Link>
           </div>

@@ -52,7 +52,7 @@ export const orgLd = {
   name: ORG,
   alternateName: ["SRIHER", "Sri Ramachandra University", "Sri Ramachandra"],
   url: MAIN,
-  logo: `${BASE}/img/sriher-logo-color.png`,
+  logo: `${BASE}/img/sriher-logo-hd.png`,
   address: { "@type": "PostalAddress", streetAddress: "No.1, Ramachandra Nagar", addressLocality: "Porur, Chennai", addressRegion: "Tamil Nadu", postalCode: "600116", addressCountry: "IN" },
   sameAs: [MAIN, "https://www.instagram.com/sriher.official/"],
 };

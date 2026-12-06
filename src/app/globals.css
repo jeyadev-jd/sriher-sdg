@@ -904,3 +904,12 @@ body:has(.print-book) main { padding: 0; }
 .print-sheet .bk-face { transform: none !important; backface-visibility: visible !important; }
 @media print { .print-sheet:last-child { break-after: auto; } }
 .bk-dl { height: 40px; padding: 0 .9rem; border-radius: 12px; display: inline-flex; align-items: center; gap: .4rem; background: var(--red, #bf2228); color: #fff; font-weight: 700; font-size: .85rem; transition: filter .2s; } .bk-dl:hover { filter: brightness(1.1); }
+/* divider pages: SDG keywords + targets */
+.pg-div .n { font-size: 4.6em; }
+.pg-div h2 { font-size: 1.6em; margin-bottom: .5em; }
+.pg-div .div-intro { margin-top: auto !important; font-size: .64em !important; line-height: 1.55; color: #fff !important; }
+.pg-div .div-kw { display: flex; flex-wrap: wrap; gap: .35em; margin-top: .9em; }
+.pg-div .div-kw span { font-size: .48em; font-weight: 700; padding: .35em .8em; border-radius: 999px; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.35); text-transform: capitalize; }
+.pg-div .div-tg { font-size: .5em; margin-top: .9em; opacity: .95; letter-spacing: .02em; }
+.pg-div .div-tg b { text-transform: uppercase; letter-spacing: .12em; margin-right: .4em; }
+.pg-div .div-un { margin-top: .9em !important; font-size: .55em !important; font-style: italic; opacity: .85; }

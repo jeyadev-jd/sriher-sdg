@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { CSSProperties, ReactNode } from "react";
 import { goals, site, shortName, tagline, goalHero } from "@/data/site";
+import { extraKeywords, targets } from "@/data/targets";
 
 type PageDef = { key: string; goal?: number; color?: string; render: (no: number, go: (p: number) => void) => ReactNode };
 
@@ -21,7 +22,7 @@ export function buildPages(): { pages: PageDef[]; chapter: Record<number, number
         </div>
         <div className="cv-stripe">{goals.map((g) => <i key={g.n} style={{ background: g.color }} />)}</div>
         <div className="cv-body">
-          <Image className="cv-logo" src="/img/sriher-logo-color.png" alt="Sri Ramachandra Institute of Higher Education and Research" width={190} height={30} />
+          <Image className="cv-logo" src="/img/sriher-logo-hd.png" alt="Sri Ramachandra Institute of Higher Education and Research" width={1600} height={181} />
           <span className="cv-kicker">Sustainable Development Goals</span>
           <h1>Impact<br /><em>Report</em></h1>
           <p>Verified activity across six goals · {site.period}</p>
@@ -70,7 +71,14 @@ export function buildPages(): { pages: PageDef[]; chapter: Record<number, number
             <div className="ic"><Image src={g.icon} alt={`SDG ${g.n}`} fill sizes="80px" /></div>
             <div className="n">{g.n}</div>
             <h2>{g.name}</h2>
-            <p>{tagline[g.n]}</p>
+            <p className="div-intro">{g.intro}</p>
+            <div className="div-kw">
+              {(extraKeywords[g.n] ?? []).slice(0, 8).map((k) => <span key={k}>{k}</span>)}
+            </div>
+            <div className="div-tg">
+              <b>UN targets</b> {(targets[g.n] ?? []).map(([t]) => t).join(" · ")}
+            </div>
+            <p className="div-un">{tagline[g.n]}</p>
           </div>
         </div>
       ),
@@ -347,7 +355,7 @@ export default function Book({ startGoal, onClose }: { startGoal?: number; onClo
 function Foot({ no, label }: { no: number; label: string }) {
   return (
     <div className="pg-foot">
-      <Image className="pf-logo" src="/img/sriher-emblem.png" alt="" width={110} height={65} />
+      <Image className="pf-logo" src="/img/sriher-emblem-hd.png" alt="" width={300} height={176} />
       <span className="pf-line" />
       <span className="pf-txt">{label}</span>
       <span className="pf-no">{no}</span>
