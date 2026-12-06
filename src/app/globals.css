@@ -928,3 +928,4 @@ body:has(.print-book) main { padding: 0; }
 /* cover: kicker sits right under logo, icons go to bottom */
 .pg-cover .cv-kicker { margin-top: 1.1em; }
 .pg-cover .cv-goals { margin-top: auto; }
+.pg-cover h1 { font-size: 2.3em; white-space: nowrap; }

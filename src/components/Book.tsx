@@ -24,7 +24,7 @@ export function buildPages(): { pages: PageDef[]; chapter: Record<number, number
         <div className="cv-body">
           <Image className="cv-logo" src="/img/sriher-logo-hd.png" alt="Sri Ramachandra Institute of Higher Education and Research" width={1582} height={181} />
           <span className="cv-kicker">Sustainable Development Goals</span>
-          <h1>Impact<br /><em>Report</em></h1>
+          <h1>Impact <em>Report</em></h1>
           <p>Verified activity across six goals · {site.period}</p>
           <div className="cv-goals">
             {goals.map((g) => (
