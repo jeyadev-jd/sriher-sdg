@@ -705,7 +705,7 @@ a.hdr-tag:hover { opacity: 1; }
 .pg-cover .cv-stripe { display: flex; height: 7px; flex: none; }
 .pg-cover .cv-stripe i { flex: 1; }
 .pg-cover .cv-body { flex: 1; display: flex; flex-direction: column; padding: 7% 9% 8%; }
-.pg-cover .cv-logo { width: 46%; height: auto; }
+.pg-cover .cv-logo { width: 72%; height: auto; }
 .pg-cover .cv-kicker { margin-top: auto; font-size: .62em; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: var(--red); }
 .pg-cover h1 { margin-top: .25em; font-size: 3em; font-weight: 800; letter-spacing: -0.05em; line-height: .92; color: var(--navy-900); }
 .pg-cover h1 em { font-style: normal; color: var(--navy); }
@@ -888,3 +888,19 @@ main img:not([src*="sdg-"]):not([src*="logo"]):not([src*="/icons/"]) {
 .pg-foot .pf-logo { height: 2.2em !important; }
 .pg-foot .pf-line { border-top-width: 1.5px; }
 .pg:not(.pg-cover):not(.pg-div):not(.pg-back) { padding-bottom: 10% !important; }
+/* print book (PDF source) */
+body:has(.print-book) :is(.hdr, .footer, .book-fab, .mnav) { display: none !important; }
+body:has(.print-book) main { padding: 0; }
+.print-book { background: #555; display: grid; gap: 20px; justify-content: center; padding: 20px 0; }
+.print-sheet { width: 794px; height: 1123px; position: relative; overflow: hidden; background: #fff; }
+.print-sheet .pg-wrap { position: absolute; inset: 0; }
+@media print {
+  @page { size: 794px 1123px; margin: 0; }
+  .print-book { background: none; gap: 0; padding: 0; display: block; }
+  .print-sheet { break-after: page; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .rv img, main img { opacity: 1 !important; transform: none !important; filter: none !important; }
+}
+.print-sheet .bk-face { transform: none !important; backface-visibility: visible !important; }
+@media print { .print-sheet:last-child { break-after: auto; } }
+.bk-dl { height: 40px; padding: 0 .9rem; border-radius: 12px; display: inline-flex; align-items: center; gap: .4rem; background: var(--red, #bf2228); color: #fff; font-weight: 700; font-size: .85rem; transition: filter .2s; } .bk-dl:hover { filter: brightness(1.1); }

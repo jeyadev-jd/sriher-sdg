@@ -7,7 +7,7 @@ import { goals, site, shortName, tagline, goalHero } from "@/data/site";
 
 type PageDef = { key: string; goal?: number; color?: string; render: (no: number, go: (p: number) => void) => ReactNode };
 
-function buildPages(): { pages: PageDef[]; chapter: Record<number, number> } {
+export function buildPages(): { pages: PageDef[]; chapter: Record<number, number> } {
   const pages: PageDef[] = [];
   const chapter: Record<number, number> = {};
 
@@ -288,6 +288,7 @@ export default function Book({ startGoal, onClose }: { startGoal?: number; onClo
           <button onClick={prev} disabled={flipped === 0} aria-label="Previous page"><Ico d="M15 18l-6-6 6-6" /></button>
           <button onClick={next} disabled={flipped >= maxFlip} aria-label="Next page"><Ico d="M9 18l6-6-6-6" /></button>
           <button onClick={() => go(0)} aria-label="Back to cover"><Ico d="M3 12l9-9 9 9M5 10v10h14V10" /></button>
+          <a className="bk-dl" href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/sriher-sdg-report-2025-26.pdf`} download aria-label="Download PDF"><Ico d="M12 4v11M7 10l5 5 5-5M5 20h14" /><span>PDF</span></a>
           <button onClick={toggleFs} aria-label={fs ? "Exit full screen" : "Full screen"}>
             <Ico d={fs ? "M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" : "M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"} />
           </button>
