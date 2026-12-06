@@ -913,3 +913,15 @@ body:has(.print-book) main { padding: 0; }
 .pg-div .div-tg { font-size: .5em; margin-top: .9em; opacity: .95; letter-spacing: .02em; }
 .pg-div .div-tg b { text-transform: uppercase; letter-spacing: .12em; margin-right: .4em; }
 .pg-div .div-un { margin-top: .9em !important; font-size: .55em !important; font-style: italic; opacity: .85; }
+/* divider readability: calmer photo + dark scrim */
+.pg-div .img { opacity: .22; filter: grayscale(1) blur(1.5px); }
+.pg-div::after { content: ""; display: block !important; position: absolute; inset: 0; z-index: 1; border: 0 !important;
+  background: linear-gradient(180deg, rgba(0,0,0,.18) 0%, rgba(0,0,0,.32) 45%, rgba(0,0,0,.55) 100%); }
+.pg-div .in { text-shadow: 0 1px 3px rgba(0,0,0,.35); }
+.pg-div .div-kw span { background: rgba(0,0,0,.28); border-color: rgba(255,255,255,.45); }
+/* photo grids: crop evenly, top-aligned */
+.gal-item img, .frow-ph > img { object-fit: cover; object-position: center top; }
+/* book content pages: keep text clear of footer */
+.pg .ph { aspect-ratio: 16/9; }
+.pg .strip { max-height: 5.2em; }
+.pg .strip > * { aspect-ratio: 16/10 !important; height: auto; }
