@@ -52,7 +52,7 @@ export default function Footer() {
           <Link href="/recognition">Recognition &amp; partners</Link>
           <Link href="/stories">Stories</Link>
           <Link href="/evidence">Evidence &amp; reports</Link>
-          <a href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/sriher-sdg-report-2025-26.pdf`} download>Download report (PDF)</a>
+          <a href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/reports/SRIHER-SDG-Impact-Report-2025-26.pdf`} download>Download report (PDF)</a>
         </div>
         <div>
           <h4>SRIHER</h4>

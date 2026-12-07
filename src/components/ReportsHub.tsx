@@ -32,7 +32,7 @@ const editions: Edition[] = [
     tag: "Current · SDG 2027 submission",
     period: site.period,
     cover: "/img/photos/campus-aerial.webp",
-    pdf: "/sriher-sdg-report-2025-26.pdf",
+    pdf: "/reports/SRIHER-SDG-Impact-Report-2025-26.pdf",
     goals: goals.map((g) => g.n),
     current: true,
   },
