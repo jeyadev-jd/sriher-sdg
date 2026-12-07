@@ -189,23 +189,13 @@ Skip for GitHub Pages, Amplify, Azure, Netlify and Cloudflare: they build by the
 - [ ] **5.6** Add an "SDG Impact" link on sriramachandra.edu.in (menu or footer). Biggest single help for ranking.
 - [ ] **5.7** Add the link to SRIHER's Instagram / LinkedIn / Facebook bios or a post.
 
-## Part 6 — Confirm with IQAC before launch
+## Part 6 — Policy decisions
 
-- [ ] **6.1** Figures flagged as not matching the evidence files exactly.
-- [ ] **6.2** SDG 9: say CEFTE is the *only* GLP-accredited centre in India? (site says only "GLP accreditation").
-- [ ] **6.3** SDG 9: patent figure to lead with (IQAC 109 filings vs convocation 65 patents + 71 copyrights).
-- [ ] **6.4** SDG 5 Highlight 05: one photo has a "World Breastfeeding Week-2024" banner (outside July 2025 – June 2026).
-- [ ] **6.5** SDG 5 Highlight 06: staff yoga photo used as a general well-being image.
-- [ ] **6.6** Contact page phone numbers and registrar / VC emails are the ones to publish.
-- [ ] **6.7** Campus map position in the page tags (13.0383, 80.1398): correct it in `src/lib/seo.ts` if IT has exact coordinates.
-
-## Part 7 — Policy decisions
-
-- [ ] **7.1** `robots.txt` **allows** search engines and AI crawlers (ChatGPT, Claude, Perplexity, Gemini) so SDG work shows in AI answers.
+- [ ] **6.1** `robots.txt` **allows** search engines and AI crawlers (ChatGPT, Claude, Perplexity, Gemini) so SDG work shows in AI answers.
       To block AI crawlers, edit `src/app/robots.ts`.
-- [ ] **7.2** The contact page embeds a Google Map from google.com. To remove it, edit `src/app/contact/page.tsx`.
+- [ ] **6.2** The contact page embeds a Google Map from google.com. To remove it, edit `src/app/contact/page.tsx`.
 
-## Part 8 — Later updates
+## Part 7 — Later updates
 
 1. Edit content (`README.md` section 5: `src/data/content.json`, `site.ts`, `stories.json`).
 2. GitHub Pages / Amplify / Azure / Netlify / Cloudflare: push to `main`; it rebuilds in about 3 minutes.
