@@ -45,3 +45,4 @@ AGENTS.md
 
 # LaTeX report builder: kept on this computer only
 /latex/
+src/proxy.ts.static-build
