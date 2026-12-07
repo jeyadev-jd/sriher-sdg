@@ -19,25 +19,30 @@ const parse = (slug: string) => {
 };
 
 const metaDesc: Record<number, string> = {
-  3: "SDG 3 Good Health and Well-being at SRIHER, Chennai: community health outreach, free medical camps, disease prevention, mental health support and a smoke-free campus.",
-  4: "SDG 4 Quality Education at SRIHER: expanding access to quality education, lifelong learning, vocational training, free resources and inclusive education.",
-  5: "SDG 5 Gender Equality at SRIHER: women's access and leadership, mentoring, non-discrimination, maternity, paternity leave and childcare.",
-  6: "SDG 6 Clean Water and Sanitation at SRIHER: sustainable water management, wastewater treatment, 53.4% water recycling and lake restoration.",
-  9: "SDG 9 Industry, Innovation and Infrastructure at SRIHER, Chennai: university–industry partnerships in AI digital health and robotic surgery, patents and technology transfer, a BIRAC BioNEST incubator with 40+ start-ups, sponsored research labs and GLP pre-clinical research.",
-  13: "SDG 13 Climate Action at SRIHER: Climate Action Plan, low-carbon energy audits, climate resilience, climate education and air-quality monitoring.",
-  17: "SDG 17 Partnerships for the Goals at SRIHER: government policy engagement, cross-sector collaboration, international research partnerships and NGOs.",
+  3: "SRIHER's SDG 3 work, 2025–26: 801 outreach activities reaching 64,000+ people, free medical camps, student mental health support and a smoke-free campus.",
+  4: "SRIHER's SDG 4 work, 2025–26: free open learning resources, public lectures, lifelong and vocational training, and school outreach in Chennai, with evidence.",
+  5: "SRIHER's SDG 5 work, 2025–26: women's access and leadership, mentoring, anti-harassment policy, maternity and childcare support, with evidence documents.",
+  6: "SRIHER's SDG 6 work, 2025–26: a 149-acre campus that recycles 53.4% of its water, rainwater harvesting, water-use tracking and community outreach, with evidence.",
+  9: "SRIHER's SDG 9 work, 2025–26: AI digital health and robotic surgery partnerships, patents, a BIRAC BioNEST incubator with 40+ start-ups and GLP research labs.",
+  13: "SRIHER's SDG 13 work, 2025–26: a Climate Action Plan, energy audits, climate and health research, and 4,045 saplings planted with NGO partners, with evidence.",
+  17: "SRIHER's SDG 17 work, 2025–26: government policy input, cross-sector dialogue, global research collaboration, NGO partnerships and SDG reporting, with evidence.",
 };
 
 export async function generateMetadata({ params }: PageProps<"/[slug]">): Promise<Metadata> {
   const g = parse((await params).slug);
   if (!g) return {};
+  // full title kept under 60 characters (no " | SRIHER SDG" suffix)
+  const t = `SDG ${g.n}: ${g.name} | SRIHER${g.name.length < 34 ? " Chennai" : ""}`;
   const meta = pageMeta({
     path: `/${slugOf(g.n)}`,
-    title: `SDG ${g.n}: ${g.name} at SRIHER (2025–26)`,
-    description: `${metaDesc[g.n]} ${g.sections.length} verified highlights, ${g.reports.length} evidence documents (${site.period}).`,
+    title: t,
+    description: metaDesc[g.n],
     image: goalHero[g.n],
     keywords: [`SDG ${g.n} ${g.name}`, ...goalKeywords(g.n)],
   });
+  meta.title = { absolute: t };
+  if (meta.openGraph) meta.openGraph.title = t;
+  if (meta.twitter) meta.twitter.title = t;
   meta.alternates = { ...meta.alternates, types: { "text/markdown": `/ai/${slugOf(g.n)}.md` } };
   return meta;
 }

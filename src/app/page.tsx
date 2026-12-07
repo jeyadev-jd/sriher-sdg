@@ -4,13 +4,14 @@ import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import Counter from "@/components/Counter";
+import GoalCarousel from "@/components/GoalCarousel";
 import HeroSlides from "@/components/HeroSlides";
 import Icon from "@/components/Icon";
 import KeywordTabs from "@/components/KeywordTabs";
 import { goals, heroSlides, keywords, pillars, shortName, site, slugOf, goalHero } from "@/data/site";
 
 export const metadata: Metadata = {
-  ...pageMeta({ path: "/", title: "SRIHER SDG Impact Report 2025–26", description: "How Sri Ramachandra Institute of Higher Education and Research (SRIHER), Chennai, works on SDG 3, 4, 5, 6, 9, 13 and 17, verified activity, photographs and evidence for July 2025 – June 2026." }),
+  ...pageMeta({ path: "/", title: "SRIHER SDG Impact Report 2025–26", description: "How SRIHER, Chennai, works on SDG 3, 4, 5, 6, 9, 13 and 17: verified 2025–26 activity in health, education, water, innovation and climate, with evidence." }),
   title: { absolute: "SRIHER SDG Impact Report 2025–26 | Sustainable Development Goals" },
 };
 
@@ -39,7 +40,7 @@ export default function Home() {
               <span style={{ color: "var(--sun)" }}>Action</span> for the planet.
             </h1>
             <p>
-              How Sri Ramachandra turns seven UN Sustainable Development Goals: SDG 3, 4, 5, 6, 9, 13 and 17, into everyday work:
+              How Sri Ramachandra turns seven UN Sustainable Development Goals: <strong>SDG 3, 4, 5, 6, 9, 13 and 17</strong>, into everyday work:
               in its hospital, its classrooms, its villages and its 149-acre green campus.
             </p>
             <div className="ctas">
@@ -101,13 +102,13 @@ export default function Home() {
         <div className="wrap">
           <div className="sec-head">
             <span className="eyebrow rv">Our seven goals</span>
-            <h2 className="h-lg rv">Six Sustainable Development Goals. <span className="accent">One shared commitment.</span></h2>
+            <h2 className="h-lg rv">Seven Sustainable Development Goals. <span className="accent">One shared commitment.</span></h2>
             <div className="squiggle rv" />
-            <p className="lead rv">Verified SDG work from {site.period} on good health, quality education, gender equality, clean water, climate action and partnerships, with photographs and the evidence submitted to THE Impact Rankings.</p>
+            <p className="lead rv">Verified SDG work from {site.period} on good health, quality education, gender equality, clean water, industry and innovation, climate action and partnerships, with photographs and the evidence submitted to THE Impact Rankings.</p>
           </div>
-          <div className="goal-grid">
-            {goals.map((g, i) => (
-              <Link key={g.n} href={`/${slugOf(g.n)}`} className="gcard rv" style={{ "--g": g.color, "--d": `${(i % 3) * 0.08}s` } as CSSProperties}>
+          <GoalCarousel items={goals.map((g) => ({ n: g.n, name: g.name, short: shortName[g.n], icon: g.icon, color: g.color }))} label="SRIHER's seven Sustainable Development Goals">
+            {goals.map((g) => (
+              <Link key={g.n} href={`/${slugOf(g.n)}`} className="gcard" style={{ "--g": g.color } as CSSProperties}>
                 <div className="ph">
                   <Image src={goalHero[g.n]} alt="" fill sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 33vw" />
                   <span className="num">{String(g.n).padStart(2, "0")}</span>
@@ -121,7 +122,7 @@ export default function Home() {
                 <div className="bar" />
               </Link>
             ))}
-          </div>
+          </GoalCarousel>
         </div>
       </section>
 
