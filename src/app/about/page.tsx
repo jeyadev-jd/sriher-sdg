@@ -81,7 +81,7 @@ export default function About() {
           <div className="goal-strip">
             {goals.map((g) => (
               <Link key={g.n} href={`/${slugOf(g.n)}`} className="rv-s" style={{ "--g": g.color } as CSSProperties}>
-                <Image src={g.icon} alt={`SDG ${g.n}`} width={120} height={120} />
+                <Image src={g.icon} alt={`SDG ${g.n}: ${g.name}`} width={120} height={120} />
                 <span>{g.name}</span>
               </Link>
             ))}

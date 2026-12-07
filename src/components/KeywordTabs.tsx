@@ -14,7 +14,7 @@ export default function KeywordTabs({ groups }: { groups: G[] }) {
       <div className="kw-tabs" role="tablist">
         {groups.map((x) => (
           <button key={x.n} role="tab" aria-selected={x.n === sel} onClick={() => setSel(x.n)} onMouseEnter={() => setSel(x.n)} onFocus={() => setSel(x.n)} style={{ "--g": x.color } as CSSProperties}>
-            <Image src={x.icon} alt={`SDG ${x.n}`} width={80} height={80} />{x.short}
+            <Image src={x.icon} alt={`SDG ${x.n} icon`} width={80} height={80} />{x.short}
           </button>
         ))}
       </div>

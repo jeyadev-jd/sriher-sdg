@@ -62,7 +62,7 @@ function goalChapter(goal: number, year: number, offset: number, kp: string): Pa
         <div className="img"><Image src={cover} alt="SDG report cover photo, SRIHER" fill sizes="50vw" /></div>
         <div className="in">
           <span className="arch-yr">SDG {year} report</span>
-          <div className="ic"><Image src={g.icon} alt={`SDG ${goal}`} fill sizes="80px" /></div>
+          <div className="ic"><Image src={g.icon} alt={`SDG ${goal} icon`} fill sizes="80px" /></div>
           <div className="n">{goal}</div>
           <h2>{g.name}</h2>
           <p className="div-intro">{r.lead}</p>
@@ -221,7 +221,7 @@ function backPage(key: string, title: string, year: number, period: string): Pag
     key,
     render: () => (
       <div className="pg pg-back">
-        <Image src="/img/sriher-logo-hd.png" alt="SRIHER" width={1582} height={181} style={{ width: "70%", height: "auto" }} />
+        <Image src="/img/sriher-logo-hd.png" alt="Sri Ramachandra Institute of Higher Education and Research logo" width={1582} height={181} style={{ width: "70%", height: "auto" }} />
         <h2>{title}</h2>
         <p>Evidence submitted to THE Impact Rankings {year}, covering {period}.</p>
         <p>sriramachandra.edu</p>

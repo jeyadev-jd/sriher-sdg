@@ -31,7 +31,7 @@ export function ReportCover({ photo, badge, kicker = "Sustainable Development Go
         <div className="cv-goals">
           {gs.map((g) => (
             <span key={g.n} style={{ color: g.color }}>
-              <Image src={g.icon} alt={`SDG ${g.n}`} width={120} height={120} quality={95} />
+              <Image src={g.icon} alt={`SDG ${g.n}: ${g.name}`} width={120} height={120} quality={95} />
             </span>
           ))}
         </div>
@@ -81,7 +81,7 @@ export function buildPages(): { pages: PageDef[]; chapter: Record<number, number
         <div className="pg pg-div">
           <div className="img"><Image src={goalHero[g.n]} alt={`SDG ${g.n} ${g.name} at SRIHER`} fill sizes="50vw" /></div>
           <div className="in">
-            <div className="ic"><Image src={g.icon} alt={`SDG ${g.n}`} fill sizes="80px" /></div>
+            <div className="ic"><Image src={g.icon} alt={`SDG ${g.n}: ${g.name}`} fill sizes="80px" /></div>
             <div className="n">{g.n}</div>
             <h2>{g.name}</h2>
             <p className="div-intro">{g.intro}</p>

@@ -112,7 +112,7 @@ export default function Home() {
                 <div className="ph">
                   <Image src={goalHero[g.n]} alt={`SDG ${g.n} ${g.name} activity at SRIHER`} fill sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 33vw" />
                   <span className="num">{String(g.n).padStart(2, "0")}</span>
-                  <span className="icon"><Image src={g.icon} alt={`SDG ${g.n}`} fill sizes="58px" /></span>
+                  <span className="icon"><Image src={g.icon} alt={`SDG ${g.n}: ${g.name}`} fill sizes="58px" /></span>
                 </div>
                 <div className="body">
                   <h3>{g.name}</h3>
