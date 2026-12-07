@@ -3,7 +3,8 @@ import { goals, keywords, site, slugOf, tagline, type Goal } from "@/data/site";
 import { extraKeywords, targets } from "@/data/targets";
 import stories from "@/data/stories.json";
 
-export const BASE = process.env.SITE_URL ?? "https://sdg.sriramachandra.edu";
+// the address the site is served from: set SITE_URL at build time (the GitHub Pages workflow fills it in from the Pages settings)
+export const BASE = (process.env.SITE_URL || "https://sdg.sriramachandra.edu.in").replace(/\/+$/, "");
 export const ORG = "Sri Ramachandra Institute of Higher Education and Research";
 export const MAIN = "https://sriramachandra.edu";
 

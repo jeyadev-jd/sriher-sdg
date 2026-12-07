@@ -17,6 +17,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      site: ${{ steps.pages.outputs.base_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -24,14 +26,17 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # the address this site is published at (github.io/sriher-sdg now, the custom domain once it is set in Pages settings)
+      - id: pages
+        uses: actions/configure-pages@v5
       - name: Build static site
         run: |
           rm -f src/proxy.ts
           npx next build
         env:
           GITHUB_PAGES: "1"
-          NEXT_PUBLIC_BASE_PATH: /sriher-sdg
-          SITE_URL: https://jeyadev-jd.github.io/sriher-sdg
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
           # set these as repository variables once Search Console / Bing issue the codes
           GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
           BING_SITE_VERIFICATION: ${{ vars.BING_SITE_VERIFICATION }}
@@ -52,15 +57,16 @@ jobs:
 
   # tell Bing, Yandex and other IndexNow search engines that the pages changed, so they recrawl soon
   notify:
-    needs: deploy
+    needs: [build, deploy]
     runs-on: ubuntu-latest
     steps:
       - name: Ping IndexNow with every sitemap URL
         run: |
-          SITE=https://jeyadev-jd.github.io/sriher-sdg
+          SITE="${{ needs.build.outputs.site }}"
+          HOST=$(echo "$SITE" | sed -E 's#https?://([^/]+).*#\1#')
           KEY=45dd64a91513ecbf7ca872651c3b19d8
           sleep 30
           URLS=$(curl -s "$SITE/sitemap.xml" | grep -o '<loc>[^<]*' | sed 's/<loc>//' | jq -R . | jq -s -c .)
           curl -s -o /dev/null -w "IndexNow: %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
             -H "Content-Type: application/json; charset=utf-8" \
-            -d "{\"host\":\"jeyadev-jd.github.io\",\"key\":\"$KEY\",\"keyLocation\":\"$SITE/$KEY.txt\",\"urlList\":$URLS}" || true
+            -d "{\"host\":\"$HOST\",\"key\":\"$KEY\",\"keyLocation\":\"$SITE/$KEY.txt\",\"urlList\":$URLS}" || true

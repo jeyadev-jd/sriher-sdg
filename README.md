@@ -11,7 +11,7 @@ PORT=3000 npm start      # production server
 npm run dev              # live reload while editing
 ```
 
-Set `SITE_URL` (e.g. `https://sdg.sriramachandra.edu`) for sitemap / social links.
+Set `SITE_URL` (default `https://sdg.sriramachandra.edu.in`) for canonical links, sitemap and social tags. On GitHub Pages the workflow reads the address and path from the Pages settings, so a custom domain is picked up automatically.
 
 ## Where things are
 
