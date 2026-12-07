@@ -3,11 +3,11 @@
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import Link from "next/link";
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { CSSProperties } from "react";
 import { getGoal, goalHero, goals, shortName, site, slugOf } from "@/data/site";
 import { archiveFor, archiveYears, editionGoals } from "./archiveBook";
-import { buildPdfBook, pdfOf, preloadPdfBook } from "./pdfBook";
+import { buildPdfBook, pdfOf, preloadPdfBook, warmPdfBooks } from "./pdfBook";
 import { ReportCover } from "./Book";
 
 const Book = dynamic(() => import("./Book"), { ssr: false });
@@ -67,6 +67,13 @@ export default function ReportsHub() {
   const [open, setOpen] = useState<{ year: number; goal?: number } | null>(null);
   const shelf = useRef<HTMLDivElement>(null);
   const ed = editions.find((e) => e.year === sel)!;
+
+  // get the flipbook code and the first pages ready while the reader looks at the page
+  useEffect(() => {
+    warmPdfBooks();
+    const t = setTimeout(() => { import("./Book"); }, 600);
+    return () => clearTimeout(t);
+  }, []);
 
   const book = useMemo(() => {
     if (!open) return null;
@@ -168,7 +175,7 @@ export default function ReportsHub() {
                     <div className="arch-btns">
                       <button className="btn btn-primary" onClick={() => read(ed.year, n)}>Read</button>
                       {pdfOf(ed.year, n) && <a className="btn btn-ghost" href={`${BASE}${pdfOf(ed.year, n)}`} download>PDF</a>}
-                      <Link className="rh-goal-link" href={`/${slugOf(n)}`}>SDG {n} page →</Link>
+                      {ed.current && <Link className="rh-goal-link" href={`/${slugOf(n)}`}>SDG {n} page →</Link>}
                     </div>
                   </div>
                 </article>

@@ -1330,10 +1330,10 @@ body:has(.drawer.open) { overflow: hidden; }
 .pg-fit .ao-ph + p.std { margin-top: .9em; }
 .pg-fit > .codes { margin-top: .6em; }
 /* report books made from the PDF: one page image per page */
-.pg.pg-pdf { padding: 0; background: #fff; }
+.pg.pg-pdf { padding: 0; background-color: #fff; }
 .pg.pg-pdf img { width: 100%; height: 100%; object-fit: contain; display: block; user-select: none; }
 /* PDF page images: full bleed, no coloured edge strip, no page padding */
-.bk-face .pg.pg-pdf:not(.pg-cover):not(.pg-div):not(.pg-back), .pg.pg-pdf { padding: 0 !important; background: #fff !important; }
+.bk-face .pg.pg-pdf:not(.pg-cover):not(.pg-div):not(.pg-back), .pg.pg-pdf { padding: 0 !important; background-color: #fff !important; }
 .pg.pg-pdf img { position: absolute; inset: 0; }
 .bk-face .pg.pg-pdf::before, .bk-face .pg.pg-pdf::after { display: none !important; content: none !important; }
 .bk-face:has(.pg-pdf)::after { display: none; }
@@ -1557,3 +1557,14 @@ body:has(.bk-overlay) .book-fab, body:has(.bk-overlay) .tip { display: none !imp
 .bk-stage { touch-action: none !important; }
 .bk-chapters { touch-action: pan-x; }
 .bk-range input { touch-action: pan-x; }
+/* flipbook pages: blurred preview shows at once, the sharp page fades in over it */
+.bk-face .pg.pg-pdf:not(.x) { background-size: 100% 100%; background-repeat: no-repeat; background-color: #fff; }
+.pg.pg-pdf img { opacity: 0; transition: opacity .25s ease; }
+.pg.pg-pdf img.in { opacity: 1; }
+/* hero on phones: all seven goal icons on one line; background photo dimmed and softly blurred so the text reads cleanly */
+@media (max-width: 700px) {
+  .hero .chips { display: grid !important; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: .3rem !important; width: 100%; max-width: 100%; flex-wrap: nowrap; }
+  .hero .chips a { width: 100% !important; height: auto !important; aspect-ratio: 1; }
+  .hero .chips img { width: 100% !important; height: 100% !important; }
+  .hero::after { background: linear-gradient(180deg, rgba(6,22,38,.55) 0%, rgba(6,22,38,.62) 40%, rgba(6,22,38,.82) 100%) !important; backdrop-filter: blur(2.5px); -webkit-backdrop-filter: blur(2.5px); }
+}

@@ -28,6 +28,16 @@ export function preloadPdfBook(year: number) {
   setTimeout(() => idle(next), 800);
 }
 
+/** on the Reports page: fetch the small previews of every book and the first pages of the current one while the reader looks */
+export function warmPdfBooks() {
+  const idle = (cb: () => void) => ("requestIdleCallback" in window ? (window as Window & { requestIdleCallback: (f: () => void) => void }).requestIdleCallback(cb) : setTimeout(cb, 300));
+  idle(() => {
+    for (const b of Object.values(M)) for (let k = 1; k <= Math.min(4, b.pages); k++) { const i = new Image(); i.src = `${BASE}${b.dir}/t/${String(k).padStart(3, "0")}.webp`; }
+    const cur = M[String(CURRENT_YEAR)];
+    for (let k = 1; k <= Math.min(3, cur.pages); k++) { const i = new Image(); i.src = `${BASE}${cur.dir}/${String(k).padStart(3, "0")}.webp`; }
+  });
+}
+
 export const pdfOf = (year: number, goal?: number) => {
   const b = M[String(year)];
   return goal ? b?.goals[String(goal)]?.pdf : b?.pdf;
@@ -41,8 +51,9 @@ export function buildPdfBook(year: number, goal?: number): { pages: PageDef[]; c
   const pages: PageDef[] = nums.map((k) => ({
     key: `${b.label}-${k}`,
     render: () => (
-      <div className="pg pg-pdf">
-        <img src={`${BASE}${b.dir}/${String(k).padStart(3, "0")}.webp`} alt={`${b.label} report, page ${k}`} loading="eager" decoding="async" fetchPriority="high" draggable={false} />
+      <div className="pg pg-pdf" style={{ backgroundImage: `url(${BASE}${b.dir}/t/${String(k).padStart(3, "0")}.webp)` }}>
+        <img src={`${BASE}${b.dir}/${String(k).padStart(3, "0")}.webp`} alt={`${b.label} report, page ${k}`} loading="eager" decoding="async" fetchPriority="high" draggable={false}
+          onLoad={(e) => e.currentTarget.classList.add("in")} ref={(el) => { if (el?.complete && el.naturalWidth) el.classList.add("in"); }} />
         {(b.links?.[String(k)] ?? []).map((l, i) => (
           <a key={i} className="pg-link" href={l.u} target="_blank" rel="noopener noreferrer" title={l.u}
             style={{ left: `${l.x - 0.5}%`, top: `${l.y - 0.6}%`, width: `${l.w + 1}%`, height: `${l.h + 1.2}%` }}

@@ -216,7 +216,7 @@ export function buildPages(): { pages: PageDef[]; chapter: Record<number, number
     key: "back",
     render: () => (
       <div className="pg pg-back">
-        <Image src="/img/sdg-wheel.png" alt="UN Sustainable Development Goals wheel" width={90} height={90} />
+        <Image src="/img/sdg-wheel.webp" alt="UN Sustainable Development Goals wheel" width={90} height={90} />
         <h2>Thank you</h2>
         <p>Every figure in this book is verified against the evidence submitted for THE Impact Rankings.</p>
         <p>sriramachandra.edu</p>
@@ -407,7 +407,7 @@ export default function Book({ startGoal, onClose, book, title, pdf, fullscreen 
     <div className={`bk-overlay ${closing ? "closing" : ""}`} role="dialog" aria-modal="true" aria-label={title ?? "SDG report book"}>
       <div className="bk-top">
         <div className="t">
-          <Image src="/img/sdg-wheel.png" alt="UN Sustainable Development Goals wheel" width={28} height={28} />
+          <Image src="/img/sdg-wheel.webp" alt="UN Sustainable Development Goals wheel" width={28} height={28} />
           <span>{title ?? `SRIHER Sustainable Development Report · ${site.period}`}</span>
         </div>
         <div className="bk-tools">
