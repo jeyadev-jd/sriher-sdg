@@ -9,6 +9,8 @@ no Node.js, database or VPS is needed on the server.
 Live preview: https://jeyadev-jd.github.io/sriher-sdg/
 Planned address: https://sdg.sriramachandra.edu.in
 
+**IT team: start with `DEPLOY-CHECKLIST.md`** — what to set, add and check before going live.
+
 ---
 
 ## 1. What you need on your own computer
