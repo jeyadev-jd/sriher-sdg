@@ -1,0 +1,8 @@
+# Netlify and Cloudflare Pages: short goal links (ignored by other hosts)
+/sdg3   /sdg-3/   301
+/sdg4   /sdg-4/   301
+/sdg5   /sdg-5/   301
+/sdg6   /sdg-6/   301
+/sdg9   /sdg-9/   301
+/sdg13  /sdg-13/  301
+/sdg17  /sdg-17/  301

@@ -1,0 +1,58 @@
+{
+  "trailingSlash": "auto",
+  "routes": [
+    {
+      "route": "/sdg3",
+      "redirect": "/sdg-3/",
+      "statusCode": 301
+    },
+    {
+      "route": "/sdg4",
+      "redirect": "/sdg-4/",
+      "statusCode": 301
+    },
+    {
+      "route": "/sdg5",
+      "redirect": "/sdg-5/",
+      "statusCode": 301
+    },
+    {
+      "route": "/sdg6",
+      "redirect": "/sdg-6/",
+      "statusCode": 301
+    },
+    {
+      "route": "/sdg9",
+      "redirect": "/sdg-9/",
+      "statusCode": 301
+    },
+    {
+      "route": "/sdg13",
+      "redirect": "/sdg-13/",
+      "statusCode": 301
+    },
+    {
+      "route": "/sdg17",
+      "redirect": "/sdg-17/",
+      "statusCode": 301
+    }
+  ],
+  "responseOverrides": {
+    "404": {
+      "rewrite": "/404.html",
+      "statusCode": 404
+    }
+  },
+  "globalHeaders": {
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "SAMEORIGIN",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains",
+    "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'self' https://www.google.com; frame-ancestors 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+  },
+  "mimeTypes": {
+    ".webmanifest": "application/manifest+json",
+    ".md": "text/markdown"
+  }
+}

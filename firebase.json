@@ -1,0 +1,93 @@
+{
+  "hosting": {
+    "public": "out",
+    "cleanUrls": true,
+    "trailingSlash": true,
+    "redirects": [
+      {
+        "source": "/sdg3",
+        "destination": "/sdg-3/",
+        "type": 301
+      },
+      {
+        "source": "/sdg4",
+        "destination": "/sdg-4/",
+        "type": 301
+      },
+      {
+        "source": "/sdg5",
+        "destination": "/sdg-5/",
+        "type": 301
+      },
+      {
+        "source": "/sdg6",
+        "destination": "/sdg-6/",
+        "type": 301
+      },
+      {
+        "source": "/sdg9",
+        "destination": "/sdg-9/",
+        "type": 301
+      },
+      {
+        "source": "/sdg13",
+        "destination": "/sdg-13/",
+        "type": 301
+      },
+      {
+        "source": "/sdg17",
+        "destination": "/sdg-17/",
+        "type": 301
+      }
+    ],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+          },
+          {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=63072000; includeSubDomains"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'self' https://www.google.com; frame-ancestors 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+          }
+        ]
+      },
+      {
+        "source": "/_next/static/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
+        ]
+      },
+      {
+        "source": "/img/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
+        ]
+      }
+    ]
+  }
+}
