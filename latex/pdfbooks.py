@@ -11,7 +11,20 @@ BOOKS = [  # site year, preview file, label used in file names, site page whose 
     (2025, "preview/sriher-sdg-report-2025.pdf", "2023-24", "report-print/edition-2025"),
 ]
 SITE = "http://localhost:3000"  # running site, used to print the covers (same design as the Reports page cards)
-WIDTH = 1800  # px per page image (about 220 dpi on A4, sharp on full screen)
+WIDTH = 1200  # px per page image: sharp at 2x on screen, small enough to load fast
+
+def shrink(path):
+    """Re-save a PDF with photos at 170 dpi: about a tenth of the size, same look on screen and print."""
+    tmp = path + ".tmp"
+    subprocess.run(["gs", "-q", "-dNOPAUSE", "-dBATCH", "-dSAFER", "-sDEVICE=pdfwrite", "-dCompatibilityLevel=1.6",
+                    "-dDownsampleColorImages=true", "-dColorImageResolution=170", "-dColorImageDownsampleType=/Bicubic",
+                    "-dAutoFilterColorImages=false", "-dColorImageFilter=/DCTEncode", "-dJPEGQ=82",
+                    "-dDetectDuplicateImages=true", "-dCompressFonts=true", f"-sOutputFile={tmp}", path], check=True)
+    if os.path.getsize(tmp) < os.path.getsize(path):
+        os.replace(tmp, path)
+    else:
+        os.remove(tmp)
+
 
 def txt(pdf, p):
     return subprocess.run(["pdftotext", "-f", str(p), "-l", str(p), "-layout", pdf, "-"], capture_output=True, text=True).stdout
@@ -43,6 +56,7 @@ for year, src, lab, cover_url in BOOKS:
         if goal[p]: ranges.setdefault(goal[p], [p, p])[1] = p
     full = f"SRIHER-SDG-Impact-Report-{lab}.pdf"
     shutil.copy(src, f"{OUT}/{full}")
+    shrink(f"{OUT}/{full}")
     goals = {}
     with tempfile.TemporaryDirectory() as td:
         subprocess.run(["pdfseparate", src, f"{td}/p-%d.pdf"], check=True)
@@ -50,6 +64,7 @@ for year, src, lab, cover_url in BOOKS:
             name = f"SRIHER-SDG-{g}-Impact-Report-{lab}.pdf"
             parts = [f"{td}/p-1.pdf"] + [f"{td}/p-{p}.pdf" for p in range(a, b + 1)] + [f"{td}/p-{n}.pdf"]
             subprocess.run(["pdfunite", *parts, f"{OUT}/{name}"], check=True)
+            shrink(f"{OUT}/{name}")
             goals[g] = {"from": a, "to": b, "pdf": f"/reports/{name}"}
         # page images
         img = f"{OUT}/pages/{lab}"
@@ -60,7 +75,7 @@ for year, src, lab, cover_url in BOOKS:
                 k = int(re.search(r"(\d+)", f).group(1))
                 im = Image.open(f"{td}/{f}").convert("RGB")
                 im = im.resize((WIDTH, round(im.height * WIDTH / im.width)), Image.LANCZOS)
-                im.save(f"{img}/{k:03d}.webp", "WEBP", quality=90, method=6)
+                im.save(f"{img}/{k:03d}.webp", "WEBP", quality=80, method=6)
     # clickable links: page rectangles as percentages of the page, for overlays on the page images
     from pypdf import PdfReader
     links = {}

@@ -3,8 +3,9 @@ import type { MetadataRoute } from "next";
 import { goalHero, goals, slugOf } from "@/data/site";
 import stories from "@/data/stories.json";
 import { BASE } from "@/lib/seo";
+import books from "@/data/pdfbooks.json";
 
-const updated = new Date("2026-12-06");
+const updated = new Date("2026-12-08");
 const abs = (p: string) => `${BASE}${p}`;
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -19,5 +20,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: abs(`/${slugOf(g.n)}`), lastModified: updated, changeFrequency: "monthly" as const, priority: 0.9,
       images: [goalHero[g.n], ...g.sections.flatMap((s) => s.photos.slice(0, 2).map((p) => p.src))].map(abs),
     })),
+    // the downloadable Impact Report PDFs, full books and one per goal
+    ...Object.values(books as Record<string, { pdf: string; goals: Record<string, { pdf: string }> }>).flatMap((b) => [
+      { url: abs(b.pdf), lastModified: updated, changeFrequency: "yearly" as const, priority: 0.6 },
+      ...Object.values(b.goals).map((x) => ({ url: abs(x.pdf), lastModified: updated, changeFrequency: "yearly" as const, priority: 0.4 })),
+    ]),
   ];
 }

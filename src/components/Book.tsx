@@ -333,12 +333,23 @@ export default function Book({ startGoal, onClose, book, title, pdf, fullscreen 
     onFs();
     window.addEventListener("keydown", onKey);
     document.addEventListener("fullscreenchange", onFs);
-    const ov = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
+    // lock the page behind the book (html and body), so a swipe on a phone never scrolls it,
+    // never collapses the browser bar and never knocks the book out of full screen
+    const html = document.documentElement, body = document.body;
+    const saved = [html.style.overflow, body.style.overflow, html.style.overscrollBehavior, body.style.overscrollBehavior];
+    html.style.overflow = body.style.overflow = "hidden";
+    html.style.overscrollBehavior = body.style.overscrollBehavior = "none";
+    const block = (e: TouchEvent) => {
+      if (e.touches.length !== 1) return;
+      if ((e.target as HTMLElement).closest?.(".bk-chapters, .bk-range")) return; // goal chips and page slider still scroll sideways
+      e.preventDefault();
+    };
+    document.addEventListener("touchmove", block, { passive: false });
     return () => {
       window.removeEventListener("keydown", onKey);
       document.removeEventListener("fullscreenchange", onFs);
-      document.body.style.overflow = ov;
+      document.removeEventListener("touchmove", block);
+      [html.style.overflow, body.style.overflow, html.style.overscrollBehavior, body.style.overscrollBehavior] = saved;
     };
   }, [next, prev, close]);
 
@@ -411,7 +422,7 @@ export default function Book({ startGoal, onClose, book, title, pdf, fullscreen 
         </div>
       </div>
 
-      <div className="bk-stage" ref={stage} onPointerDown={onDown} onPointerUp={onUp}>
+      <div className="bk-stage" ref={stage} onPointerDown={onDown} onPointerUp={onUp} onPointerCancel={() => (start.current = null)}>
         {dim.w > 0 && (
           <div
             className={`bk-book ${dim.single ? "single" : ""}`}

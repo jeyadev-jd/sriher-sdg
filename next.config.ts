@@ -30,7 +30,7 @@ const nextConfig: NextConfig = pages
           "img-src 'self' data: blob:",
           "font-src 'self' data:",
           "connect-src 'self'",
-          "frame-src https://www.google.com",
+          "frame-src 'self' https://www.google.com",
           "frame-ancestors 'self'",
           "object-src 'none'",
           "base-uri 'self'",

@@ -8,11 +8,24 @@ const M = books as Record<string, Man>;
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const CURRENT_YEAR = Math.max(...Object.keys(M).map(Number));
 
-/** fetch every page image of a book up front, so pages are ready before they turn */
+/** load the first pages at once, then fetch the rest one by one in the background, so the book opens fast */
+const started = new Set<number>();
 export function preloadPdfBook(year: number) {
   const b = M[String(year)];
-  if (!b) return;
-  for (let k = 1; k <= b.pages; k++) { const i = new Image(); i.decoding = "async"; i.src = `${BASE}${b.dir}/${String(k).padStart(3, "0")}.webp`; }
+  if (!b || started.has(year)) return;
+  started.add(year);
+  const url = (k: number) => `${BASE}${b.dir}/${String(k).padStart(3, "0")}.webp`;
+  const FIRST = 6;
+  for (let k = 1; k <= Math.min(FIRST, b.pages); k++) { const i = new Image(); i.src = url(k); }
+  let k = FIRST + 1;
+  const idle = (cb: () => void) => ("requestIdleCallback" in window ? (window as Window & { requestIdleCallback: (f: () => void) => void }).requestIdleCallback(cb) : setTimeout(cb, 200));
+  const next = () => {
+    if (k > b.pages) return;
+    const i = new Image();
+    i.onload = i.onerror = () => idle(next);
+    i.src = url(k++);
+  };
+  setTimeout(() => idle(next), 800);
 }
 
 export const pdfOf = (year: number, goal?: number) => {
@@ -29,7 +42,7 @@ export function buildPdfBook(year: number, goal?: number): { pages: PageDef[]; c
     key: `${b.label}-${k}`,
     render: () => (
       <div className="pg pg-pdf">
-        <img src={`${BASE}${b.dir}/${String(k).padStart(3, "0")}.webp`} alt={`${b.label} report, page ${k}`} loading="eager" decoding="async" draggable={false} />
+        <img src={`${BASE}${b.dir}/${String(k).padStart(3, "0")}.webp`} alt={`${b.label} report, page ${k}`} loading="eager" decoding="async" fetchPriority="high" draggable={false} />
         {(b.links?.[String(k)] ?? []).map((l, i) => (
           <a key={i} className="pg-link" href={l.u} target="_blank" rel="noopener noreferrer" title={l.u}
             style={{ left: `${l.x - 0.5}%`, top: `${l.y - 0.6}%`, width: `${l.w + 1}%`, height: `${l.h + 1.2}%` }}

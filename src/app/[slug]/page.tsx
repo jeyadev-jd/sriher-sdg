@@ -63,7 +63,6 @@ export default async function GoalPage({ params }: PageProps<"/[slug]">) {
         <div className="wrap inner enter">
           <span className="big">{g.n}</span>
           <div>
-            <p className="crumb"><Link href="/">Home</Link> / Goals / SDG {g.n}</p>
             <h1 className="h-lg">{g.name}</h1>
             <p>{tagline[g.n]}</p>
           </div>
