@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import type { CSSProperties } from "react";
 
 type Row = { goal: number; color: string; icon: string; code: string; title: string; url: string };
@@ -9,6 +9,8 @@ type Row = { goal: number; color: string; icon: string; code: string; title: str
 export default function EvidenceTable({ rows }: { rows: Row[] }) {
   const [q, setQ] = useState("");
   const [g, setG] = useState(0);
+  // ?q=water from a search result or a shared link pre-fills the search
+  useEffect(() => { const v = new URLSearchParams(location.search).get("q"); if (v) setQ(v.slice(0, 80)); }, []);
   const goalsList = useMemo(() => [...new Map(rows.map((r) => [r.goal, r])).values()], [rows]);
   const list = rows.filter(
     (r) => (!g || r.goal === g) && (!q || (r.code + " " + r.title).toLowerCase().includes(q.toLowerCase())),

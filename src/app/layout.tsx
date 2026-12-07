@@ -29,6 +29,11 @@ export const metadata: Metadata = {
   authors: [{ name: "Sri Ramachandra Institute of Higher Education and Research", url: "https://sriramachandra.edu" }],
   publisher: "Sri Ramachandra Institute of Higher Education and Research",
   category: "education",
+  // site ownership tags for Google Search Console and Bing Webmaster Tools (set at build time once the codes are issued)
+  verification: {
+    ...(process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : {}),
+    ...(process.env.BING_SITE_VERIFICATION ? { other: { "msvalidate.01": process.env.BING_SITE_VERIFICATION } } : {}),
+  },
   referrer: "strict-origin-when-cross-origin",
   alternates: { canonical: BASE, types: { "text/plain": `${BASE}/llms.txt` } },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },

@@ -32,6 +32,9 @@ jobs:
           GITHUB_PAGES: "1"
           NEXT_PUBLIC_BASE_PATH: /sriher-sdg
           SITE_URL: https://jeyadev-jd.github.io/sriher-sdg
+          # set these as repository variables once Search Console / Bing issue the codes
+          GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
+          BING_SITE_VERIFICATION: ${{ vars.BING_SITE_VERIFICATION }}
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -46,3 +49,18 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # tell Bing, Yandex and other IndexNow search engines that the pages changed, so they recrawl soon
+  notify:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping IndexNow with every sitemap URL
+        run: |
+          SITE=https://jeyadev-jd.github.io/sriher-sdg
+          KEY=45dd64a91513ecbf7ca872651c3b19d8
+          sleep 30
+          URLS=$(curl -s "$SITE/sitemap.xml" | grep -o '<loc>[^<]*' | sed 's/<loc>//' | jq -R . | jq -s -c .)
+          curl -s -o /dev/null -w "IndexNow: %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d "{\"host\":\"jeyadev-jd.github.io\",\"key\":\"$KEY\",\"keyLocation\":\"$SITE/$KEY.txt\",\"urlList\":$URLS}" || true

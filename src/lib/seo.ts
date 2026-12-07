@@ -54,7 +54,19 @@ export const orgLd = {
   url: MAIN,
   logo: `${BASE}/img/sriher-logo-hd.png`,
   address: { "@type": "PostalAddress", streetAddress: "No.1, Ramachandra Nagar", addressLocality: "Porur, Chennai", addressRegion: "Tamil Nadu", postalCode: "600116", addressCountry: "IN" },
-  sameAs: [MAIN, "https://www.instagram.com/sriher.official/"],
+  telephone: "+91-44-24768027",
+  email: "registrar@sriramachandra.edu.in",
+  geo: { "@type": "GeoCoordinates", latitude: 13.0383, longitude: 80.1398 },
+  sameAs: [
+    MAIN,
+    "https://en.wikipedia.org/wiki/Sri_Ramachandra_Institute_of_Higher_Education_and_Research",
+    "https://www.instagram.com/sriher.official/",
+    "https://www.facebook.com/SRIHER.Official/",
+    "https://www.youtube.com/channel/UC3c7OTHOy2wT3grS0aVtl6Q",
+    "https://in.linkedin.com/school/sriher-official/",
+  ],
+  // what the site is about, as entities search engines and AI tools link to
+  knowsAbout: ["Sustainable Development Goals", "THE Impact Rankings", "Good Health and Well-being", "Quality Education", "Gender Equality", "Clean Water and Sanitation", "Industry, Innovation and Infrastructure", "Climate Action", "Partnerships for the Goals"],
 };
 
 export function websiteLd() {
@@ -66,6 +78,8 @@ export function websiteLd() {
         "@type": "WebSite", "@id": `${BASE}/#site`, url: BASE, name: "SRIHER SDG Impact",
         description: `How ${ORG} works on SDG 3, 4, 5, 6, 9, 13 and 17, verified activity and evidence for ${site.period}.`,
         publisher: { "@id": `${MAIN}/#org` }, inLanguage: "en-IN",
+        // site search box in Google results: the evidence page filters by query
+        potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: `${BASE}/evidence?q={search_term_string}` }, "query-input": "required name=search_term_string" },
         about: goals.map((g) => ({ "@type": "Thing", name: `SDG ${g.n}: ${g.name}` })),
       },
     ],
