@@ -21,7 +21,7 @@ export default function EvidenceTable({ rows }: { rows: Row[] }) {
           <button role="tab" aria-selected={g === 0} onClick={() => setG(0)}>All · {rows.length}</button>
           {goalsList.map((r) => (
             <button key={r.goal} role="tab" aria-selected={g === r.goal} onClick={() => setG(r.goal)} style={{ "--g": r.color } as CSSProperties}>
-              <Image src={r.icon} alt="" width={20} height={20} /> SDG {r.goal} · {rows.filter((x) => x.goal === r.goal).length}
+              <Image src={r.icon} alt={`SDG ${r.goal} icon`} width={20} height={20} /> SDG {r.goal} · {rows.filter((x) => x.goal === r.goal).length}
             </button>
           ))}
         </div>

@@ -21,7 +21,7 @@ export default function FeatureRows({ items }: { items: Feature[] }) {
               ) : (
                 <div className="frow-none">
                   <span className="big">{g.n}</span>
-                  <span className="cap"><Image src={g.icon} alt="" width={44} height={44} /> {s.title}</span>
+                  <span className="cap"><Image src={g.icon} alt={`SDG ${g.n} icon`} width={44} height={44} /> {s.title}</span>
                 </div>
               )}
             </div>

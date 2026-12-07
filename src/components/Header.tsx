@@ -17,10 +17,11 @@ const more = [
   { href: "/about", label: "About", d: "Our approach and how we report" },
   { href: "/recognition", label: "Recognition", d: "Accreditations, awards, MoUs" },
   { href: "/evidence", label: "Evidence & reports", d: "All evidence files, searchable" },
+  { href: "/contact", label: "Contact us", d: "Phone, email and address of SRIHER" },
 ];
 const all = [...links, ...more];
 
-export const openBook = () => window.dispatchEvent(new Event("open-book"));
+export const openBook = (goal?: number) => window.dispatchEvent(new CustomEvent("open-book", { detail: { goal } }));
 
 export default function Header() {
   const path = usePathname();
@@ -110,10 +111,10 @@ export default function Header() {
           </nav>
 
           <div className="hdr-cta">
-            <button className="hdr-book" onClick={openBook}>
+            <Link className={`hdr-book ${path === "/reports" ? "on" : ""}`} href="/reports">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M2 4h6a4 4 0 014 4v12a3 3 0 00-3-3H2zM22 4h-6a4 4 0 00-4 4v12a3 3 0 013-3h7z" /></svg>
-              Report Book
-            </button>
+              SDG Reports
+            </Link>
             <a className="hdr-contact" href="https://sriramachandra.edu/">Main site ↗</a>
             <button className="menu-btn" aria-label="Menu" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
               <div><span /><span /><span /></div>
@@ -131,7 +132,7 @@ export default function Header() {
             <div className="mega-grid">
               {goals.map((g) => (
                 <Link key={g.n} href={`/${slugOf(g.n)}`} className="mega-item" style={{ "--g": g.color } as CSSProperties}>
-                  <Image src={g.icon} alt="" width={52} height={52} />
+                  <Image src={g.icon} alt={`SDG ${g.n}: ${g.name}`} width={52} height={52} />
                   <span>
                     <b>SDG {g.n} · {g.name}</b>
                     <small>{tagline[g.n]}</small>
@@ -149,7 +150,7 @@ export default function Header() {
         <div className="drawer-goals">
           {goals.map((g) => (
             <Link key={g.n} href={`/${slugOf(g.n)}`} style={{ "--g": g.color } as CSSProperties}>
-              <Image src={g.icon} alt="" width={40} height={40} />
+              <Image src={g.icon} alt={`SDG ${g.n}: ${g.name}`} width={40} height={40} />
               <span>SDG {g.n}<small>{shortName[g.n]}</small></span>
             </Link>
           ))}
@@ -160,7 +161,7 @@ export default function Header() {
         </div>
         <div className="drawer-foot">
           <a className="drawer-main" href="https://sriramachandra.edu/">sriramachandra.edu ↗</a>
-          <button className="btn btn-red" onClick={() => { setOpen(false); openBook(); }}>Open the Report Book</button>
+          <Link className="btn btn-red" href="/reports" onClick={() => setOpen(false)}>SDG Reports</Link>
         </div>
       </nav>
     </>

@@ -2,7 +2,14 @@
 
 import Image from "next/image";
 import { useCallback, useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import type { Photo } from "@/data/site";
+import dims from "@/data/dims.json";
+
+const ratio = (src: string) => {
+  const d = (dims as Record<string, number[]>)[src.split("/").pop() ?? ""];
+  return d ? d[0] / d[1] : 4 / 3;
+};
 
 /** Photo mosaic for a highlight; tap any photo to open a full-screen lightbox. */
 export default function Gallery({ photos, className = "" }: { photos: Photo[]; className?: string }) {
@@ -29,15 +36,24 @@ export default function Gallery({ photos, className = "" }: { photos: Photo[]; c
   let sx = 0;
   return (
     <>
-      <div className={`gal gal-${Math.min(n, 5)} ${className}`}>
-        {photos.slice(0, 5).map((p, i) => (
-          <button key={p.src} className="gal-item" onClick={() => setOpen(i)} aria-label={`View photo: ${p.label}`}>
-            <Image src={p.src} alt={p.label} fill sizes={i === 0 ? "(max-width: 760px) 92vw, 34vw" : "(max-width: 760px) 45vw, 17vw"} />
-            {i === 4 && n > 5 && <span className="gal-more">+{n - 5}</span>}
-          </button>
+      <div className={`gal-j ${className}`}>
+        {[[0], [1, 2], [3, 4]].map((row) => row.filter((i) => i < Math.min(n, 5))).filter((row) => row.length).map((row) => (
+          <div className="gal-row" key={row[0]}>
+            {row.map((i) => {
+              const p = photos[i];
+              const r = ratio(p.src);
+              return (
+                <button key={p.src} className="gal-item" style={{ flex: `${r} 1 0`, aspectRatio: String(r) }} onClick={() => setOpen(i)} aria-label={`View photo: ${p.label}`}>
+                  <Image src={p.src} alt={p.label} fill sizes={i === 0 ? "(max-width: 760px) 92vw, 40vw" : "(max-width: 760px) 46vw, 20vw"} />
+                  {i === 4 && n > 5 && <span className="gal-more">+{n - 5}</span>}
+                </button>
+              );
+            })}
+          </div>
         ))}
       </div>
-      {open !== null && (
+      {open !== null && createPortal(
+        // rendered on <body> so sticky or animated columns can't trap the full-screen viewer
         <div
           className="lb"
           role="dialog"
@@ -63,7 +79,8 @@ export default function Gallery({ photos, className = "" }: { photos: Photo[]; c
             </>
           )}
           <button className="lb-x" onClick={() => setOpen(null)} aria-label="Close">✕</button>
-        </div>
+        </div>,
+        document.body,
       )}
     </>
   );

@@ -10,7 +10,7 @@ import StatTiles from "@/components/StatTiles";
 export const metadata: Metadata = pageMeta({
   path: "/recognition",
   title: "Recognition & partnerships",
-  description: "SRIHER's accreditations, awards and SDG partnerships: NAAC A++, UGC Category I, Green Champion Award, WHO Collaborating Centre and MoUs with universities, government and NGOs.",
+  description: "SRIHER accreditations, awards and SDG partnerships: NAAC A++, UGC Category I, Green Champion Award, WHO Collaborating Centre and MoUs with partners.",
   image: "/img/photos/17-2-web0.webp",
   keywords: ["NAAC A++","Green Champion Award","WHO Collaborating Centre","university partnerships","MoU"],
 });

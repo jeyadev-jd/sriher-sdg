@@ -115,7 +115,7 @@ export default function GoalCarousel({ children, items, label }: { children: Rea
             aria-label={`Show SDG ${it.n}: ${it.name}`}
             aria-pressed={i === current}
           >
-            <Image src={it.icon} alt="" width={26} height={26} />
+            <Image src={it.icon} alt={`SDG ${it.n} icon`} width={26} height={26} />
             <span><b>SDG {it.n}</b> {it.short}</span>
           </button>
         ))}
@@ -123,7 +123,16 @@ export default function GoalCarousel({ children, items, label }: { children: Rea
 
       <div className="gcar-stage">
         <button className="gcar-btn l" onClick={user(() => step(-1))} aria-label="Previous goal">{arrow("M15 18l-6-6 6-6")}</button>
-        <div className="gcar-track" ref={track} onWheel={() => (touched.current = Date.now())}>
+        <div
+          className="gcar-track"
+          ref={track}
+          onWheel={() => (touched.current = Date.now())}
+          onMouseOver={(e) => {
+            // the card under the pointer becomes the highlighted goal
+            const i = cards().findIndex((c) => c.contains(e.target as Node));
+            if (i >= 0 && i !== target.current) { target.current = i; setCurrent(i); }
+          }}
+        >
           {children}
         </div>
         <button className="gcar-btn r" onClick={user(() => step(1))} aria-label="Next goal">{arrow("M9 18l6-6-6-6")}</button>

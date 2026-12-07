@@ -9,8 +9,8 @@
    "label": "health outreach activities"
   },
   {
-   "value": 64000,
-   "suffix": "+",
+   "value": 63992,
+   "suffix": "",
    "label": "people reached by outreach"
   },
   {
@@ -29,7 +29,7 @@
    "label": "saplings planted"
   },
   {
-   "value": 69,
+   "value": 72,
    "suffix": "",
    "label": "evidence documents published"
   }
@@ -702,7 +702,12 @@
     {
      "title": "Paternity leave & shared parenting",
      "brief": "SDG 5.4 shared care responsibility through paid paternity leave: Policy No. 31 gives confirmed male employees up to five days' paid paternity leave, twice in service, within a month of childbirth (last reviewed 20 October 2023).",
-     "photos": [],
+     "photos": [
+      {
+       "src": "/img/photos/5-staff-parents-yoga.webp",
+       "label": "Staff yoga and well-being session, SRIHER, 2025–26"
+      }
+     ],
      "evidence": [
       {
        "code": "5.6.9",
@@ -1835,8 +1840,8 @@
      "brief": "SDG 13 climate mitigation on a green, carbon-conscious campus: SRIHER targets a carbon-neutral campus by 2031. A 53.7% green belt, efficient lighting and cooling, star-rated equipment, shared transport, electric cars, biogas and wind power drive emission cuts, with investments ranked by payback period.",
      "photos": [
       {
-       "src": "/img/photos/13-6-x0.webp",
-       "label": "Carbon Neutrality, SRIHER, 2025–26"
+       "src": "/img/photos/13-2-x3.webp",
+       "label": "Campus Environment Day eco walk at SRIHER"
       },
       {
        "src": "/img/photos/13-6-ev0.webp",

@@ -12,7 +12,7 @@ import { goals, shortName, site, slugOf } from "@/data/site";
 export const metadata: Metadata = pageMeta({
   path: "/impact",
   title: "SDG impact in numbers",
-  description: "SRIHER's verified SDG results for July 2025 – June 2026: 801 health outreach activities, 64,000+ people reached, 53.4% of campus water recycled, 4,045 saplings planted and more.",
+  description: "SRIHER SDG results, July 2025 – June 2026: 801 health outreach activities, 63,992 people reached, 53.4% of campus water recycled, 4,045 saplings planted.",
   image: "/img/photos/13-1-web0.webp",
   keywords: ["SDG impact metrics","university impact report","sustainability statistics"],
 });
@@ -43,7 +43,7 @@ export default function Impact() {
         <section key={g.n} className={`section ${gi % 2 ? "" : "cream"}`} style={{ "--g": g.color } as CSSProperties}>
           <div className="wrap">
             <div className="imp-head rv">
-              <Image src={g.icon} alt="" width={72} height={72} />
+              <Image src={g.icon} alt={`SDG ${g.n}: ${g.name}`} width={72} height={72} />
               <div>
                 <span className="idx">SDG {g.n}</span>
                 <h2 className="h-md">{g.name}</h2>

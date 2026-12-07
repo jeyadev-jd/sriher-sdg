@@ -12,7 +12,7 @@ import { goals, pillars, site, slugOf } from "@/data/site";
 export const metadata: Metadata = pageMeta({
   path: "/about",
   title: "About SRIHER's SDG approach",
-  description: "How Sri Ramachandra Institute of Higher Education and Research approaches the UN Sustainable Development Goals and how its SDG evidence is collected, verified and reported.",
+  description: "How Sri Ramachandra (SRIHER), Chennai, approaches the UN Sustainable Development Goals and how its SDG evidence is collected, verified and reported.",
   image: "/img/photos/6-lake-2.webp",
   keywords: ["SDG reporting methodology","university SDG strategy","sustainability governance"],
 });
@@ -21,7 +21,7 @@ const facts = [
   { k: "NAAC", v: "A++", d: "accreditation grade" },
   { k: "UGC", v: "Category I", d: "graded university" },
   { k: "Campus", v: "149.48 acres", d: "Porur, Chennai" },
-  { k: "Goals", v: "6", d: "SDGs reported" },
+  { k: "Goals", v: "7", d: "SDGs reported" },
 ];
 
 export default function About() {

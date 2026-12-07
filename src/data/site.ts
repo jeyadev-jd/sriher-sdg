@@ -146,6 +146,6 @@ export const pillars = [
 export const heroSlides = [
   { src: "/img/photos/6-5-web0.webp", caption: "NSS volunteers after a lake clean-up drive" },
   { src: "/img/photos/13-1-web0.webp", caption: "Environment Day rally at SRIHER" },
-  { src: "/img/photos/w-20.webp", caption: "Water sports centre on the SRIHER campus lake" },
+  { src: "/img/photos/hero-lake-rowing.webp", caption: "Water sports centre on the SRIHER campus lake" },
   { src: "/img/photos/w-108.webp", caption: "Project VOICES: English training for school students" },
 ];

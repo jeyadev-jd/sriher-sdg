@@ -1,3 +1,5 @@
+import Splash from "@/components/Splash";
+import Tips from "@/components/Tips";
 import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
@@ -17,7 +19,7 @@ const sans = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(BASE),
   title: {
-    default: "SRIHER SDG Impact Report 2025–26 | Sustainable Development Goals",
+    default: "SRIHER SDG",
     template: "%s | SRIHER SDG",
   },
   description:
@@ -27,6 +29,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Sri Ramachandra Institute of Higher Education and Research", url: "https://sriramachandra.edu" }],
   publisher: "Sri Ramachandra Institute of Higher Education and Research",
   category: "education",
+  referrer: "strict-origin-when-cross-origin",
   alternates: { canonical: BASE, types: { "text/plain": `${BASE}/llms.txt` } },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   openGraph: {
@@ -36,8 +39,26 @@ export const metadata: Metadata = {
     images: [{ url: "/img/photos/campus-aerial.webp", width: 1024, height: 576, alt: "SRIHER campus, Porur, Chennai" }],
   },
   twitter: { card: "summary_large_image", title: "SRIHER SDG Impact Report 2025–26", images: ["/img/photos/campus-aerial.webp"] },
-  icons: { icon: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/img/sdg-wheel.png` },
+  icons: { icon: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/img/favicon-sriher.png`, apple: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/img/apple-icon-sriher.png` },
   formatDetection: { telephone: false },
+  // location of the campus, for local search
+  other: {
+    "geo.region": "IN-TN",
+    "geo.placename": "Porur, Chennai",
+    "geo.position": "13.0358;80.1428",
+    ICBM: "13.0358, 80.1428",
+    // classic descriptive tags, as on the main SRIHER and partner sites
+    abstract: "SRIHER SDG Impact Report 2025–26: how Sri Ramachandra Institute of Higher Education and Research, Chennai, advances UN Sustainable Development Goals 3, 4, 5, 6, 9, 13 and 17, with verified evidence for THE Impact Rankings.",
+    "page-topic": "Sustainable Development Goals, SDG Impact Report, THE Impact Rankings, Sri Ramachandra Institute of Higher Education and Research, Chennai, Tamil Nadu, India",
+    "page-type": "SDG Impact Report",
+    site: "SRIHER SDG",
+    copyright: `Copyright © ${new Date().getFullYear()}, Sri Ramachandra Institute of Higher Education and Research`,
+    distribution: "Global",
+    language: "English",
+    "revisit-after": "7 days",
+    rating: "General",
+    audience: "All",
+  },
 };
 
 export const viewport: Viewport = {
@@ -50,6 +71,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={sans.variable}>
       <body>
+        <Splash />
+        <Tips />
         <JsonLd data={websiteLd()} />
         <Header />
         <BookLauncher />

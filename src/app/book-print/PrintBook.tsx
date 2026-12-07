@@ -1,10 +1,19 @@
 "use client";
 
+import { useEffect } from "react";
 import type { CSSProperties } from "react";
+import { fitArchivePages } from "@/components/fitPages";
 import { buildPages } from "@/components/Book";
 
 /** All book pages stacked as A4 sheets, for PDF export. */
 export default function PrintBook() {
+  useEffect(() => {
+    const run = () => fitArchivePages();
+    run();
+    document.fonts?.ready.then(run);
+    const iv = setInterval(run, 400);
+    setTimeout(() => clearInterval(iv), 5000);
+  }, []);
   const { pages } = buildPages();
   return (
     <div className="print-book">

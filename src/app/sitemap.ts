@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const top: [string, number, string[]][] = [
     ["", 1, ["/img/photos/campus-aerial.webp"]], ["/impact", 0.9, []], ["/evidence", 0.9, []],
     ["/campus", 0.8, ["/img/photos/w-20.webp"]], ["/learning", 0.8, ["/img/photos/w-108.webp"]],
-    ["/recognition", 0.7, []], ["/stories", 0.7, stories.map((s) => s.img)], ["/about", 0.7, []],
+    ["/recognition", 0.7, []], ["/stories", 0.7, stories.map((s) => s.img)], ["/reports", 0.8, []], ["/about", 0.7, []], ["/contact", 0.5, []],
   ];
   return [
     ...top.map(([p, priority, imgs]) => ({ url: abs(p), lastModified: updated, changeFrequency: "monthly" as const, priority, images: imgs.map(abs) })),

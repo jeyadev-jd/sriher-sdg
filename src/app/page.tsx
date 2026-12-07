@@ -12,7 +12,7 @@ import { goals, heroSlides, keywords, pillars, shortName, site, slugOf, goalHero
 
 export const metadata: Metadata = {
   ...pageMeta({ path: "/", title: "SRIHER SDG Impact Report 2025–26", description: "How SRIHER, Chennai, works on SDG 3, 4, 5, 6, 9, 13 and 17: verified 2025–26 activity in health, education, water, innovation and climate, with evidence." }),
-  title: { absolute: "SRIHER SDG Impact Report 2025–26 | Sustainable Development Goals" },
+  title: { absolute: "SRIHER SDG" },
 };
 
 export default function Home() {
@@ -50,7 +50,7 @@ export default function Home() {
             <div className="chips" aria-label="Goals">
               {goals.map((g) => (
                 <Link key={g.n} href={`/${slugOf(g.n)}`} aria-label={`SDG ${g.n}: ${g.name}`}>
-                  <Image src={g.icon} alt="" width={48} height={48} />
+                  <Image src={g.icon} alt={`SDG ${g.n}: ${g.name}`} width={48} height={48} />
                 </Link>
               ))}
             </div>
@@ -76,7 +76,7 @@ export default function Home() {
           <div className="mosaic rv-s">
             {["/img/photos/w-33.webp", "/img/photos/w-133.webp", "/img/photos/w-1.webp", "/img/photos/w-53.webp"].map((src, i) => (
               <div className="m" key={src}>
-                <Image src={src} alt="" fill sizes="(max-width: 860px) 45vw, 22vw" style={{ transitionDelay: `${i * 60}ms` }} />
+                <Image src={src} alt="Students and staff at SRIHER working on the SDGs" fill sizes="(max-width: 860px) 45vw, 22vw" style={{ transitionDelay: `${i * 60}ms` }} />
               </div>
             ))}
           </div>
@@ -110,7 +110,7 @@ export default function Home() {
             {goals.map((g) => (
               <Link key={g.n} href={`/${slugOf(g.n)}`} className="gcard" style={{ "--g": g.color } as CSSProperties}>
                 <div className="ph">
-                  <Image src={goalHero[g.n]} alt="" fill sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 33vw" />
+                  <Image src={goalHero[g.n]} alt={`SDG ${g.n} ${g.name} activity at SRIHER`} fill sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 33vw" />
                   <span className="num">{String(g.n).padStart(2, "0")}</span>
                   <span className="icon"><Image src={g.icon} alt={`SDG ${g.n}`} fill sizes="58px" /></span>
                 </div>
@@ -151,7 +151,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section kw-sec">
         <div className="wrap">
           <div className="sec-head">
             <span className="eyebrow rv">SDG keywords</span>
@@ -159,7 +159,7 @@ export default function Home() {
             <p className="lead rv">SDG keywords used by leading universities to map their research, teaching and campus operations to the UN Sustainable Development Goals, and how SRIHER&apos;s activity lines up with them.</p>
           </div>
           <div className="rv">
-            <KeywordTabs groups={goals.map((g) => ({ n: g.n, color: g.color, short: shortName[g.n], words: keywords[g.n] }))} />
+            <KeywordTabs groups={goals.map((g) => ({ n: g.n, color: g.color, short: shortName[g.n], icon: g.icon, words: keywords[g.n] }))} />
           </div>
         </div>
       </section>

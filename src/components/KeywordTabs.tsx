@@ -1,9 +1,10 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import type { CSSProperties } from "react";
 
-type G = { n: number; color: string; short: string; words: string[] };
+type G = { n: number; color: string; short: string; icon: string; words: string[] };
 
 export default function KeywordTabs({ groups }: { groups: G[] }) {
   const [sel, setSel] = useState(groups[0].n);
@@ -12,8 +13,8 @@ export default function KeywordTabs({ groups }: { groups: G[] }) {
     <div style={{ "--g": g.color } as CSSProperties}>
       <div className="kw-tabs" role="tablist">
         {groups.map((x) => (
-          <button key={x.n} role="tab" aria-selected={x.n === sel} onClick={() => setSel(x.n)} style={{ "--g": x.color } as CSSProperties}>
-            SDG {x.n} · {x.short}
+          <button key={x.n} role="tab" aria-selected={x.n === sel} onClick={() => setSel(x.n)} onMouseEnter={() => setSel(x.n)} onFocus={() => setSel(x.n)} style={{ "--g": x.color } as CSSProperties}>
+            <Image src={x.icon} alt={`SDG ${x.n}`} width={80} height={80} />{x.short}
           </button>
         ))}
       </div>

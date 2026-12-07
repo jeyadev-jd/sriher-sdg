@@ -19,13 +19,13 @@ const parse = (slug: string) => {
 };
 
 const metaDesc: Record<number, string> = {
-  3: "SRIHER's SDG 3 work, 2025–26: 801 outreach activities reaching 64,000+ people, free medical camps, student mental health support and a smoke-free campus.",
+  3: "SRIHER's SDG 3 work, 2025–26: 801 outreach activities reaching 63,992 people, free medical camps, student mental health support and a smoke-free campus.",
   4: "SRIHER's SDG 4 work, 2025–26: free open learning resources, public lectures, lifelong and vocational training, and school outreach in Chennai, with evidence.",
   5: "SRIHER's SDG 5 work, 2025–26: women's access and leadership, mentoring, anti-harassment policy, maternity and childcare support, with evidence documents.",
-  6: "SRIHER's SDG 6 work, 2025–26: a 149-acre campus that recycles 53.4% of its water, rainwater harvesting, water-use tracking and community outreach, with evidence.",
-  9: "SRIHER's SDG 9 work, 2025–26: AI digital health and robotic surgery partnerships, patents, a BIRAC BioNEST incubator with 40+ start-ups and GLP research labs.",
+  6: "SRIHER's SDG 6 work, 2025–26: a 149-acre campus recycling 53.4% of its water, rainwater harvesting, water-use tracking and community outreach.",
+  9: "SRIHER's SDG 9 work, 2025–26: AI digital health and robotic surgery partnerships, patents, a BIRAC BioNEST incubator with 40+ start-ups, GLP labs.",
   13: "SRIHER's SDG 13 work, 2025–26: a Climate Action Plan, energy audits, climate and health research, and 4,045 saplings planted with NGO partners, with evidence.",
-  17: "SRIHER's SDG 17 work, 2025–26: government policy input, cross-sector dialogue, global research collaboration, NGO partnerships and SDG reporting, with evidence.",
+  17: "SRIHER's SDG 17 work, 2025–26: government policy input, cross-sector dialogue, global research collaboration, NGO partnerships and SDG reporting.",
 };
 
 export async function generateMetadata({ params }: PageProps<"/[slug]">): Promise<Metadata> {
@@ -59,7 +59,7 @@ export default async function GoalPage({ params }: PageProps<"/[slug]">) {
     <div style={style}>
       <JsonLd data={goalLd(g)} />
       <section className="ghero">
-        <div className="bg"><Image src={goalHero[g.n]} alt="" fill priority sizes="100vw" quality={70} /></div>
+        <div className="bg"><Image src={goalHero[g.n]} alt={`SDG ${g.n} ${g.name} at SRIHER`} fill priority sizes="100vw" quality={70} /></div>
         <div className="wrap inner enter">
           <span className="big">{g.n}</span>
           <div>
@@ -76,7 +76,7 @@ export default async function GoalPage({ params }: PageProps<"/[slug]">) {
             <span className="label">Our goals</span>
             {goals.map((x) => (
               <Link key={x.n} href={`/${slugOf(x.n)}`} aria-current={x.n === g.n ? "page" : undefined} style={{ "--g": x.color } as CSSProperties}>
-                <Image src={x.icon} alt="" width={36} height={36} />
+                <Image src={x.icon} alt={`SDG ${x.n}: ${x.name}`} width={36} height={36} />
                 {x.name}
               </Link>
             ))}
@@ -86,7 +86,7 @@ export default async function GoalPage({ params }: PageProps<"/[slug]">) {
             <nav className="goal-pills" aria-label="Goals">
               {goals.map((x) => (
                 <Link key={x.n} href={`/${slugOf(x.n)}`} aria-current={x.n === g.n ? "page" : undefined}>
-                  <Image src={x.icon} alt="" width={28} height={28} />
+                  <Image src={x.icon} alt={`SDG ${x.n}: ${x.name}`} width={28} height={28} />
                   SDG {x.n}
                 </Link>
               ))}
@@ -104,7 +104,7 @@ export default async function GoalPage({ params }: PageProps<"/[slug]">) {
               <article className={`hl ${s.photos.length ? "" : "nophoto"}`} id={`h-${i}`} key={s.title}>
                 {s.photos.length === 0 ? (
                   <div className="hl-badge rv-s" aria-hidden>
-                    <Image src={g.icon} alt="" width={64} height={64} />
+                    <Image src={g.icon} alt={`SDG ${g.n}: ${g.name}`} width={64} height={64} />
                     <span>{String(i + 1).padStart(2, "0")}</span>
                   </div>
                 ) : (

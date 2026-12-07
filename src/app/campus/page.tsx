@@ -9,7 +9,7 @@ import StatTiles from "@/components/StatTiles";
 export const metadata: Metadata = pageMeta({
   path: "/campus",
   title: "Sustainable campus: water, energy & green cover",
-  description: "How SRIHER runs its 149.48-acre Chennai campus: 53.4% of water recycled through a 3,000 KLD treatment plant, rainwater harvesting, 33,022 GJ low-carbon energy and a 53.7% green belt.",
+  description: "SRIHER's 149.48-acre Chennai campus: 53.4% of water recycled, a 3,000 KLD treatment plant, rainwater harvesting, 33,022 GJ low-carbon energy, 53.7% green belt.",
   image: "/img/photos/w-20.webp",
   keywords: ["green campus","water recycling campus","rainwater harvesting","campus energy audit","net zero campus India"],
 });

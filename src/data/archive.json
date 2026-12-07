@@ -1,0 +1,3105 @@
+{
+ "years": [
+  {
+   "year": 2026,
+   "label": "SDG 2026",
+   "period": "July 2024 – June 2025"
+  },
+  {
+   "year": 2025,
+   "label": "SDG 2025",
+   "period": "July 2023 – June 2024"
+  }
+ ],
+ "reports": {
+  "2026": {
+   "3": {
+    "lead": "Health collaborations, 1,638 outreach programmes, shared sports facilities and mental health support for students and staff.",
+    "items": [
+     {
+      "code": "3.3.1",
+      "title": "Collaborations with health institutions",
+      "text": "SDG 3.8 universal health coverage through university–hospital and health research collaborations: SRIHER holds more than 100 MoUs with international, national and local health institutions. Eight are highlighted in the evidence, including a partnership with Colorado State University for joint programmes and research. The collaborations cover joint research, capacity building, knowledge exchange and disease prevention. Other highlighted partners include the Center for Radiological Research at Columbia University, New York, under the Government of India's SPARC scheme for radiation-science research. The Colorado State University MoU covers engineering, biomedical sciences, public health and medical microbiology, with exchanges of students, faculty and academic credits.",
+      "photos": [
+       "/img/archive/2026/3/3-3-1-1.webp",
+       "/img/archive/2026/3/3-3-1-2.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 3.3.1",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_3202511191024533.3.1_–_Does_your_university_as_a_body_have_current_collaborations_with_local,_national_or_global_health_institutions_to_improve_health_&_wellbeing_outcomes.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "3.3.1 Have current collaborations with local, national or global health…",
+        "type": "PDF",
+        "pages": 11
+       }
+      ],
+      "ar": [
+       1.47,
+       1.754
+      ],
+      "px": [
+       370476,
+       827835
+      ]
+     },
+     {
+      "code": "3.3.2",
+      "title": "Health outreach in local communities",
+      "text": "SDG 3 community health outreach and disease prevention in local communities: From July 2024 to June 2025, SRIHER ran about 1,638 health outreach programmes reaching more than 38,251 people from local and economically disadvantaged communities. The Medhope, Yoga, Rotaract and Fitness clubs, NSS and NCC work alongside academic and clinical departments.",
+      "photos": [
+       "/img/archive/2026/3/3-3-2-1.webp",
+       "/img/archive/2026/3/3-3-2-2.webp",
+       "/img/archive/2026/3/3-3-2-3.webp",
+       "/img/archive/2026/3/news-3.3.2-0.webp",
+       "/img/archive/2026/3/news-3.3.2-1.webp",
+       "/img/archive/2026/3/news-3.3.2-2.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 3.3.2",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_320251119102025332-DO_1.PDF"
+       }
+      ],
+      "sources": [
+       {
+        "label": "Sriher Conducts World Record Health Camp For School Children",
+        "url": "https://sriramachandra.edu/news/sriher-conducts-world-record-health-camp-for-school-children/",
+        "date": "2024-07-02"
+       },
+       {
+        "label": "Free Paediatric Screening Camp",
+        "url": "https://sriramachandra.edu/news/free-paediatric-screening-camp/",
+        "date": "2024-07-01"
+       }
+      ],
+      "evidence": [],
+      "ar": [
+       1.919,
+       1.336,
+       1.459,
+       2.597,
+       0.721,
+       1.414
+      ],
+      "px": [
+       229744,
+       170289,
+       382464,
+       754600,
+       1414000,
+       1158400
+      ]
+     },
+     {
+      "code": "3.3.3",
+      "title": "Sports facilities shared with the community",
+      "text": "SDG 3 physical activity and community well-being through shared sports facilities: SRIHER's sports science centre partners with Khelo India and SDAT. It has a high-altitude training chamber, 3D motion capture and VO2 testing, handles more than 30,000 sports OPD visits and 2,500 surgeries a year, and opens its grounds and labs to schools, companies and the public. Facilities include exercise physiology labs with metabolic analysers, treadmills and ergometers, an ICC-accredited 3D sports biomechanics lab, and 10 m, 25 m and 50 m indoor shooting ranges where Gagan Narang's Gun for Glory academy trains Olympic and international shooters. Teams in biomechanics, nutrition, psychology and rehabilitation support athletes from grassroots to elite level.",
+      "photos": [
+       "/img/archive/2026/3/3-3-3-1.webp",
+       "/img/archive/2026/3/3-3-3-2.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 3.3.3",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_3202511191024213.3.3_–_Does_your_university_as_a_body_share_sports_facilities_with_the_local_community,_for_instance_with_local_schools_or_with_the_general_public.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "3.3.3 Share sports facilities with the local community, for instance…",
+        "type": "PDF",
+        "pages": 15
+       }
+      ],
+      "ar": [
+       1.246,
+       1.2
+      ],
+      "px": [
+       193454,
+       995723
+      ]
+     },
+     {
+      "code": "3.3.4",
+      "title": "Sexual and reproductive health services",
+      "text": "SDG 3.7 sexual and reproductive health care and awareness: The Alumni Association installed and maintains 18 sanitary vending machines across campus. Students also attend awareness programmes on menstrual and reproductive health. The Alumni Association manages refilling and upkeep so the service is never interrupted, with machines in girls' washrooms and locker rooms across the medical, dental, pharmacy, nursing and ASLP college buildings. The initiative supports the health, dignity and comfort of students, staff and faculty.",
+      "photos": [
+       "/img/archive/2026/3/3-3-4-1.webp",
+       "/img/archive/2026/3/3-3-4-2.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 3.3.4",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_3202511191023453.3.4_-_Does_your_university_as_a_body_provide_students_access_to_sexual_and_reproductive_health_care_services_including_information_and_education_services.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "3.3.4 Provide students access to sexual and reproductive health care…",
+        "type": "PDF",
+        "pages": 17
+       }
+      ],
+      "ar": [
+       1.26,
+       1.463
+      ],
+      "px": [
+       221232,
+       225975
+      ]
+     },
+     {
+      "code": "3.3.5",
+      "title": "Mental health support for students",
+      "text": "SDG 3.4 student mental health and well-being support: Between July 2024 and June 2025, 2,406 students used counselling and wellness programmes reached 6,029. Support includes the Student Counselling Cell, faculty mentoring, grievance redressal, anti-ragging measures and a 10-month International Day of Yoga campaign with more than 30 events and 1,500 participants. The Student Counselling Service, on the third floor of the IQAC wing in the Medical College Building, offers independent and confidential counselling by professional counsellors to all students and parents, with online appointment booking. Counsellors respond quickly to personal crises, traumatic situations and emergencies.",
+      "photos": [
+       "/img/archive/2026/3/3-3-5-1.webp",
+       "/img/archive/2026/3/3-3-5-2.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 3.3.5",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_3202511191022553.3.5_Does_your_university_as_a_body_provide_students_with_access_to_mental_health_support.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "3.3.5 Provide students with access to mental health support",
+        "type": "PDF",
+        "pages": 194
+       }
+      ],
+      "ar": [
+       1.997,
+       1.217
+      ],
+      "px": [
+       302253,
+       361335
+      ]
+     },
+     {
+      "code": "3.3.6",
+      "title": "Smoke-free campus",
+      "text": "SDG 3.a tobacco control on a smoke-free campus: SRIHER enforces a no-smoking policy across its green campus, with signs at entrances, corridors and service areas. The rule is set out in the Student Manual, applies to students, staff, patients and visitors alike, and is backed by no-smoking signage across hospital, academic and residential blocks.",
+      "photos": [
+       "/img/archive/2026/3/3-3-6-1.webp",
+       "/img/archive/2026/3/3-3-6-2.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 3.3.6",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_3202511191021353.3.6_-_Does_your_university_as_a_body_have_a_''Smoke-free''_policy.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "3.3.6 Have a Smoke-free policy",
+        "type": "PDF",
+        "pages": 13
+       }
+      ],
+      "ar": [
+       1.181,
+       1.137
+      ],
+      "px": [
+       411230,
+       416240
+      ]
+     },
+     {
+      "code": "3.3.7",
+      "title": "Mental health support for staff",
+      "text": "SDG 3.4 staff mental health and well-being: Staff well-being is supported by the Yoga Club, full-moon sessions, sports and recreation clubs, music programmes, celebrations, journal clubs, and the Internal Complaints Committee for a safe workplace. Across the year, 23 staff well-being events were held, including five Full Moon Day wellness programmes and six yoga sessions for long-serving employees, along with World Mental Health Day and International Yoga Day observances. In all, 825 employees benefited.",
+      "photos": [
+       "/img/archive/2026/3/3-3-7-1.webp",
+       "/img/archive/2026/3/3-3-7-2.webp",
+       "/img/archive/2026/3/3-3-7-3.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 3.3.7",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_3202511191021003.3.7_–_Does_your_university_as_a_body_provide_staff_with_access_to_mental_health_support.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "3.3.7 Provide staff with access to mental health support",
+        "type": "PDF",
+        "pages": 46
+       }
+      ],
+      "ar": [
+       1.333,
+       1.499,
+       1.501
+      ],
+      "px": [
+       1470000,
+       1266382,
+       1306200
+      ]
+     }
+    ],
+    "cover": "/img/archive/2026/3/3-3-7-1.webp"
+   },
+   "4": {
+    "lead": "Free learning resources, public events, vocational training and outreach in schools and communities, open to all.",
+    "items": [
+     {
+      "code": "4.3.1",
+      "title": "Free educational resources",
+      "text": "SDG 4 open access learning through free educational resources: SRIHER shares free educational videos on its official YouTube channel, covering health awareness, clinical practice, scientific updates and community education, such as recovery after head injury and World Sleep Day. Recent videos include World Sleep Day 2025, World Autism Awareness Day 2025, short films on schizophrenia and autism awareness, occupational therapy after hand surgery, and the World Breastfeeding Week walkathon. Learners can also use SRIHER's Moodle e-learning platform. These open educational resources are free to everyone, supporting lifelong learning and health literacy in the wider community.",
+      "photos": [
+       "/img/archive/2026/4/news-4.3.1-0.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 4.3.1",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_4202511191503134.3.1_Provide_free_access_to_educational_resources.pdf"
+       }
+      ],
+      "sources": [
+       {
+        "label": "Dr. S. Thanikachalam Endowment Oration In Cardiac Sciences",
+        "url": "https://sriramachandra.edu/news/dr-s-thanikachalam-endowment-oration-in-cardiac-sciences/",
+        "date": "2024-08-24"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "4.3.1 Provide free access to educational resources",
+        "type": "PDF",
+        "pages": 12
+       }
+      ],
+      "ar": [
+       2.369
+      ],
+      "px": [
+       827400
+      ]
+     },
+     {
+      "code": "4.3.2",
+      "title": "Public lectures and events",
+      "text": "SDG 4 lifelong learning through free public lectures and events: Health awareness programmes, safety training and community events at the university were open to the public, with experts sharing practical guidance on everyday health and emergency response. Events included a cancer awareness programme, Autism Awareness Month (220 participants), Hand Therapy Week (230), a food-fortification awareness campaign (175), Basic Life Support and first-aid training, and a state-level workshop with the Tamil Nadu Nurses and Midwives Council. Speakers included the Thiruvallur district food safety officer and pre-hospital care faculty from the UK.",
+      "photos": [
+       "/img/archive/2026/4/news-4.3.2-0.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 4.3.2",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_4202511191503454.3.2_Host_events_at_university_for_general_public.pdf"
+       }
+      ],
+      "sources": [
+       {
+        "label": "Dr Ssk Marthandam Endowment Oration On “Artificial Intellige",
+        "url": "https://sriramachandra.edu/news/dr-ssk-marthandam-endowment-oration-on-artificial-intelligence-in-medicine-the-future-at-sriher/",
+        "date": "2024-09-05"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "4.3.2 Host events at university for general public",
+        "type": "PDF",
+        "pages": 6
+       }
+      ],
+      "ar": [
+       2.422
+      ],
+      "px": [
+       809200
+      ]
+     },
+     {
+      "code": "4.3.3",
+      "title": "Executive education and vocational training",
+      "text": "SDG 4.4 lifelong learning, executive education and vocational training: Executive education, vocational training and skill development programmes are open to school students, working professionals, healthcare staff, researchers and community members. One example is the Hospital Ward Technician Certificate Course, a free vocational programme for young people from Below Poverty Line and low-income families. Trainees learn patient care, infection control, ward management and basic clinical support in SRIHER's hospital wards, with placement support on completion.",
+      "photos": [
+       "/img/archive/2026/4/4-3-3-1.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 4.3.3",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_4202511191504214.3.3_executive_education_Vocational_Programs.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "4.3.3 Executive education Vocational Programs",
+        "type": "PDF",
+        "pages": 6
+       }
+      ],
+      "ar": [
+       1.507
+      ],
+      "px": [
+       503438
+      ]
+     },
+     {
+      "code": "4.3.4",
+      "title": "Educational outreach beyond campus",
+      "text": "SDG 4 community education and school outreach beyond the campus: Departments, NSS and student volunteers take learning beyond campus: awareness lectures, health camps, skill training and screening in schools, communities and public institutions. Activities included World Heart Day and World Population Day programmes, World Breastfeeding Week at a primary health centre, Basic Life Support and first-aid training for industry staff and nurses, and health screening camps run by Community Medicine, Emergency Medicine and Cardiology.",
+      "photos": [
+       "/img/archive/2026/4/4-3-4-1.webp",
+       "/img/archive/2026/4/4-3-4-2.webp",
+       "/img/archive/2026/4/4-3-4-3.webp",
+       "/img/archive/2026/4/4-3-4-4.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 4.3.4",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_4202511191504564.3.4_Educational_outreach_activities_beyond_campus.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "4.3.4 Educational outreach activities beyond campus",
+        "type": "PDF",
+        "pages": 34
+       }
+      ],
+      "ar": [
+       1.338,
+       1.651,
+       1.182,
+       1.275
+      ],
+      "px": [
+       709072,
+       453260,
+       408660,
+       388608
+      ]
+     },
+     {
+      "code": "4.3.5",
+      "title": "Access for all learners",
+      "text": "SDG 4.5 equitable access to education for all learners: Formal policies and governance structures keep these activities open to every learner, regardless of gender, religion, ethnicity, disability, socio-economic background or immigration status. During the year SRIHER developed a dedicated Policy on Inclusivity for Persons with Disabilities, formally adopted on 1 July 2025. Each protected category is mapped to named policies, including the Lifelong Learning Access Policy (HRD2510), the inclusive-environment policy (STU2504), the Grievance Redressal Policy (HRD2507) and the Student Admission Policy (STU2501).",
+      "photos": [
+       "/img/archive/2026/4/news-4.3.5-0.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 4.3.5",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_4202511191505314.3.5_Policies_on_inclusivity.pdf"
+       }
+      ],
+      "sources": [
+       {
+        "label": "Founder Chancellor Merit Cum Means Scholarship For The Year ",
+        "url": "https://sriramachandra.edu/news/founder-chancellor-merit-cum-means-scholarship-for-the-year-2023-24/",
+        "date": "2024-08-17"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "4.3.5 Policies on inclusivity",
+        "type": "PDF",
+        "pages": 101
+       }
+      ],
+      "ar": [
+       2.482
+      ],
+      "px": [
+       789600
+      ]
+     }
+    ],
+    "cover": "/img/archive/2026/4/4-3-4-1.webp"
+   },
+   "5": {
+    "lead": "Tracking women's admissions, inclusive policies, mentoring, childcare and family leave.",
+    "items": [
+     {
+      "code": "5.3.1",
+      "title": "Tracking women's applications and entry",
+      "text": "SDG 5 gender equality measured through women's application tracking: SRIHER's online admissions system tracks applications, admissions and entry rates for women in every programme, alongside career guidance and programmes run by women for women. The 2024–25 admissions data lists seats, eligible applications and admissions for each programme; for example, B.Sc. Nursing had 160 seats and 161 admissions, B.Pharm 100 seats and 101 admissions, and BPT 100 seats and 133 admissions.",
+      "photos": [
+       "/img/archive/2026/5/news-5.3.1-0.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 5.3.1",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_5202511140957345.3.1_-application_tracking_compressed.pdf"
+       }
+      ],
+      "sources": [
+       {
+        "label": "Mbbs & Bds Courses Begin At Sriher For 2024",
+        "url": "https://sriramachandra.edu/news/mbbs-bds-courses-begin-at-sriher-for-2024/",
+        "date": "2024-10-14"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "5.3.1 Application tracking",
+        "type": "PDF",
+        "pages": 9
+       }
+      ],
+      "ar": [
+       1.926
+      ],
+      "px": [
+       1017800
+      ]
+     },
+     {
+      "code": "5.3.2",
+      "title": "Access and participation policy",
+      "text": "SDG 5 women's access and participation in higher education: The Student Admission Policy (STU2501), the Admission and Equality Policy and the International Students Admission Policy (STU2502) address women's applications, entry and participation. They are reviewed every five years. STU2504 (reviewed 05.03.2025, next review 04.03.2028) applies to students, staff, faculty, leadership and visitors, and states that no discrimination is shown against women, marginalised communities or transgender people. Together these admission and equality policies support gender equality and equal access to higher education under SDG 4 and SDG 5.",
+      "photos": [
+       "/img/archive/2026/5/news-5.3.2-0.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 5.3.2",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_5202511181610325.3.2.pdf"
+       }
+      ],
+      "sources": [
+       {
+        "label": "37 Th Sriher Convocation",
+        "url": "https://sriramachandra.edu/news/37-th-sriher-convocation/",
+        "date": "2024-07-19"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "5.3.2 Policy on Institutional Initiative in Providing Inclusive…",
+        "type": "PDF",
+        "pages": 18
+       }
+      ],
+      "ar": [
+       2.164
+      ],
+      "px": [
+       905800
+      ]
+     },
+     {
+      "code": "5.3.3",
+      "title": "Women's access schemes",
+      "text": "SDG 5 women's access schemes and scholarships: Women's access is supported through mentoring networks, scholarships and professional development schemes. Mentorship runs at university level, led by senior leaders including the Vice-Chancellor, the Deans of Students, Education and Research and the college principals, and the mentor–mentee list covers students in every faculty. The mentoring network includes more than 35 senior women leaders: principals, heads of department, academic council members and IQAC core committee members across medicine, nursing, pharmacy, physiotherapy and biomedical sciences. Their example shows women students that leadership in healthcare is achievable.",
+      "photos": [],
+      "links": [
+       {
+        "label": "Evidence 5.3.3",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_5202511181612125.3.3_SRIHER_MENTOR_MENTEE_STUDENTS_LIST.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "5.3.3 SRIHER MENTOR MENTEE STUDENTS LIST",
+        "type": "PDF",
+        "pages": 207
+       }
+      ],
+      "points": [
+       "University-level mentorship led by senior leadership",
+       "Mentor–mentee list covers every faculty",
+       "Scholarships and professional development schemes"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "5.3.4",
+      "title": "Women in under-represented subjects",
+      "text": "SDG 5 women in under-represented subjects: Women are encouraged into every discipline through the Sri Ramachandra Center for Women's Advancement and the Equal Opportunity Cell. From July 2024, NSS and club volunteers ran menstrual hygiene and wellness programmes in girls' schools. Examples include yoga and Project VOICE English coaching for 200 students at Chennai Girls Higher Secondary School, Perambur, in August 2024, a school health programme at Annaikattucherry, and the One Health Expo 2024 for students in grades 9 to 12, with 100 participants.",
+      "photos": [
+       "/img/archive/2026/5/5-3-4-1.webp",
+       "/img/archive/2026/5/5-3-4-2.webp",
+       "/img/archive/2026/5/5-3-4-3.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 5.3.4",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_5202511181613095.3.4_Menstrual_hygiene_awareness_programme.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "5.3.4 Menstrual hygiene awareness programme",
+        "type": "PDF",
+        "pages": 26
+       }
+      ],
+      "ar": [
+       1.731,
+       2.05,
+       2.265
+      ],
+      "px": [
+       510420,
+       238359,
+       390100
+      ]
+     },
+     {
+      "code": "5.6.1",
+      "title": "Non-discrimination against women",
+      "text": "SDG 5.1 non-discrimination against women: The Policy on Institutional Initiative in Providing Inclusive Environment (STU2504, reviewed 2025) commits the university to non-discrimination based on gender. The policy also covers merit-based admission and treats diversity as a foundation of excellence in teaching, research and engagement. It applies to students, staff, faculty, leadership and visitors, and is next due for review on 04.03.2028. The policy reaffirms the university's commitment to equity, diversity and inclusion and to a community that meets its legal, moral and ethical responsibilities. It covers everyone taking part in university life, including researchers, post-doctoral fellows, members of governing bodies, service providers, contractors and volunteers, so that women are protected from discrimination in every setting.",
+      "photos": [
+       "/img/archive/2026/5/5-6-1-1.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 5.6.1",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_5202511141003215.6.1_-_non_discrimination_compressed.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "5.6.1 Non discrimination",
+        "type": "PDF",
+        "pages": 17
+       }
+      ],
+      "ar": [
+       2.142
+      ],
+      "px": [
+       307748
+      ]
+     },
+     {
+      "code": "5.6.2",
+      "title": "Non-discrimination for transgender people",
+      "text": "SDG 5.1 non-discrimination and inclusion for transgender people: SRIHER's Policy on Institutional Initiative in Providing Inclusive Environment (STU2504, Issue 2, reviewed 05.03.2025) commits the university to diversity, equality and human dignity, with non-discrimination based on gender and psychosocial profile and merit-based admission. The policy reaffirms SRIHER's commitment to equity, diversity and inclusion, and covers students, researchers, post-doctoral fellows, staff, faculty, institutional leadership, governing-body members and anyone taking part in university activities, including visitors, contractors and volunteers.",
+      "photos": [],
+      "links": [
+       {
+        "label": "Evidence 5.6.2",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_5202511141004125.6.2__non_discrimination_for_transgender_compressed.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "5.6.2 Non discrimination for transgender",
+        "type": "PDF",
+        "pages": 11
+       }
+      ],
+      "points": [
+       "Policy STU2504, Issue 2, reviewed 5 March 2025",
+       "Non-discrimination based on gender and psychosocial profile",
+       "Merit-based student admission",
+       "Diversity treated as a foundation of teaching, research and engagement"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "5.6.3",
+      "title": "Maternity policy",
+      "text": "SDG 5.4 supporting women's careers with paid maternity leave: Permanent women employees receive up to 26 weeks of paid maternity leave. Employees inform HR in writing at least a month in advance, with a medical certificate confirming the pregnancy and due date. Further leave for pregnancy-related illness can be granted under the leave-of-absence policy. The policy (No. 31) is approved by the Vice-Chancellor. Weekly offs and holidays during the leave count as part of it, the leave cannot be accumulated or encashed, and ESI benefits follow government norms. The policy was prepared by the General Manager, HR, and approved by the Vice-Chancellor, giving women employees a clear, written entitlement that supports decent work and gender equality.",
+      "photos": [
+       "/img/archive/2026/5/news-5.6.3-0.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 5.6.3",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_5202511141010105.6.3_-_maternity_policy_compressed.pdf"
+       }
+      ],
+      "sources": [
+       {
+        "label": "Breastfeeding Awareness Campaign At Sriher",
+        "url": "https://sriramachandra.edu/news/breastfeeding-awareness-campaign-at-sriher/",
+        "date": "2024-08-01"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "5.6.3 Maternity policy",
+        "type": "PDF",
+        "pages": 1
+       }
+      ],
+      "ar": [
+       2.772
+      ],
+      "px": [
+       707000
+      ]
+     },
+     {
+      "code": "5.6.4",
+      "title": "Childcare and lactation support",
+      "text": "SDG 5.4 childcare and lactation support for students: Breastfeeding stations and a lactation support programme are available on campus for students, staff and faculty. Vidya Sudha, SRIHER's early intervention centre for children with intellectual and developmental disabilities, set up in 2004, also runs an annual summer camp for children of staff and faculty. Facility information is published on the university website for students, staff and faculty. Vidya Sudha began in 2004 as a social initiative of the Sri Ramachandra Educational and Health Trust and is recorded as one of the university's best practices; its summer camp reports are published by IQAC. Together these services help student parents and staff balance study, work and family care.",
+      "photos": [
+       "/img/archive/2026/5/5-6-4-1.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 5.6.4",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_5202511141012215.6.4-_childcare_facilities_compressed.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "5.6.4 Childcare facilities",
+        "type": "PDF",
+        "pages": 17
+       }
+      ],
+      "ar": [
+       1.652
+      ],
+      "px": [
+       534860
+      ]
+     },
+     {
+      "code": "5.6.5",
+      "title": "Childcare for staff and faculty",
+      "text": "SDG 5.4 childcare for staff and faculty: Childcare facilities on campus serve staff and faculty, alongside the breastfeeding stations. The Kamalam child care centre serves staff families, and Vidya Sudha runs an annual summer camp for children of staff and faculty during the school holidays. Details of both are published on the university website. These facilities let parents, especially women, return to work and study with confidence, supporting SDG 5.4 on shared care responsibilities.",
+      "photos": [
+       "/img/archive/2026/5/5-6-5-1.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 5.6.5",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_5202511141013315.6.5-_childcare_facilities.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "5.6.5 Childcare facilities",
+        "type": "PDF",
+        "pages": 18
+       }
+      ],
+      "ar": [
+       1.333
+      ],
+      "px": [
+       565068
+      ]
+     },
+     {
+      "code": "5.6.6",
+      "title": "Women's mentoring",
+      "text": "SDG 5.5 women's leadership and empowerment through mentoring: Faculty mentors are assigned groups of students in every faculty; the mentor–mentee lists record women's mentoring across the university. In the Faculty of Physiotherapy, for example, each BPT 2024–25 student is assigned a named faculty mentor, and similar mentor groups run in the other faculties. Each mentor typically guides five or six students, so every student has a named contact for academic progress, career guidance and personal support. The lists show women students and women faculty mentors in every group, building confidence and leadership skills that help women progress into professional and leadership roles.",
+      "photos": [
+       "/img/archive/2026/5/news-5.6.6-0.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 5.6.6",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_5202511141014495.6.6-_womens_mentoring_compressed.pdf"
+       }
+      ],
+      "sources": [
+       {
+        "label": "32Nd Lamp Lighting Ceremony Of Sri Ramachandra Faculty Of Nu",
+        "url": "https://sriramachandra.edu/news/32nd-lamp-lighting-ceremony-of-sri-ramachandra-faculty-of-nursing/",
+        "date": "2024-09-30"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "5.6.6 Womens mentoring",
+        "type": "PDF",
+        "pages": 19
+       }
+      ],
+      "ar": [
+       2.295
+      ],
+      "px": [
+       854000
+      ]
+     },
+     {
+      "code": "5.6.7",
+      "title": "Women's likelihood of graduating",
+      "text": "SDG 5 gender equality measured through women's graduation: The 37th Convocation list of eligible graduates, by faculty and level, is the evidence for women's graduation rates. The convocation lists break eligible graduates down by faculty and by level: higher speciality, postgraduate, Ph.D. and undergraduate. The 38th Convocation list covers 1,680 eligible students across 14 faculties. The 37th Convocation list records 781 eligible graduates, including 615 undergraduates, 102 postgraduates and 28 Ph.D. scholars. Breaking these lists down by faculty lets the university track how many women complete each programme and level, an indicator of gender equality in higher education.",
+      "photos": [
+       "/img/archive/2026/5/news-5.6.7-0.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 5.6.7",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_5202511141016205.6.7__womens_likelihood_graduating_pdf_compressed.pdf"
+       }
+      ],
+      "sources": [
+       {
+        "label": "Graduation Day At Sriher",
+        "url": "https://sriramachandra.edu/news/graduation-day-at-sriher/",
+        "date": "2024-07-20"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "5.6.7 Womens likelihood graduating",
+        "type": "PDF",
+        "pages": 3
+       }
+      ],
+      "ar": [
+       2.093
+      ],
+      "px": [
+       936600
+      ]
+     },
+     {
+      "code": "5.6.8",
+      "title": "Reporting discrimination",
+      "text": "SDG 5.1 reporting and redressing discrimination: Discrimination is reported and handled under the same inclusive-environment policy (STU2504), which sets out the university's commitment to fairness, equitable treatment, respect and a sense of belonging for every student and staff member. Grievances are registered, prioritised, investigated and closed with an Action Taken Report, which is communicated to the person who raised them. Critical cases such as harassment, assault or discrimination get a report within 3 days of the grievance box being opened; others within 1 to 2 weeks. The process covers critical, non-critical and trivial cases alike, so even minor complaints about facilities, workload or interpersonal issues are recorded, tracked and resolved fairly and on time.",
+      "photos": [],
+      "links": [
+       {
+        "label": "Evidence 5.6.8",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_5202511141017465.6.8_-_Reporting_discrimination__compressed.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "5.6.8 Reporting discrimination",
+        "type": "PDF",
+        "pages": 18
+       }
+      ],
+      "points": [
+       "Covered by policy STU2504 (Issue 2, 2025)",
+       "Fairness, equitable treatment and respect as stated values",
+       "Applies to all students and staff"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "5.6.9",
+      "title": "Paternity policy",
+      "text": "SDG 5.4 shared care responsibility through paid paternity leave: Under Policy No. 31 (Issue 3, last reviewed 20.10.2023), married male employees who have been confirmed in service receive paid paternity leave of up to 5 days, twice during their service. Leave is applied for in writing at least a month ahead, with a medical certificate. The employee informs HR in writing about his wife's pregnancy at least a month before the leave, with a medical certificate confirming the pregnancy and expected date of delivery. The leave can be taken within a month of the delivery date; weekly offs and holidays in this period count as part of it, and it cannot be accumulated or encashed. This encourages fathers to share childcare from the start.",
+      "photos": [],
+      "links": [
+       {
+        "label": "Evidence 5.6.9",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_5202511141018595.6.9_-_Paternity_policy_compressed.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "5.6.9 Paternity policy",
+        "type": "PDF",
+        "pages": 1
+       }
+      ],
+      "points": [
+       "Policy No. 31, Issue 3, reviewed 20 Oct 2023",
+       "Up to 5 days' paid leave, twice in service",
+       "Open to all confirmed married male employees",
+       "Apply to HR at least one month in advance"
+      ],
+      "ar": [],
+      "px": []
+     }
+    ],
+    "cover": "/img/archive/2026/5/news-5.3.1-0.webp"
+   },
+   "6": {
+    "lead": "Groundwater metering, a 3,000 KLD treatment plant, water reuse and community clean-ups.",
+    "items": [
+     {
+      "code": "6.2.1",
+      "title": "Measuring water use",
+      "text": "SDG 6.4 sustainable management of water through water consumption measurement: Water flow meters measure the total volume drawn from the groundwater aquifer, 4,267.5 KLD, monitored under a policy aligned with government rules. The campus covers 149.48 acres and about 69 buildings, built with aerated taps and dual-flush toilets. It relies on groundwater and rainwater harvested from every building, and about 53% of the campus is green belt. Measuring every litre drawn supports SDG 6.4 water-use efficiency and guides the reuse of recycled water on campus.",
+      "photos": [
+       "/img/archive/2026/6/6-2-1-1.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.2.1 Measure the total volume of water used in the university that is…",
+        "type": "PDF",
+        "pages": 6
+       }
+      ],
+      "ar": [
+       1.554
+      ],
+      "px": [
+       568700
+      ]
+     },
+     {
+      "code": "6.3.1",
+      "title": "Wastewater treatment",
+      "text": "SDG 6.3 wastewater treatment that protects water quality: A 3,000 KLD combined effluent treatment plant treats campus wastewater through aeration, clarification, sand and carbon filtration, and UV disinfection. The plant has four aeration tanks with a combined volume of 2,660 m³, a clarifier of about 797 m³ and twin pressure sand filters, with an average flow of 125 m³ an hour. Treated water meets limits such as BOD 10 mg/l and COD 50 mg/l. The effluent first collects in a 509.85 m³ equalisation tank with a four-hour retention time, then passes through four aeration tanks of 500 m³ and three of 720 m³ each, designed for an inlet BOD of 350 mg/l. After clarification, the water passes through pressure sand and activated carbon filters, ultrafiltration and UV disinfection. The bar screen chamber, collection tank, aeration tanks, clarifier, filters, UF and UV units shown here are part of this treatment train. Coliforms in the treated water are kept below 100 MPN per 100 ml, so it can be reused safely for cooling towers, hostel flushing and gardens, protecting groundwater and local water bodies from pollution under SDG 6.3.",
+      "photos": [
+       "/img/archive/2026/6/6-3-1-1.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.3.1 Have a process in place to treat waste water",
+        "type": "PDF",
+        "pages": 24
+       }
+      ],
+      "ar": [
+       0.627
+      ],
+      "px": [
+       446476
+      ]
+     },
+     {
+      "code": "6.3.2",
+      "title": "Preventing water pollution",
+      "text": "SDG 6.3 preventing water pollution and protecting water quality: Measures across the campus water cycle keep untreated water out of the potable supply, as shown in the campus flow diagram of water generation, use and treatment. The campus operates under an Environmental Clearance issued by the State Environment Impact Assessment Authority (SEIAA), Tamil Nadu. The campus expansion holds Environmental Clearance EC23B000TN193685 from the State Environment Impact Assessment Authority, Tamil Nadu, issued on 3 March 2023. The clearance was granted under the EIA Notification 2006 for the Sri Ramachandra Educational and Health Trust, following a terms-of-reference date of 21 April 2022.",
+      "photos": [],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.3.2 Have processes to prevent polluted water entering the water system",
+        "type": "PDF",
+        "pages": 35
+       }
+      ],
+      "points": [
+       "Flow diagram covers generation, use and treatment",
+       "Untreated water kept out of the drinking supply",
+       "Environmental Clearance from SEIAA, Tamil Nadu"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "6.3.3",
+      "title": "Free drinking water",
+      "text": "SDG 6.1 safe, free drinking water for everyone on campus: The university has never charged for drinking water. More than 200 dispensers across colleges, hostels, dining areas and offices provide free water, tested regularly in-house. Reverse-osmosis water is supplied through coolers in every corridor of the main block, G block and dental block, and in all college and hostel buildings, eateries and offices, for about 9,500 people on campus each working day.",
+      "photos": [
+       "/img/archive/2026/6/6-3-3-1.webp",
+       "/img/archive/2026/6/6-3-3-2.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.3.3 As body provide free drinking water for students, staff and…",
+        "type": "PDF",
+        "pages": 7
+       }
+      ],
+      "ar": [
+       0.633,
+       0.522
+      ],
+      "px": [
+       428783,
+       519958
+      ]
+     },
+     {
+      "code": "6.3.4",
+      "title": "Water-saving building standards",
+      "text": "SDG 6.4 water-efficient building standards: Sensor taps, stormwater management and rooftop rainwater harvesting across about 100,000 m² of roofs, with a harvesting potential of about 8,108 m³ a year. Rainwater flows through open and paved trenches to recharge pits and nine open wells, each 4.5 m wide and 15 m deep, replenishing groundwater and storing water for the dry season. Rooftop collection chambers on the ground connect by pipes to harvesting pits 1.2 m wide and 3 m deep. A mesh on each roof keeps leaves and debris out, and the circular pits are back-filled with boulders at the bottom, gravel in the middle and sand on top to filter water before it recharges the aquifer. The design assumes a run-off factor of 0.9 and average yearly rainfall of about 0.9 m.",
+      "photos": [
+       "/img/archive/2026/6/6-3-4-1.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.3.4 As body apply building std to minimize water use",
+        "type": "PDF",
+        "pages": 6
+       }
+      ],
+      "ar": [
+       2.131
+      ],
+      "px": [
+       919800
+      ]
+     },
+     {
+      "code": "6.3.5",
+      "title": "Water-conscious planting",
+      "text": "SDG 6.4 water-conscious planting and landscaping: More than half the campus is under trees and plants. NSS volunteers plant native and fruit-bearing species, including on World Environment Day. Drives have included orientation on organic farming and the planting of coconut saplings, shared on the NSS social media channels.",
+      "photos": [
+       "/img/archive/2026/6/6-3-5-1.webp",
+       "/img/archive/2026/6/6-3-5-2.webp",
+       "/img/archive/2026/6/6-3-5-3.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.3.5 As body plant landscape to minimize water usage",
+        "type": "PDF",
+        "pages": 135
+       }
+      ],
+      "ar": [
+       0.952,
+       2.393,
+       1.063
+      ],
+      "px": [
+       564410,
+       684800,
+       791371
+      ]
+     },
+     {
+      "code": "6.4.1",
+      "title": "Water reuse policy",
+      "text": "SDG 6.3 water recycling governed by a water reuse policy: The water reuse policy sets how much treated water is reused, with the 3,000 KLD treatment plant at its centre. The policy (INF2501, Issue 3) took effect on 05.03.2025 and was approved by the Vice-Chancellor. Treated water passes through ultraviolet disinfection before it is reused for cooling and flushing.",
+      "photos": [
+       "/img/archive/2026/6/6-4-1-1.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.4.1 As body have a policy to maximize water reuse",
+        "type": "PDF",
+        "pages": 8
+       }
+      ],
+      "ar": [
+       0.906
+      ],
+      "px": [
+       398463
+      ]
+     },
+     {
+      "code": "6.4.2",
+      "title": "Measuring water reuse",
+      "text": "SDG 6.3 water efficiency through measured treated-water reuse: Sewage collection, treatment, recycling and reuse are tracked in a campus water-balance chart. The Combined Effluent Treatment Plant is designed for 3,000 KLD with an average flow of 125 m³ an hour. A 509.85 m³ collection tank with a four-hour retention time evens out the flow before four aeration tanks (2,660 m³ in total) and a 797 m³ clarifier. Treated water meets limits including BOD 10 mg/l, COD 50 mg/l and coliforms below 100 MPN/100 ml, so it can be reused safely. Recycled water serves cooling towers, hostel flushing and gardens, cutting the campus's demand on groundwater and supporting sustainable water management.",
+      "photos": [],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.4.2 As body measure the reuse of water",
+        "type": "PDF",
+        "pages": 6
+       }
+      ],
+      "points": [
+       "3,000 KLD Combined Effluent Treatment Plant",
+       "Water-balance chart for collection to reuse",
+       "Treated water: BOD 10 mg/l, COD 50 mg/l",
+       "Average flow about 125 m³ an hour"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "6.5.1",
+      "title": "Water education for local communities",
+      "text": "SDG 6.b water education with local communities: NSS volunteers run awareness and clean-up drives with NGOs such as the Environmentalist Foundation of India, including the Thattankulam pond clean-up at Ayapakkam on 27 August 2024: about 25 kg of waste removed and 500 seed balls planted. At one pond clean-up, volunteers removed about 25 kg of plastic and other waste and planted about 500 seed balls along the banks under the Ek Ped Maa Ke Naam campaign.",
+      "photos": [
+       "/img/archive/2026/6/6-5-1-1.webp",
+       "/img/archive/2026/6/6-5-1-2.webp",
+       "/img/archive/2026/6/6-5-1-3.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.5.1 As body provide educational oppotunities for local communities",
+        "type": "PDF",
+        "pages": 41
+       }
+      ],
+      "ar": [
+       1.334,
+       1.63,
+       1.093
+      ],
+      "px": [
+       828188,
+       494798,
+       1584464
+      ]
+     },
+     {
+      "code": "6.5.3",
+      "title": "Water conservation off campus",
+      "text": "SDG 6.4 water conservation beyond the campus: Off-campus conservation includes pond and lake restoration and Ek Ped Maa Ke Naam planting drives at Keezhkattalai and Thirumullaivoyal lakes. At one pond, volunteers removed about 25 kg of plastic and waste and planted about 500 seed balls along the banks. The pond clean-up began with an orientation for students on why water-body restoration matters. Volunteers then removed plastics, glass and other rubbish from the pond area, and buried seed balls along the banks as part of the national Ek Ped Maa Ke Naam campaign. The drives were shared on the NSS unit's Instagram, Facebook and X accounts, spreading the message of water conservation to a wider audience.",
+      "photos": [
+       "/img/archive/2026/6/6-5-3-1.webp",
+       "/img/archive/2026/6/6-5-3-2.webp",
+       "/img/archive/2026/6/6-5-3-3.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.5.3 As body support Water conservation off campus – 24-25",
+        "type": "PDF",
+        "pages": 40
+       }
+      ],
+      "ar": [
+       1.818,
+       1.777,
+       0.75
+      ],
+      "px": [
+       1078000,
+       1103200,
+       452991
+      ]
+     },
+     {
+      "code": "6.5.4",
+      "title": "Sustainable water extraction",
+      "text": "SDG 6.4 sustainable groundwater extraction: Water flow meters track extraction, and the SRU Policy on Reuse of Recycled Water (INF2501, Issue 3, effective 05.03.2025, next review 04.03.2028) sets how water is drawn, treated and reused on campus. About 9,500 people are on campus on a working day, and the policy covers all 149.48 acres and around 69 buildings. The campus depends on groundwater and on rainwater harvested from every building, so extraction is monitored closely. Buildings are designed to reduce water use with aerated taps and dual-flush toilets, and about 53% of the campus is green belt. Treated water from the 3,000 KLD effluent treatment plant replaces fresh groundwater for cooling towers, flushing and gardening, keeping extraction within sustainable limits. The policy was prepared by Dr K. S. Sridharan, reviewed by Mr S.",
+      "photos": [],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.5.4 As body have sustainable water extraction technologies",
+        "type": "PDF",
+        "pages": 4
+       }
+      ],
+      "points": [
+       "Flow meters on extraction points",
+       "Policy INF2501, Issue 3, effective 5 March 2025",
+       "Next review due 4 March 2028"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "6.5.5",
+      "title": "Cooperation on water security",
+      "text": "SDG 6.5 cooperation on water security: SRIHER works with local bodies, NGOs and international forums on water security, including a virtual side event on water conservation at the UN STI Forum in May 2025. The UN STI Forum session presented SRIHER's water conservation and innovation practices to an international audience, adding to its local work with civic bodies and NGOs on lake and pond restoration. Such partnerships support SDG 6.5 integrated water management and SDG 17 partnerships for the goals.",
+      "photos": [
+       "/img/archive/2026/6/6-5-5-1.webp",
+       "/img/archive/2026/6/6-5-5-2.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.5.5 As body cooperate with local, regional, national, govt on water…",
+        "type": "PDF",
+        "pages": 75
+       }
+      ],
+      "ar": [
+       1.414,
+       0.749
+      ],
+      "px": [
+       1386000,
+       479200
+      ]
+     },
+     {
+      "code": "6.5.6",
+      "title": "Conscious water use on campus",
+      "text": "SDG 6.4 conscious water use on campus: Posters and notices at water points across campus promote mindful water use. The posters carry the SRIHER emblem and the message “Conserve · Recycle · Reuse”, and tell students, staff and visitors that the institution uses recycled water for irrigation and for flushing toilets and urinals. They link everyday water use on campus to SDG 6.4 water-use efficiency and remind everyone that no water means no life.",
+      "photos": [
+       "/img/archive/2026/6/6-5-6-1.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.5.6 As body promote conscious water usage on campus – 2025",
+        "type": "PDF",
+        "pages": 2
+       }
+      ],
+      "ar": [
+       0.6341
+      ],
+      "px": [
+       458150
+      ]
+     },
+     {
+      "code": "6.5.7",
+      "title": "Water awareness in the wider community",
+      "text": "SDG 6.b water awareness in the wider community: NSS volunteers, panchayats and environmental groups run Swachhata Hi Seva clean-ups and water awareness drives in nearby villages and on beaches. In one drive, volunteers removed about 25 kg of plastic from a pond and planted about 500 seed balls along its banks. Before each clean-up, students are given an orientation on why restoring water bodies matters. Volunteers then remove plastics, glass and other rubbish, bury seed balls along the banks under the Ek Ped Maa Ke Naam campaign, and share the drives on social media to reach more people.",
+      "photos": [
+       "/img/archive/2026/6/6-5-7-1.webp",
+       "/img/archive/2026/6/6-5-7-2.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.5.7 As body promote water uses in wider community – 2025",
+        "type": "PDF",
+        "pages": 18
+       }
+      ],
+      "ar": [
+       1.389,
+       1.399
+      ],
+      "px": [
+       629255,
+       432568
+      ]
+     }
+    ],
+    "cover": "/img/archive/2026/6/6-5-5-1.webp"
+   },
+   "13": {
+    "lead": "18,236 GJ of measured low-carbon energy, a Climate Action Plan to 2029 and lake restoration with NGOs.",
+    "items": [
+     {
+      "code": "13.2.1",
+      "title": "Low-carbon energy use",
+      "text": "SDG 13.2 climate mitigation through low-carbon energy measurement: SRIHER measures low-carbon energy across the whole university through regular energy audits and annual datasets for solar water heaters, biomass briquettes, biogas, electric vehicles and LED lighting. Energy data is recorded monthly by the Electrical, Transport and Facilities departments; total measured low-carbon energy for 2024 was 18,236.65 GJ a year. Water is treated in a 2,500 KL/day plant, with about 1,100 KL/day reused for cooling towers and hostel flushing, and recyclables go to approved recyclers.",
+      "photos": [],
+      "links": [],
+      "evidence": [
+       {
+        "name": "13.2.1",
+        "type": "DOCX",
+        "pages": 0
+       }
+      ],
+      "points": [
+       "18,236.65 GJ of low-carbon energy measured in 2024",
+       "Biomass briquettes: about 919 GJ a year",
+       "Monthly records by Electrical, Transport and Facilities",
+       "VRV/VRF cooling cuts energy use by 10–40%"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "13.3.1",
+      "title": "Climate education",
+      "text": "SDG 13.3 climate education and awareness: SRIHER provides education on climate change risks, impacts, mitigation, adaptation and early-warning preparedness. Environmental Sciences is a compulsory Ability Enhancement Course for all undergraduate programmes, training around 1,200 students a year in climate science, disaster preparedness, pollution control and sustainable resource management. The B.Sc. (Hons) Environmental Health Sciences adds specialised modules on air and water quality, waste management and epidemiology. These courses are supported by field rotations in public and NGO laboratories, building local skills in climate risk reduction.",
+      "photos": [],
+      "links": [
+       {
+        "label": "Evidence 13.3.1",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_132025111508481213.3.1.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "13.3.1",
+        "type": "DOCX",
+        "pages": 0
+       }
+      ],
+      "points": [
+       "Compulsory Environmental Sciences course for all undergraduates",
+       "Around 1,200 students trained a year",
+       "B.Sc. (Hons) Environmental Health Sciences",
+       "Covers climate risk, adaptation and early warning"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "13.3.2",
+      "title": "Climate Action Plan",
+      "text": "SDG 13.2 climate policy and planning through a Climate Action Plan: SRIHER's Climate Action Plan (Policy INF2502, Issue 2, effective 05.03.2025, next review 04.03.2028) sets phased mitigation for 2021–2026 and 2026–2031. It covers a carbon footprint inventory, energy-efficient buildings, transport, waste and water, air-quality monitoring, biodiversity and community outreach, and is shared with local government and community groups. The plan builds on a dense green plantation developed since the campus was established in 1985, and on the existing health and safety policy covering energy conservation, biodiversity, waste, water, sanitation and hygiene.",
+      "photos": [],
+      "links": [
+       {
+        "label": "Evidence 13.3.2",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_132025111508484613.3.2.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "13.3.2",
+        "type": "DOCX",
+        "pages": 0
+       }
+      ],
+      "points": [
+       "Policy INF2502, effective 5 March 2025",
+       "Phase 1: 2021–2026; phase 2: 2026–2031",
+       "Shared with local government and community groups",
+       "Covers energy, transport, waste, water and biodiversity"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "13.3.3",
+      "title": "Planning for climate disasters",
+      "text": "SDG 13.1 climate resilience and disaster preparedness: As a WHO Collaborating Centre for Occupational and Environmental Health, SRIHER contributes to climate-health and disaster-risk planning, with NIHR-funded research and MoUs with IITM Pune and the Industrial Waste Management Association. Through partners such as the Industrial Waste Management Association, SRIHER supports multi-agency planning, and its new Innovation and Incubation Centre for Climate Change and Sustainability works on adaptation, migration risk and early-warning capacity. These partnerships give government-led climate-disaster planning coordinated scientific input. SRIHER's WHO Collaborating Centre status is listed in the WHO SEARO directory, and its NIHR-funded research adds evidence on environmental health risks. In 2025 the university also presented its water conservation and innovation practices at a virtual side event of the UN STI Forum. The centre also connects SRIHER with government agencies and international partners on climate-disaster planning.",
+      "photos": [
+       "/img/archive/2026/13/13-3-3-1.webp",
+       "/img/archive/2026/13/13-3-3-2.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 13.3.3",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_132025111508492313.3.3.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "13.3.3",
+        "type": "DOCX",
+        "pages": 0
+       }
+      ],
+      "ar": [
+       0.947,
+       1.799
+      ],
+      "px": [
+       305584,
+       219172
+      ]
+     },
+     {
+      "code": "13.3.4",
+      "title": "Supporting government on climate risk",
+      "text": "SDG 13.3 supporting government on climate early warning and planning: SRIHER supports local and regional government on climate-related risk through research, technical consultancies and field assessments of air and water quality, vector-borne disease, waste management and environmental health. Its Department of Environmental Health Engineering (DEHE) also carries out industrial exposure assessments, such as a 2024 chemical exposure study at JSW Steel, Mecheri, Salem. Each assessment follows recognised industrial-hygiene practice, and the measured data gives employers and regulators a reliable basis for protecting workers and nearby communities from environmental and climate-linked health risks.",
+      "photos": [],
+      "links": [],
+      "evidence": [
+       {
+        "name": "13.3.4",
+        "type": "DOCX",
+        "pages": 0
+       }
+      ],
+      "points": [
+       "Air and water quality monitoring for government",
+       "Vector-borne disease surveillance",
+       "Environmental health risk assessments",
+       "NSS lake restoration and flood-risk drives"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "13.3.5",
+      "title": "Climate work with NGOs",
+      "text": "SDG 13 community climate action with environmental NGOs: With the Environmentalist Foundation of India, Kuzhalosai Trust, the Pollution Control Board and local groups, SRIHER restored lakes and ponds and planted more than 2,800 climate-resilient saplings. Drives included planting 1,000 and 1,200 palm seeds with the Kuzhalosai Trust, a pond clean-up with EFI that removed 25 kg of waste and planted 500 seed balls, and Mahogany planting with Tamil Nadu Forest Department saplings in Thirumanam, Karunakaracherry, Annambedu and Soranchery villages in June 2025.",
+      "photos": [
+       "/img/archive/2026/13/13-3-5-1.webp",
+       "/img/archive/2026/13/13-3-5-2.webp",
+       "/img/archive/2026/13/13-3-5-3.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 13.3.5",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_132025111508503613.3.5.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "13.3.5",
+        "type": "DOCX",
+        "pages": 0
+       }
+      ],
+      "ar": [
+       1.461,
+       1.353,
+       1.331
+      ],
+      "px": [
+       248024,
+       189244,
+       224817
+      ]
+     },
+     {
+      "code": "13.4.1",
+      "title": "Commitment to carbon neutrality",
+      "text": "SDG 13.2 commitment to a carbon-neutral campus: SRIHER's Climate Action Plan (2020–2029) commits the university to carbon neutrality in line with the Greenhouse Gas Protocol, targeting Scope 1, Scope 2 and selected Scope 3 emissions through energy-efficient systems, renewable energy, biogas, LED conversion and electric vehicles. Annual energy audits give the baseline. Measured sources include six solar water heaters (1,050 litres a day, about 735 GJ a year), four electric vehicles (about 69 GJ a year), a biogas plant producing about 1,916 m³ of gas a year, and LED conversion of most of the campus's 19,400 light fittings. Together these sources form the measured baseline for carbon reduction.",
+      "photos": [],
+      "links": [
+       {
+        "label": "Evidence 13.4.1",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_132025111508511613.4.1.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "13.4.1",
+        "type": "DOCX",
+        "pages": 0
+       }
+      ],
+      "points": [
+       "Climate Action Plan 2020–2029",
+       "Aligned with the Greenhouse Gas Protocol",
+       "Scope 1, 2 and selected Scope 3 emissions",
+       "Biogas plant: about 19 GJ a year"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "13.4.2",
+      "title": "Progress to carbon neutrality",
+      "text": "SDG 13.2 measured progress towards carbon neutrality: SRIHER is working towards carbon neutrality by 2029 through a phased decarbonisation framework. After several energy audits, rooftop solar PV, solar water heaters and solar streetlights have been sanctioned and procured for the constituent colleges, alongside biogas, biomass briquettes, electric vehicles and LED conversion. Progress is monitored under the Climate Action Plan (INF2502) so that the university stays accountable for each phase. These measures cut Scope 1 and Scope 2 emissions by replacing grid electricity with clean, renewable energy.",
+      "photos": [],
+      "links": [],
+      "evidence": [
+       {
+        "name": "13.4.2",
+        "type": "DOCX",
+        "pages": 0
+       }
+      ],
+      "points": [
+       "Target: carbon neutrality by 2029",
+       "Rooftop solar PV procured for constituent colleges",
+       "Solar water heaters and streetlights",
+       "Biogas, briquettes, EVs and LEDs"
+      ],
+      "ar": [],
+      "px": []
+     }
+    ],
+    "cover": "/img/archive/2026/13/13-3-5-1.webp"
+   },
+   "17": {
+    "lead": "Policy input, cross-sector dialogue, international collaboration, NGO partnerships and SDG reports for all 17 goals.",
+    "items": [
+     {
+      "code": "17.2.1",
+      "title": "Input into SDG policy",
+      "text": "SDG 17.14 policy engagement with government and NGOs for sustainable development: SRIHER supports SDG policy development by working regularly with regional NGOs and government departments to identify emerging social challenges and offer evidence-based recommendations. The university contributes through community data collection and field-level assessments that inform policies and strategies. This input helps policymakers refine interventions, monitor progress and adjust strategies in line with India's national SDG frameworks. This work links academic research directly to public policy.",
+      "photos": [],
+      "links": [
+       {
+        "label": "Evidence 17.2.1",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914124417.2.1.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "17.2.1",
+        "type": "PDF",
+        "pages": 525
+       }
+      ],
+      "points": [
+       "Regular work with regional NGOs and government",
+       "Evidence-based recommendations on emerging challenges",
+       "Community data collection and field assessments"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "17.2.2",
+      "title": "Cross-sector dialogue on the SDGs",
+      "text": "SDG 17.17 cross-sector dialogue between government, academia and industry: The university organises and joins conferences and round-tables with government, NGOs, health experts and educators, such as the Sports Science Conference 2025. These dialogues are documented in the university's newsletters for July–December 2024, which record conferences, workshops and round-tables shared with partners outside the university. These events strengthen multi-stakeholder partnerships for the SDGs, bringing policymakers, practitioners and researchers together.",
+      "photos": [
+       "/img/archive/2026/17/17-2-2-1.webp",
+       "/img/archive/2026/17/17-2-2-2.webp",
+       "/img/archive/2026/17/17-2-2-3.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 17.2.2",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914152117.2.2.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "17.2.2",
+        "type": "PDF",
+        "pages": 60
+       }
+      ],
+      "ar": [
+       1.563,
+       1.78,
+       1.6
+      ],
+      "px": [
+       375340,
+       366832,
+       1225000
+      ]
+     },
+     {
+      "code": "17.2.3",
+      "title": "International SDG data collaboration",
+      "text": "SDG 17.18 international research partnerships and shared SDG data: Through MoUs, joint research and academic exchanges, SRIHER takes part in international collaboration on gathering and comparing SDG data. One example is 'Best practice in audiology: context matters', an open-access perspective published in Frontiers in Audiology and Otology on 9 July 2024 with the University of Cape Town and the Africa Asia South America Audiology Coalition (AASAAC). Such shared data and joint authorship help partner institutions compare practice and improve services across regions.",
+      "photos": [],
+      "links": [
+       {
+        "label": "Evidence 17.2.3",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914161017.2.3.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "17.2.3",
+        "type": "PDF",
+        "pages": 71
+       }
+      ],
+      "points": [
+       "International MoUs and joint research programmes",
+       "Cross-country data comparison and benchmarking",
+       "Joint paper in Frontiers in Audiology and Otology, July 2024"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "17.2.4",
+      "title": "International best practice",
+      "text": "SDG 17.6 international academic exchange and best-practice sharing: Through international academic networks, funded collaborative research and global knowledge exchange, SRIHER reviews comparative models from partner universities and agencies and adapts them for its own sustainability work. One example is a student exchange with St. John Fisher University, New York: three students from its Wegmans School of Pharmacy were hosted by SRIHER's Faculty of Pharmacy from 29 December 2024 to 11 January 2025. The exchange gave visiting students first-hand exposure to Indian healthcare, and SRIHER students gained international perspectives.",
+      "photos": [],
+      "links": [
+       {
+        "label": "Evidence 17.2.4",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914170217.2.4.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "17.2.4",
+        "type": "PDF",
+        "pages": 431
+       }
+      ],
+      "points": [
+       "International academic networks and funded research",
+       "Comparative models reviewed and adapted",
+       "Student exchange with St. John Fisher University, USA"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "17.2.5",
+      "title": "Working with NGOs on the SDGs",
+      "text": "SDG 17.17 partnerships with NGOs for the SDGs: NGO partnerships deliver student volunteering, rural entrepreneurship, multispecialty health camps, awareness drives and community research. The Faculty of Audiology and Speech Language Pathology's weekly 'Wednesdays @ SRFASLP' sessions included a cleft lip and palate awareness webinar for 69 students and a talk on cough assessment by a visiting US professor for 83 students and faculty.",
+      "photos": [
+       "/img/archive/2026/17/17-2-5-1.webp",
+       "/img/archive/2026/17/17-2-5-2.webp",
+       "/img/archive/2026/17/17-2-5-3.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 17.2.5",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914174517.2.5.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "17.2.5",
+        "type": "PDF",
+        "pages": 27
+       }
+      ],
+      "ar": [
+       1.501,
+       1.333,
+       1.333
+      ],
+      "px": [
+       1091840,
+       1470000,
+       1470000
+      ]
+     },
+     {
+      "code": "17.3",
+      "title": "SDG reports for every goal",
+      "text": "SDG 17 transparent SDG reporting across every goal: SRIHER published a report for each of the 17 Sustainable Development Goals as part of its THE Impact Rankings 2026 submission, so progress on every goal is reported publicly, not only the goals it was ranked on. Publishing all 17 goal reports lets students, partners and the public follow SRIHER's progress across health, education, gender equality, water, climate and partnerships in one place. The reports cover all 17 goals, from no poverty and zero hunger to climate action, life on land and peace, justice and strong institutions. Each one draws on the university's own activities, policies and outreach during July 2024 – June 2025. The full set is available to anyone who wants to follow SRIHER's progress.",
+      "photos": [],
+      "links": [
+       {
+        "label": "SDG 1 report",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914244317.3.1.pdf"
+       },
+       {
+        "label": "SDG 2 report",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914231917.3.2.pdf"
+       },
+       {
+        "label": "SDG 3 report",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914235417.3.3.pdf"
+       },
+       {
+        "label": "SDG 4 report",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914252217.3.4.pdf"
+       },
+       {
+        "label": "SDG 5 report",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914260017.3.5.pdf"
+       },
+       {
+        "label": "SDG 6 report",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914263617.3.6.pdf"
+       },
+       {
+        "label": "SDG 7 report",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914270917.3.7.pdf"
+       },
+       {
+        "label": "SDG 8 report",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914274817.3.8.pdf"
+       },
+       {
+        "label": "SDG 9 report",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914281917.3.9.pdf"
+       },
+       {
+        "label": "SDG 10 report",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914284717.3.10..pdf"
+       },
+       {
+        "label": "SDG 11 report",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914291517.3.11.pdf"
+       },
+       {
+        "label": "SDG 12 report",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914294517.3.12.pdf"
+       },
+       {
+        "label": "SDG 13 report",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914301417.3.13.pdf"
+       },
+       {
+        "label": "SDG 14 report",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914304517.3.14.pdf"
+       },
+       {
+        "label": "SDG 15 report",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914311917.3.15.pdf"
+       },
+       {
+        "label": "SDG 16 report",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914314817.3.16.pdf"
+       },
+       {
+        "label": "SDG 17 report",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914322117.3.17.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "17.3.1",
+        "type": "PDF",
+        "pages": 85
+       },
+       {
+        "name": "17.3.10",
+        "type": "PDF",
+        "pages": 3
+       },
+       {
+        "name": "17.3.11",
+        "type": "PDF",
+        "pages": 2
+       },
+       {
+        "name": "17.3.12",
+        "type": "PDF",
+        "pages": 13
+       },
+       {
+        "name": "17.3.13",
+        "type": "PDF",
+        "pages": 32
+       },
+       {
+        "name": "17.3.14",
+        "type": "PDF",
+        "pages": 8
+       },
+       {
+        "name": "17.3.15",
+        "type": "PDF",
+        "pages": 103
+       },
+       {
+        "name": "17.3.16",
+        "type": "PDF",
+        "pages": 119
+       }
+      ],
+      "points": [
+       "A report for each of the 17 SDGs",
+       "Published as part of the 2026 submission",
+       "Progress reported across every goal"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "17.4.1",
+      "title": "SDG education for all students",
+      "text": "SDG 17 and SDG 4.7 education for sustainable development for all students: SDG themes run through orientation programmes, departmental teaching and community health sessions open to all students, such as Science Day at the Vayalanallur government school in February 2025. On National Science Day (28 February 2025), 28 NSS volunteers and the Green Friends club demonstrated science experiments, from balloon-powered cars to an acid-rain simulation, to 54 students at the Government Middle School, Vayalanallur. Experiments included a balloon-powered car, a DIY battery motor, a hovercraft made from a CD, a lava lamp and elephant toothpaste, encouraging curiosity in science among children from a government school.",
+      "photos": [
+       "/img/archive/2026/17/17-4-1-1.webp",
+       "/img/archive/2026/17/17-4-1-2.webp",
+       "/img/archive/2026/17/17-4-1-3.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 17.4.1",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914190117.4.1.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "17.4.1",
+        "type": "PDF",
+        "pages": 64
+       }
+      ],
+      "ar": [
+       2.115,
+       2.02,
+       0.805
+      ],
+      "px": [
+       435840,
+       391160,
+       667030
+      ]
+     },
+     {
+      "code": "17.4.2",
+      "title": "Courses on sustainability",
+      "text": "SDG 4.7 dedicated courses on sustainability and the SDGs: The university offers sustainability-focused study through dedicated degree programmes, Choice Based Credit System (CBCS) electives on environmental and social responsibility, certificate courses and fellowships. CBCS electives run across programmes such as physiotherapy, in place since 2015. CBCS electives include Ergonomics and Health Promotion, Physical Health, Basic Course in Entrepreneurship, Leadership and Change Management, Fundamentals of Occupational Health, Biomedical Waste Management and Environmental Science. Together they make sustainability part of everyday study across faculties.",
+      "photos": [],
+      "links": [
+       {
+        "label": "Evidence 17.4.2",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914193517.4.2.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "17.4.2",
+        "type": "PDF",
+        "pages": 27
+       }
+      ],
+      "points": [
+       "Dedicated degrees on sustainability themes",
+       "CBCS electives on environmental and social responsibility",
+       "Certificate courses and fellowships",
+       "CBCS electives in place since 2015"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "17.4.3",
+      "title": "SDG education in the wider community",
+      "text": "SDG 17 and SDG 4.7 education for sustainable development in the wider community: SRIHER takes SDG education beyond the campus with vaccination camps, eye camps, yoga and fitness programmes, environmental clean-ups and health education campaigns for the wider community. NSS units also ran flood-relief medical camps linked to SDGs 3, 6 and 13. At a flood-relief medical camp in Vyasarpadi on 17 December 2024, NSS volunteers helped provide general medicine, paediatric and dermatology care to 235 people, including blood-sugar tests for 182 and paediatric screening for 42 children. The camp was inaugurated by the Assistant Commissioner of Police, Sembium Range, and supported SDG 3 good health and well-being.",
+      "photos": [],
+      "links": [
+       {
+        "label": "Evidence 17.4.3",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG_172025111914200817.4.3.pdf"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "17.4.3",
+        "type": "PDF",
+        "pages": 115
+       }
+      ],
+      "points": [
+       "Vaccination and eye camps",
+       "Yoga, fitness and health education",
+       "Environmental clean-up drives",
+       "NSS flood-relief medical camps"
+      ],
+      "ar": [],
+      "px": []
+     }
+    ],
+    "cover": "/img/archive/2026/17/17-2-5-2.webp"
+   }
+  },
+  "2025": {
+   "3": {
+    "lead": "New international MoUs, shared sports grounds, reproductive health awareness and mental health support.",
+    "items": [
+     {
+      "code": "3.3.1",
+      "title": "Collaborations with health institutions",
+      "text": "SDG 3.8 universal health coverage through university–hospital and health research collaborations: New partnerships included MoUs with Colorado State University, Mid Sweden University, Bentley University and XLRI, covering joint programmes, research and faculty exchange. The partnerships are reported in SRIHER's monthly newsletters from September 2023 to June 2024, which describe the joint programmes and research exchanges agreed with each institution. These collaborations strengthen research and training for universal health coverage, bringing international expertise in public health, biomedical sciences and health management to SRIHER's hospital and community programmes.",
+      "photos": [
+       "/img/archive/2025/3/3-3-1-1.webp",
+       "/img/archive/2025/3/3-3-1-2.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "3..3.1 MOU",
+        "type": "PDF",
+        "pages": 3
+       },
+       {
+        "name": "3.3.1 Current Collaborations with Health Institutions",
+        "type": "PDF",
+        "pages": 5
+       }
+      ],
+      "ar": [
+       2.293,
+       2.077
+      ],
+      "px": [
+       391111,
+       431832
+      ]
+     },
+     {
+      "code": "3.3.2",
+      "title": "Health outreach in local communities",
+      "text": "SDG 3 community health outreach and disease prevention in local communities: Health outreach programmes and student volunteering in local communities promoted hygiene, nutrition, exercise and well-being. The programmes were run with student volunteers in nearby villages and schools, taking basic health messages directly to families who have limited access to regular health services.",
+      "photos": [
+       "/img/archive/2025/3/news-3.3.2-0.webp",
+       "/img/archive/2025/3/news-3.3.2-1.webp"
+      ],
+      "links": [
+       {
+        "label": "Evidence 3.3.2",
+        "url": "https://digicampus.sriramachandra.edu.in/uploads/weblinksfiles/SDG%20III202411111721153.3.2_merged_compressed_compressed.pdf"
+       }
+      ],
+      "sources": [
+       {
+        "label": "Oral Cancer Awareness Campaign In Sriher",
+        "url": "https://sriramachandra.edu/news/oral-cancer-awareness-campaign-in-sriher/",
+        "date": "2024-06-29"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "SDG 3.3.2",
+        "type": "PDF",
+        "pages": 1
+       }
+      ],
+      "ar": [
+       2.02,
+       1.333
+      ],
+      "px": [
+       970200,
+       1470000
+      ]
+     },
+     {
+      "code": "3.3.3",
+      "title": "Sports facilities shared with the community",
+      "text": "SDG 3 physical activity and community well-being through shared sports facilities: From July 2023 to June 2024, the Department of Physical Education shared SRIHER's grounds, turf and courts with local teams, officers' groups and women's cricket. Some groups had free access and others paid, and local schools also booked the turf and mats through the year, alongside cricket clubs, corporate teams and tournaments such as the CM Trophy. Teams such as Bunts CC, TDCA, MRC and corporate sides like Fujitec India also used the turf and mats.",
+      "photos": [
+       "/img/archive/2025/3/3-3-3-1.webp",
+       "/img/archive/2025/3/3-3-3-2.webp",
+       "/img/archive/2025/3/3-3-3-3.webp",
+       "/img/archive/2025/3/3-3-3-4.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "3.3.3 Shared Sports Facilities",
+        "type": "PDF",
+        "pages": 15
+       }
+      ],
+      "ar": [
+       1.679,
+       1.5,
+       1.501,
+       1.503
+      ],
+      "px": [
+       1023891,
+       653400,
+       1162480,
+       654720
+      ]
+     },
+     {
+      "code": "3.3.4",
+      "title": "Sexual and reproductive health services",
+      "text": "SDG 3.7 sexual and reproductive health care and awareness: Menstrual hygiene and reproductive health awareness reached students and nearby schools, including a programme by NSS Unit III and the Inner Wheel Club at Chennai Girls HSS, Perambur, for 200 students. One programme, with the Madras Central Ladies Circle 73 at Chennai Girls Higher Secondary School, Perambur, on 11 October 2023, reached 200 school students and distributed sanitary pads.",
+      "photos": [
+       "/img/archive/2025/3/3-3-4-1.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "3.3.4 Sexual and Reproductive Health Care Services for Students",
+        "type": "PDF",
+        "pages": 11
+       }
+      ],
+      "ar": [
+       1.245
+      ],
+      "px": [
+       172236
+      ]
+     },
+     {
+      "code": "3.3.5",
+      "title": "Mental health support for students",
+      "text": "SDG 3.4 student mental health and well-being support: Students could use counselling, de-stressing workshops for postgraduates, personality development workshops for NSS volunteers and World Mental Health Day events. Examples include de-stressing workshops for postgraduates in Paediatrics and Obstetrics and Gynaecology in September 2023, stress management sessions for other institutions and for the Coast Guard in November 2023, and an awareness walk on gut and mental health on 17 November 2023.",
+      "photos": [
+       "/img/archive/2025/3/3-3-5-1.webp",
+       "/img/archive/2025/3/3-3-5-2.webp",
+       "/img/archive/2025/3/3-3-5-3.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "3.3.5 Mental Health Support",
+        "type": "PDF",
+        "pages": 33
+       }
+      ],
+      "ar": [
+       1.407,
+       1.301,
+       0.88
+      ],
+      "px": [
+       234192,
+       196834,
+       236208
+      ]
+     },
+     {
+      "code": "3.3.6",
+      "title": "Smoke-free campus",
+      "text": "SDG 3.a tobacco control on a smoke-free campus: SRIHER's smoke-free policy bans smoking across the whole campus, supporting tobacco control and a healthier environment for students, staff, patients and visitors. Signs mark the rule at entrances and common areas, and the policy is communicated to every new student and employee. The smoke-free rule covers academic blocks, hostels, the hospital and open spaces, protecting patients and staff from second-hand smoke. As a health-sciences university with a large teaching hospital, SRIHER treats tobacco control as part of its public-health mission: students learn about the harms of tobacco during their training, and the campus itself models the healthy environment that its doctors, nurses and allied health professionals promote in the community, in line with SDG 3.a on strengthening tobacco control.",
+      "photos": [],
+      "links": [],
+      "evidence": [
+       {
+        "name": "3.3.6 Smokefreepolicy",
+        "type": "PDF",
+        "pages": 3
+       }
+      ],
+      "points": [
+       "Smoking banned across the campus",
+       "Supports tobacco control under SDG 3.a"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "3.3.7",
+      "title": "Mental health support for staff",
+      "text": "SDG 3.4 staff mental health and well-being: Staff took part in women's empowerment programmes, World Mental Health Day events and well-being sessions. These sessions gave employees regular time for stress relief, peer support and awareness of mental health services available on campus. Staff well-being matters especially in a teaching hospital, where doctors, nurses and support staff face long hours and emotional strain. Alongside these events, the university's mentoring structures, grievance mechanisms and internal complaints committee give employees safe ways to raise concerns, and the on-campus hospital provides access to psychiatry and clinical psychology services. Together these measures promote mental health and well-being for the workforce, in line with SDG 3.4.",
+      "photos": [
+       "/img/archive/2025/3/3-3-7-1.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "3.3.7 Mental Health for Staff",
+        "type": "PDF",
+        "pages": 11
+       }
+      ],
+      "ar": [
+       2.523
+      ],
+      "px": [
+       358527
+      ]
+     }
+    ],
+    "cover": "/img/archive/2025/3/news-3.3.2-1.webp"
+   },
+   "4": {
+    "lead": "Free health videos, public conferences, short courses and NSS and NCC outreach.",
+    "items": [
+     {
+      "code": "4.3.1",
+      "title": "Free educational resources",
+      "text": "SDG 4 open access learning through free educational resources: Free health education videos on YouTube cover topics such as autism awareness, breastfeeding, stroke prevention and occupational therapy. The channel also hosts the Department of Physiology's TIPS 2023 series of student-made videos explaining hormones and disorders, from insulin and diabetes to cortisol and Cushing's syndrome. Anyone can watch these videos free of charge, supporting open access to health knowledge and lifelong learning.",
+      "photos": [
+       "/img/archive/2025/4/news-4.3.1-0.webp"
+      ],
+      "links": [],
+      "sources": [
+       {
+        "label": "Smt. Kamalam Ramasamy Udayar Oration In Obstetrics & Gyn",
+        "url": "https://sriramachandra.edu/news/smt-kamalam-ramasamy-udayar-oration-in-obstetrics-gynaecology-on-advances-in-management-of-endometriosis/",
+        "date": "2024-04-27"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "4.3.1 Public resources for life long learning",
+        "type": "PDF",
+        "pages": 4
+       }
+      ],
+      "ar": [
+       1.768
+      ],
+      "px": [
+       1108800
+      ]
+     },
+     {
+      "code": "4.3.2",
+      "title": "Public lectures and events",
+      "text": "SDG 4 lifelong learning through free public lectures and events: Public lectures and events tied to world and national health days were open in person and online, including the ERASE 2023 anatomy education conference. Events included the Ramachandra Advanced Perfusion Conference (RAPCON 2023), an EBUS workshop, the FARIS 2023 robotic surgery fellowship project day, World Breastfeeding Week, a basic lactation workshop, the 16th Paediatric and Neonatal Ventilation Workshop and National Newborn Week. Speakers included international medical educators, such as a professor emeritus of medical education from the UK and a former anatomy professor from Macquarie University, Sydney, sharing expertise with participants from outside the university.",
+      "photos": [
+       "/img/archive/2025/4/news-4.3.2-0.webp",
+       "/img/archive/2025/4/news-4.3.2-1.webp"
+      ],
+      "links": [],
+      "sources": [
+       {
+        "label": "Sri. Npv. Ramasamy Udayar Oration In The Faculty Of Medicine",
+        "url": "https://sriramachandra.edu/news/sri-npv-ramasamy-udayar-oration-in-the-faculty-of-medicine/",
+        "date": "2024-04-24"
+       },
+       {
+        "label": "Science Week At Sriher 2024-“Research Opportunities In Emerg",
+        "url": "https://sriramachandra.edu/news/science-week-at-sriher-2024-research-opportunities-in-emerging-diseases/",
+        "date": "2024-03-01"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "4.3.2 Public events",
+        "type": "PDF",
+        "pages": 32
+       }
+      ],
+      "ar": [
+       3.182,
+       1.936
+      ],
+      "px": [
+       616000,
+       541696
+      ]
+     },
+     {
+      "code": "4.3.3",
+      "title": "Executive education and vocational training",
+      "text": "SDG 4.4 lifelong learning, executive education and vocational training: Short certificate and fellowship programmes, such as Patient Safety, Fetal Medicine, Neuromotor Rehabilitation and Gynaec Endoscopy, served professionals from outside the university. Faculty development workshops, including the Revised Basic Course Workshop in medical and dental education, also trained teachers from other institutions such as Cancer Institute, Adyar and Sankara Nethralaya. Eighteen resource persons led these workshops, and SRIHER faculty also served as observers for similar workshops in six other government and private institutions, spreading good teaching practice.",
+      "photos": [
+       "/img/archive/2025/4/4-3-3-1.webp",
+       "/img/archive/2025/4/4-3-3-2.webp",
+       "/img/archive/2025/4/4-3-3-3.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "4.3.3",
+        "type": "PDF",
+        "pages": 65
+       },
+       {
+        "name": "i-44190743--LifelongLearningVocationalTrainingHostEvents…",
+        "type": "PDF",
+        "pages": 239
+       }
+      ],
+      "ar": [
+       1.776,
+       1.298,
+       1.805
+      ],
+      "px": [
+       757480,
+       355117,
+       484330
+      ]
+     },
+     {
+      "code": "4.3.4",
+      "title": "Educational outreach beyond campus",
+      "text": "SDG 4 community education and school outreach beyond the campus: NSS and NCC ran medical camps, menstrual hygiene sessions, career guidance for school students and environmental campaigns in nearby villages and schools. On 5 January 2024, 60 NSS volunteers ran a multispecialty camp at HVF-Vijayanta Senior Secondary School, Avadi, with dental, eye, skin, hearing and general check-ups for 291 children. On 29 January 2024, a menstrual hygiene programme with the Madras Metro Ladies Circle 4 reached 150 girls at the Government Higher Secondary School, Kannikapuram. Other activities included career guidance for 300 Class 11 students at the Government Girls Higher Secondary School, Poonamallee, a Swachh Bharat drive at Ayyapakkam Lake and a climate change orientation for 65 volunteers.",
+      "photos": [
+       "/img/archive/2025/4/4-3-4-1.webp",
+       "/img/archive/2025/4/4-3-4-2.webp",
+       "/img/archive/2025/4/4-3-4-3.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "4.3.4 NSS & NCC",
+        "type": "PDF",
+        "pages": 18
+       }
+      ],
+      "ar": [
+       2.597,
+       1.187,
+       1.203
+      ],
+      "px": [
+       754600,
+       487801,
+       516140
+      ]
+     },
+     {
+      "code": "4.3.5",
+      "title": "Access for all learners",
+      "text": "SDG 4.5 equitable access to education for all learners: The Lifelong Learning Access Policy gives everyone equal access to all of the university's programmes, regardless of ethnicity, religion, disability, immigration status or gender. The policy covers admissions, teaching and support services, and complaints about unequal treatment can be raised through the university's grievance redressal system. The policy reflects SRIHER's commitment to inclusive, equitable quality education under SDG 4.5. It applies to students and lifelong learners on degree, certificate and short-course programmes, so that people of any background can study at the university. Equal access is monitored through admissions data.",
+      "photos": [],
+      "links": [],
+      "evidence": [],
+      "points": [
+       "Lifelong Learning Access Policy",
+       "Equal access to all programmes",
+       "No discrimination by ethnicity, religion, disability, immigration status or gender"
+      ],
+      "ar": [],
+      "px": []
+     }
+    ],
+    "cover": "/img/archive/2025/4/news-4.3.1-0.webp"
+   },
+   "5": {
+    "lead": "Family leave policies, childcare and lactation support, and committees to report discrimination.",
+    "items": [
+     {
+      "code": "5.3.2",
+      "title": "Access and participation policy",
+      "text": "SDG 5 women's access and participation in higher education: Women's access and participation is covered by university Policy No. 28, submitted as evidence. The student admission policy follows statutory eligibility criteria, shortlists applicants in a 1:7 ratio to seats, and selects on entrance examination and interview scores. The admission policy, approved by the Registrar and effective from 21 September 2019, applies to all programmes other than medicine and dentistry. Increases in intake are based on statutory requirements, community and societal needs, and the availability of qualified faculty and infrastructure. Selection is merit-based and open to all, so women can apply and enrol on equal terms, supporting gender equality in higher education.",
+      "photos": [
+       "/img/archive/2025/5/news-5.3.2-0.webp"
+      ],
+      "links": [],
+      "sources": [
+       {
+        "label": "Womens Day At Sriher",
+        "url": "https://sriramachandra.edu/news/womens-day-at-sriher/",
+        "date": "2024-03-07"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "5.3.2 Policy no 28",
+        "type": "PDF",
+        "pages": 6
+       }
+      ],
+      "ar": [
+       2.697
+      ],
+      "px": [
+       726600
+      ]
+     },
+     {
+      "code": "5.6.3",
+      "title": "Maternity policy",
+      "text": "SDG 5.4 supporting women's careers with paid maternity leave: SRIHER's leave policies (Policy No. 31, Issue 3, last reviewed 20.10.2023) give women employees paid maternity leave and give confirmed married male employees up to 5 days' paid paternity leave, twice during their service, so that both parents can share care. Married women permanent employees are eligible for paid maternity leave. They inform HR in writing at least a month in advance, with a medical certificate confirming the pregnancy and expected date of delivery. Weekly offs and holidays in the leave period count as part of it, and the leave cannot be accumulated or encashed. The policy is prepared by the General Manager, HR, and approved by the Vice-Chancellor, giving parents a clear written entitlement that supports women's careers and shared care.",
+      "photos": [],
+      "links": [],
+      "evidence": [
+       {
+        "name": "5.6.3 & 5.6.9 Maternity and Paternity Leave Policy – with policy no copy",
+        "type": "PDF",
+        "pages": 2
+       }
+      ],
+      "points": [
+       "Policy No. 31, Issue 3, reviewed 20 Oct 2023",
+       "Paid maternity leave for women employees",
+       "Up to 5 days' paid paternity leave, twice in service"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "5.6.4",
+      "title": "Childcare and lactation support",
+      "text": "SDG 5.4 childcare and lactation support for students: Breastfeeding stations, a lactation support programme, the Kamalam Child Care Centre and the Vidya Sudha early intervention centre serve students, staff and faculty. Vidya Sudha, set up in 2004 for children with intellectual and developmental disabilities, also runs an annual summer camp for the children of staff and faculty during the school holidays. Facility information is published on the university website, and IQAC publishes the summer camp reports, so student parents know what support is available and can balance study with family care.",
+      "photos": [
+       "/img/archive/2025/5/5-6-4-1.webp",
+       "/img/archive/2025/5/5-6-4-2.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "5.6.4",
+        "type": "PDF",
+        "pages": 1
+       },
+       {
+        "name": "5.6.4",
+        "type": "PDF",
+        "pages": 4
+       }
+      ],
+      "ar": [
+       1.778,
+       0.753
+      ],
+      "px": [
+       1070880,
+       198918
+      ]
+     },
+     {
+      "code": "5.6.7",
+      "title": "Women's likelihood of graduating",
+      "text": "SDG 5 gender equality measured through women's graduation: SRIHER tracks how likely women are to graduate compared with men. Graduation data broken down by gender was submitted as evidence for this indicator. Alongside this, the learner-support policy identifies slow and advanced learners through a pre-test and continuous assessment, offering remedial classes, counselling and mentoring, and research fellowships, conference support and international study trips for advanced learners. Slow learners are identified through a structured test in the first two weeks after admission, continuous assessment and feedback from mentors to programme heads. They receive extra classes from each department, referral to the student counsellor and support through the mentor–mentee system. These measures help every student, women included, to complete their programme and graduate.",
+      "photos": [],
+      "links": [],
+      "evidence": [
+       {
+        "name": "5.6.7 Copy",
+        "type": "PDF",
+        "pages": 9
+       }
+      ],
+      "points": [
+       "Graduation data recorded by gender",
+       "Submitted as evidence for indicator 5.6.7"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "5.6.8",
+      "title": "Reporting discrimination",
+      "text": "SDG 5.1 reporting and redressing discrimination: Grievances, including discrimination, are reported through a portal form, to the Principal or Head of Department, or through grievance boxes on campus that are opened every Monday. Grievances are prioritised as critical, non-critical or trivial. Critical ones, such as sexual harassment, physical assault, verbal abuse or discrimination, get an Action Taken Report within 3 days; others within 1 to 2 weeks. Every case moves from registration and categorisation through investigation to the Action Taken Report, and the outcome is communicated to the employee. This makes discrimination complaints visible and accountable.",
+      "photos": [],
+      "links": [],
+      "evidence": [
+       {
+        "name": "5.6.8 Grevience Redressal Anti Discrimination Anti Ragging",
+        "type": "PDF",
+        "pages": 14
+       }
+      ],
+      "points": [
+       "Report online, to the Principal/HOD or by grievance box",
+       "Grievance box opened weekly, every Monday",
+       "Critical cases: Action Taken Report within 3 days",
+       "Other cases: within 1–2 weeks"
+      ],
+      "ar": [],
+      "px": []
+     }
+    ],
+    "cover": "/img/archive/2025/5/5-6-4-1.webp"
+   },
+   "6": {
+    "lead": "Free drinking water, wastewater treatment and reuse, and lake clean-ups in adopted villages.",
+    "items": [
+     {
+      "code": "6.2.1",
+      "title": "Measuring water use",
+      "text": "SDG 6.4 sustainable management of water through water consumption measurement: SRIHER measures the total volume of water used on campus. Water flow meters record extraction, and the readings feed the campus water balance under the university's water policy. Flow meters are installed at the points where water is drawn from the groundwater aquifer, so the total volume used by the hospital, colleges, hostels and residential blocks can be tracked over time. The readings show where water demand is highest and help the campus team plan treatment, recycling and rainwater harvesting. Measured consumption is the starting point for SDG 6.4 water-use efficiency: it lets SRIHER reduce wastage, increase the share of recycled water for gardens, cooling and flushing, and keep groundwater extraction within sustainable limits.",
+      "photos": [],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.2.1 Evd1 – Water Flow Meter",
+        "type": "PDF",
+        "pages": 1
+       },
+       {
+        "name": "6.2.1 Edv1 water con",
+        "type": "PDF",
+        "pages": 2
+       },
+       {
+        "name": "6.2.1 Evd2-water-reuse-policy",
+        "type": "PDF",
+        "pages": 3
+       },
+       {
+        "name": "6.2.1",
+        "type": "DOCX",
+        "pages": 0
+       }
+      ],
+      "points": [
+       "Water flow meters on supply lines",
+       "Readings feed the campus water balance",
+       "Measured under the university's water policy"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "6.3.1",
+      "title": "Wastewater treatment",
+      "text": "SDG 6.3 wastewater treatment that protects water quality: Sewage and effluent are treated with UV disinfection. The plant is monitored by the national and state pollution control boards and the university's Maintenance, Safety and Utility Committee, and was reviewed by the NAAC peer team. The plant, designed for 3,000 KLD, has four aeration tanks totalling 2,660 m³ and a clarifier of about 797 m³, and treated water meets limits such as BOD 10 mg/l and COD 50 mg/l. The treatment train runs from a bar screen and a 509.85 m³ collection tank with a four-hour retention time, through four aeration tanks designed for an inlet BOD of 350 mg/l, a clarifier, pressure sand and activated carbon filters, ultrafiltration and UV disinfection. Coliforms in the treated water are kept below 100 MPN per 100 ml. Treated water is reused on campus for cooling towers, flushing and gardens, which protects groundwater and nearby water bodies from pollution.",
+      "photos": [
+       "/img/archive/2025/6/6-3-1-1.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.3.1 NAAC-peer-team-report",
+        "type": "PDF",
+        "pages": 19
+       },
+       {
+        "name": "6.3.1 Waste-water-treatment",
+        "type": "PDF",
+        "pages": 5
+       },
+       {
+        "name": "6.3.1. Comments",
+        "type": "DOCX",
+        "pages": 0
+       }
+      ],
+      "ar": [
+       0.627
+      ],
+      "px": [
+       446476
+      ]
+     },
+     {
+      "code": "6.3.2",
+      "title": "Preventing water pollution",
+      "text": "SDG 6.3 preventing water pollution and protecting water quality: SRIHER controls and monitors the generation, use, treatment and discharge of wastewater so that polluted water does not enter its water system. The campus expansion holds Environmental Clearance EC23B000TN193685 from the State Environment Impact Assessment Authority (SEIAA), Tamil Nadu, issued on 3 March 2023 under the EIA Notification 2006 (proposal SIA/TN/MIS/71548/2022). The clearance sets conditions on effluent treatment and water management, holding the campus to legal standards that protect local water quality. Compliance is reviewed by the regulator.",
+      "photos": [],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.3.2 Preventing-water-system-pollution",
+        "type": "PDF",
+        "pages": 1
+       },
+       {
+        "name": "6.3.2. Comments",
+        "type": "DOCX",
+        "pages": 0
+       },
+       {
+        "name": "6.3.2 EC 2023 1",
+        "type": "PDF",
+        "pages": 34
+       }
+      ],
+      "points": [
+       "Wastewater monitored from generation to discharge",
+       "Environmental Clearance from SEIAA, Tamil Nadu",
+       "Protects the health of students, staff and neighbours"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "6.3.3",
+      "title": "Free drinking water",
+      "text": "SDG 6.1 safe, free drinking water for everyone on campus: More than 200 free drinking water dispensers across campus, with regular in-house quality testing. Students, staff, patients and visitors can refill bottles at any time, which cuts the use of single-use plastic bottles and ensures that safe, affordable drinking water is available to everyone on campus. Dispensers are placed in hospital wards, outpatient areas, academic blocks, hostels and canteens, and the water is tested regularly in-house to confirm it is safe to drink, in line with SDG 6.1 on universal access to safe drinking water.",
+      "photos": [
+       "/img/archive/2025/6/6-3-3-1.webp",
+       "/img/archive/2025/6/6-3-3-2.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.3.3 Evd2-water-reuse-policy",
+        "type": "PDF",
+        "pages": 3
+       }
+      ],
+      "ar": [
+       0.633,
+       0.591
+      ],
+      "px": [
+       428783,
+       459001
+      ]
+     },
+     {
+      "code": "6.3.4",
+      "title": "Water-saving building standards",
+      "text": "SDG 6.4 water-efficient building standards: Sensor-based taps, water-saving posters, rainwater harvesting and storm-water drainage. Roof rainwater flows through trenches into recharge pits and nine open wells, each 4.5 m wide and 15 m deep, which together hold about 2,146 m³; the total harvesting potential is about 8,108 m³ a year. Roof collection chambers connect by pipes to harvesting pits 1.2 m wide and 3 m deep. A mesh on each roof keeps leaves and debris out, and the circular pits are back-filled with boulders, gravel and sand to filter water before it recharges the aquifer. The harvested water replenishes groundwater and creates surface storage for the dry season, supporting SDG 6.4 water efficiency.",
+      "photos": [
+       "/img/archive/2025/6/6-3-4-1.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.3.4 University building standards",
+        "type": "PDF",
+        "pages": 5
+       },
+       {
+        "name": "6.3.4 University building standards 1",
+        "type": "DOCX",
+        "pages": 0
+       },
+       {
+        "name": "6.3.4 Water Taps 2",
+        "type": "PDF",
+        "pages": 1
+       }
+      ],
+      "ar": [
+       2.131
+      ],
+      "px": [
+       919800
+      ]
+     },
+     {
+      "code": "6.3.5",
+      "title": "Water-conscious planting",
+      "text": "SDG 6.4 water-conscious planting and landscaping: Over half the campus is green, including drought-tolerant species. The Green Club of staff and students plants saplings and looks after the campus. On 26 July 2023, as part of Meri Mati Mera Desh, NSS and Green Club members planted 75 areca palm, 60 Senkadambu and 25 Neermarudhu saplings, sponsored by the Lions Club of Chennai Millennium Friends, near the cricket ground and lake. The drive, inaugurated by Lion K. Vetriselvi, President of the Lions Club of Chennai Millennium Friends, involved 20 NSS volunteers. Native and drought-tolerant trees need less irrigation, protect soil moisture and support the campus's water balance.",
+      "photos": [
+       "/img/archive/2025/6/6-3-5-1.webp",
+       "/img/archive/2025/6/6-3-5-2.webp",
+       "/img/archive/2025/6/6-3-5-3.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.3.5 Water Conscious Planting Plantation campus",
+        "type": "PDF",
+        "pages": 44
+       }
+      ],
+      "ar": [
+       0.75,
+       1.936,
+       0.75
+      ],
+      "px": [
+       403150,
+       1012200,
+       403150
+      ]
+     },
+     {
+      "code": "6.4.1",
+      "title": "Water reuse policy",
+      "text": "SDG 6.3 water recycling governed by a water reuse policy: The water reuse policy governs recycling through a combined effluent treatment plant, in line with government guidelines. Wastewater passes through a bar screen that removes foreign particles, bio-aeration tanks, a clarifier, chlorination and activated-charcoal and sand-bed filters before it is reused. Treating and reusing this water on campus supports SDG 6.3 water quality and SDG 6.4 water-use efficiency, and cuts the demand on groundwater.",
+      "photos": [
+       "/img/archive/2025/6/6-4-1-1.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.4.1 Evd1water-recycling pics",
+        "type": "PDF",
+        "pages": 8
+       },
+       {
+        "name": "6.4.1 Evd1water-recycling-pics",
+        "type": "DOCX",
+        "pages": 0
+       }
+      ],
+      "ar": [
+       0.906
+      ],
+      "px": [
+       398463
+      ]
+     },
+     {
+      "code": "6.4.2",
+      "title": "Measuring water reuse",
+      "text": "SDG 6.3 water efficiency through measured treated-water reuse: Sewage collection, treatment, recycling and reuse are tracked in a campus water-balance chart. The Combined Effluent Treatment Plant is designed for 3,000 KLD with an average flow of 125 m³ an hour. A 509.85 m³ collection tank with a four-hour retention time evens out the flow before four aeration tanks (2,660 m³ in total) and a 797 m³ clarifier. Treated water meets limits including BOD 10 mg/l, COD 50 mg/l and coliforms below 100 MPN/100 ml, so it can be reused safely on campus, reducing the demand on groundwater and supporting sustainable water management. Monitoring of treated water quality and reuse volumes lets the university check that each stage of the plant performs as designed.",
+      "photos": [],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.4.2 Liquid-sewage-treatment",
+        "type": "PDF",
+        "pages": 6
+       }
+      ],
+      "points": [
+       "3,000 KLD Combined Effluent Treatment Plant",
+       "Water-balance chart from collection to reuse",
+       "Treated water: BOD 10 mg/l, COD 50 mg/l"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "6.5.1",
+      "title": "Water education for local communities",
+      "text": "SDG 6.b water education with local communities: NSS units ran water conservation awareness in the eleven villages adopted by the university, including a Poonamallee Lake clean-up with the Environmentalist Foundation of India on 15 March 2024. The clean-up was shared through the NSS unit's Instagram, Facebook and X accounts, extending the water conservation message beyond the volunteers who took part. Social media posts on Instagram, Facebook and X shared photos of the clean-up with a wider audience. Through these village programmes, volunteers explain how to store water safely, avoid waste and keep local lakes and ponds free of plastic, building community ownership of water resources in line with SDG 6.b on local participation in water and sanitation management.",
+      "photos": [
+       "/img/archive/2025/6/6-5-1-1.webp",
+       "/img/archive/2025/6/6-5-1-2.webp",
+       "/img/archive/2025/6/6-5-1-3.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.5.1 Good Water Management",
+        "type": "PDF",
+        "pages": 47
+       },
+       {
+        "name": "6.5.1 Public-awareness 2",
+        "type": "DOCX",
+        "pages": 0
+       }
+      ],
+      "ar": [
+       2.102,
+       2.006,
+       2.151
+      ],
+      "px": [
+       932400,
+       977200,
+       487424
+      ]
+     },
+     {
+      "code": "6.5.2",
+      "title": "Promoting conscious water use",
+      "text": "SDG 6.4 promoting conscious water use: Posters on campus and awareness rallies with village panchayats promoted conscious water use. On 1 October 2023, NSS and the Senneerkuppam panchayat ran a Swachhata Hi Seva campaign at VGN Nagar, Poonamallee block, inaugurated by the Block Development Officer. Volunteers and government officers took the Swachh Bharat pledge together, and the programme was presided over by the Swachh Bharat Mission coordinator for Thiruvallur district.",
+      "photos": [
+       "/img/archive/2025/6/6-5-2-1.webp",
+       "/img/archive/2025/6/6-5-2-2.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.5.2 2",
+        "type": "PDF",
+        "pages": 21
+       }
+      ],
+      "ar": [
+       1.333,
+       1.332
+      ],
+      "px": [
+       786432,
+       557714
+      ]
+     },
+     {
+      "code": "6.5.3",
+      "title": "Water conservation off campus",
+      "text": "SDG 6.4 water conservation beyond the campus: Off-campus work included lake and pond clean-ups, one at Manapakkam with the Iyarkai Charitable Trust, and an NCC beach clean-up on 5 June 2024. On 1 October 2023, NSS and NCC students joined the Senneerkuppam panchayat's Swachhata Hi Seva campaign at VGN Nagar, removing plastic and waste from the roads. At the Manapakkam lake clean-up, volunteers collected about five kilograms of solid and plastic waste.",
+      "photos": [
+       "/img/archive/2025/6/6-5-3-1.webp",
+       "/img/archive/2025/6/6-5-3-2.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.5.3 Off campus Water Conservation Evd1",
+        "type": "PDF",
+        "pages": 25
+       }
+      ],
+      "ar": [
+       1.333,
+       1.333
+      ],
+      "px": [
+       786432,
+       786432
+      ]
+     },
+     {
+      "code": "6.5.4",
+      "title": "Sustainable water extraction",
+      "text": "SDG 6.4 sustainable groundwater extraction: Flow meters at every extraction point keep groundwater use within government limits. Readings from the meters let the campus team track daily extraction, plan rainwater harvesting and balance groundwater use with recycled water for gardens and flushing. Flow meters at extraction points record how much groundwater is drawn each day, giving the campus team the data it needs to keep extraction within the limits set by government. Rainwater harvesting across campus roofs recharges the aquifer through pits and open wells, and treated water from the effluent treatment plant replaces fresh water for gardening and flushing, together supporting sustainable groundwater use under SDG 6.4.",
+      "photos": [
+       "/img/archive/2025/6/6-5-4-1.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.5.4 Evd1 – Water Flow Meter",
+        "type": "PDF",
+        "pages": 1
+       }
+      ],
+      "ar": [
+       1.554
+      ],
+      "px": [
+       568700
+      ]
+     },
+     {
+      "code": "6.5.5",
+      "title": "Cooperation on water security",
+      "text": "SDG 6.5 cooperation on water security: The university cooperates with local, regional and national bodies on water security and has received awards from local and regional governments. Students and NSS volunteers also joined beach and water-body clean-ups, collecting plastic waste and debris that was disposed of or sent for recycling. During one beach clean-up, students with gloves and trash bags spread out to pick up plastic waste, broken glass and other debris, and the litter was then properly disposed of or sent for recycling. Participants described how the activity built respect for nature, civic responsibility and teamwork. Such joint work with local bodies, NGOs and communities supports integrated water resources management under SDG 6.5 and protects coastal and freshwater ecosystems around Chennai.",
+      "photos": [
+       "/img/archive/2025/6/6-5-5-1.webp",
+       "/img/archive/2025/6/6-5-5-2.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "6.5.5 1",
+        "type": "PDF",
+        "pages": 68
+       },
+       {
+        "name": "6.5.5 2",
+        "type": "DOCX",
+        "pages": 0
+       }
+      ],
+      "ar": [
+       2.393,
+       0.787
+      ],
+      "px": [
+       684800,
+       682423
+      ]
+     }
+    ],
+    "cover": "/img/archive/2025/6/6-3-5-2.webp"
+   },
+   "13": {
+    "lead": "Household air pollution research, low-carbon energy, climate education and flood relief.",
+    "items": [
+     {
+      "code": "13.1",
+      "title": "Climate and health research",
+      "text": "SDG 13.1 climate and health research for climate resilience: SRIHER researchers took part in the Household Air Pollution Intervention Network (HAPIN) trial. It gave 3,195 pregnant women in Guatemala, India, Peru and Rwanda, who cooked with biomass fuel, free LPG stoves and about 18 months of LPG, or kept them on traditional stoves for comparison. Household air pollution is linked to about 2.3 million premature deaths a year. The NIH-funded HAPIN 5-500 follow-up now tracks the original cohorts to age five, measuring child development, growth and exposure to fine particulate matter (PM2.5) and black carbon. Results are being analysed for wider publication.",
+      "photos": [],
+      "links": [],
+      "evidence": [
+       {
+        "name": "13.1",
+        "type": "PDF",
+        "pages": 5
+       }
+      ],
+      "points": [
+       "HAPIN trial in Guatemala, India, Peru and Rwanda",
+       "3,195 pregnant women enrolled",
+       "Free LPG stoves and about 18 months of fuel",
+       "Household air pollution: about 2.3 million premature deaths a year"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "13.2",
+      "title": "Low-carbon energy use",
+      "text": "SDG 13.2 climate mitigation through low-carbon energy measurement: Low-carbon energy is measured by source. In 2023, biomass briquettes (about 170 kg a day) supplied about 875 GJ, and the kitchen biogas plant, fed with 50 kg of food waste a day, produced 1,825 m³ of biogas, or about 18.4 GJ. Six solar water heaters (1,000 litres a day) supplied about 700 GJ, four electric vehicles about 66 GJ, and LED conversion of 17,911 of 18,495 light fittings saved about 4.6 million kWh a year. Each solar water heater replaces electric heaters, saving about 540 kWh a day. Measuring low-carbon energy by source sets the baseline for SRIHER's progress towards carbon neutrality under SDG 13.2. Annual energy audits update these figures.",
+      "photos": [],
+      "links": [],
+      "evidence": [
+       {
+        "name": "13.2 Low carbon energy",
+        "type": "PDF",
+        "pages": 21
+       }
+      ],
+      "points": [
+       "Biomass briquettes: about 875 GJ in 2023",
+       "Biogas: 1,825 m³ a year, about 18.4 GJ",
+       "Food waste: 50 kg a day to biogas",
+       "Solar water heaters also measured"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "13.3.1",
+      "title": "Climate education",
+      "text": "SDG 13.3 climate education and awareness: Environmental Sciences is compulsory for all undergraduates; about 1,100 students were trained. The Faculty of Public Health's Master of Public Health offers Occupational and Environmental Health as an elective specialisation, alongside biostatistics, epidemiology and health policy.",
+      "photos": [
+       "/img/archive/2025/13/news-13.3.1-0.webp"
+      ],
+      "links": [],
+      "sources": [
+       {
+        "label": "Environment Day At Sriher",
+        "url": "https://sriramachandra.edu/news/environment-day-at-sriher/",
+        "date": "2024-03-30"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "13.3.1",
+        "type": "PDF",
+        "pages": 89
+       }
+      ],
+      "ar": [
+       1.09
+      ],
+      "px": [
+       1797600
+      ]
+     },
+     {
+      "code": "13.3.2",
+      "title": "Climate Action Plan",
+      "text": "SDG 13.2 climate policy and planning through a Climate Action Plan: The Climate Action Plan 2020–2029 covers groundwater and waste, tree planting and biodiversity, cleaner vehicles and energy-efficient lighting. Phase I (2020–2024) included an on-campus air-quality station and short training programmes; phase II (2025–2029) plans energy-efficient VRV/VRF buildings, a Miyawaki forest and more online education. It also includes a biogas plant for canteen fuel.",
+      "photos": [
+       "/img/archive/2025/13/13-3-2-1.webp",
+       "/img/archive/2025/13/13-3-2-2.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "13.3.2",
+        "type": "PDF",
+        "pages": 42
+       }
+      ],
+      "ar": [
+       1.333,
+       1.395
+      ],
+      "px": [
+       190512,
+       190920
+      ]
+     },
+     {
+      "code": "13.3.3",
+      "title": "Planning for climate disasters",
+      "text": "SDG 13.1 climate resilience and disaster preparedness: Fire and evacuation drills, including code brown drills, trained about 701 staff, students and others in disaster response. Drills in 2023 and early 2024 included responses to heavy rain and flooding during Cyclone Michaung, with 69 to 137 participants each, evaluated by the Environmental Health Engineering team. The drills were held on 24 January, 16 March, 14 June, 7 July, 23 September, 12 October and 20 December 2023, and 16 March 2024.",
+      "photos": [
+       "/img/archive/2025/13/13-3-3-1.webp",
+       "/img/archive/2025/13/13-3-3-2.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "13.3.3",
+        "type": "PDF",
+        "pages": 24
+       }
+      ],
+      "ar": [
+       1.502,
+       1.502
+      ],
+      "px": [
+       265020,
+       280368
+      ]
+     },
+     {
+      "code": "13.3.4",
+      "title": "Supporting government on climate risk",
+      "text": "SDG 13.3 supporting government on climate early warning and planning: SRIHER works with the Indian Institute of Tropical Meteorology (IITM), which has installed air-quality monitoring equipment on the campus; the SRIHER team monitors air quality and reports to the Government of India. The collaboration also covers training, joint research and seminars on industrial waste and occupational and environmental health. SRIHER also monitors workplace air quality for local companies such as Brakes India. Recent consultancies included workplace air-quality monitoring for Brakes India Private Limited and a toxicity study for Saint-Gobain India Private Limited, both in March 2023.",
+      "photos": [],
+      "links": [],
+      "evidence": [
+       {
+        "name": "13.3.4",
+        "type": "PDF",
+        "pages": 23
+       }
+      ],
+      "points": [
+       "IITM air-quality monitor installed on campus",
+       "Air-quality reports to the Government of India",
+       "Training and joint research on industrial waste",
+       "Seminars on occupational and environmental health"
+      ],
+      "ar": [],
+      "px": []
+     },
+     {
+      "code": "13.3.5",
+      "title": "Climate work with NGOs",
+      "text": "SDG 13 community climate action with environmental NGOs: NSS and NCC students gave grocery kits and ran medical camps in flood-hit areas in December 2023, and joined NGOs in tree planting, toilet building, pond restoration and plastic clean-ups. In December 2023, 100 flood-affected households in Sorancherry received grocery kits, and flood-relief medical camps were held at Nazarathpet and Vyasarpadi with the Institute of Public Health, Poonamallee.",
+      "photos": [
+       "/img/archive/2025/13/13-3-5-1.webp",
+       "/img/archive/2025/13/13-3-5-2.webp",
+       "/img/archive/2025/13/13-3-5-3.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "13.3.5",
+        "type": "PDF",
+        "pages": 46
+       }
+      ],
+      "ar": [
+       2.163,
+       1.333,
+       1.666
+      ],
+      "px": [
+       254506,
+       263885,
+       263874
+      ]
+     },
+     {
+      "code": "13.4",
+      "title": "Commitment to carbon neutrality",
+      "text": "SDG 13.2 commitment to a carbon-neutral campus: SRIHER's Climate Action Plan for 2020–2029 covers groundwater management and water conservation, waste reduction, tree planting and canopy, a biodiversity park, alternative-fuel vehicles, energy-efficient lighting and Energy Star equipment, as the university's commitment to cutting emissions towards carbon neutrality. Phase II (2025–2029) adds energy-efficient VRV/VRF buildings, a Miyawaki forest on campus and more online education to cut travel. Phase I (2020–2024) installed an air-quality monitoring station and introduced short training programmes, with regular reviews of the risks, barriers and investment needed for each phase.",
+      "photos": [],
+      "links": [],
+      "evidence": [
+       {
+        "name": "13.4",
+        "type": "PDF",
+        "pages": 42
+       }
+      ],
+      "points": [
+       "Climate Action Plan 2020–2029",
+       "Water conservation and waste reduction",
+       "Tree canopy and a biodiversity park",
+       "Energy-efficient lighting and Energy Star equipment"
+      ],
+      "ar": [],
+      "px": []
+     }
+    ],
+    "cover": "/img/archive/2025/13/news-13.3.1-0.webp"
+   },
+   "17": {
+    "lead": "Joint SDG research with government and NGOs, international partnerships, SDG courses and community education.",
+    "items": [
+     {
+      "code": "17.2.1",
+      "title": "Input into SDG policy",
+      "text": "SDG 17.14 policy engagement with government and NGOs for sustainable development: Joint projects with government and NGOs fed into SDG policy, for example on malaria prevention in Tamil Nadu and yoga for anxiety and depression. Other projects with ICMR, DST and IIT Madras covered occupational heat stress and kidney health in a changing climate, and cardiovascular risk care for people with serious mental disorders. The NPTEL Swayam Prabha project with IIT Madras also shares learning content nationally.",
+      "photos": [
+       "/img/archive/2025/17/17-2-1-1.webp",
+       "/img/archive/2025/17/17-2-1-2.webp",
+       "/img/archive/2025/17/17-2-1-3.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "17.2.1",
+        "type": "PDF",
+        "pages": 17
+       }
+      ],
+      "ar": [
+       1.333,
+       1.334,
+       1.333
+      ],
+      "px": [
+       1177820,
+       1425886,
+       825563
+      ]
+     },
+     {
+      "code": "17.2.2",
+      "title": "Cross-sector dialogue on the SDGs",
+      "text": "SDG 17.17 cross-sector dialogue between government, academia and industry: International conferences with partner universities in Indonesia, and joint programmes such as healthcare costing and finance with ICAI, brought sectors together on the SDGs. The Faculty of Management Sciences ran a joint management development programme with the Institute of Cost Accountants of India on healthcare costing and finance. The Faculty of Audiology and Speech Language Pathology hosted a national seminar and workshop on hearing aid technology, from theory to clinical practice, from 30 March to 1 April 2023, approved by the Rehabilitation Council of India. These events brought together academics, clinicians, industry and regulators, sharing knowledge across sectors in line with SDG 17.17 on effective public, public–private and civil society partnerships.",
+      "photos": [
+       "/img/archive/2025/17/news-17.2.2-0.webp"
+      ],
+      "links": [],
+      "sources": [
+       {
+        "label": "National Workshop On ‘Systematic Review And Meta-Analysis’",
+        "url": "https://sriramachandra.edu/news/national-workshop-on-systematic-review-and-meta-analysis/",
+        "date": "2024-05-03"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "17.2.2",
+        "type": "PDF",
+        "pages": 7
+       }
+      ],
+      "ar": [
+       3.153
+      ],
+      "px": [
+       621600
+      ]
+     },
+     {
+      "code": "17.2.3",
+      "title": "International SDG data collaboration",
+      "text": "SDG 17.18 international research partnerships and shared SDG data: International collaborations on SDG data included an NIH-funded postdoctoral fellowship and research on HIV and the gut microbiome. Partners included the University of Colorado at Denver, UC Berkeley and Johns Hopkins University, several under the Government of India's SPARC scheme. Joint work also included affordable, evidence-based care for chronic kidney disease in South Asian populations.",
+      "photos": [
+       "/img/archive/2025/17/news-17.2.3-0.webp",
+       "/img/archive/2025/17/news-17.2.3-1.webp"
+      ],
+      "links": [],
+      "sources": [
+       {
+        "label": "Sriher Ties With Mid Sweden University In Joint Research And",
+        "url": "https://sriramachandra.edu/news/sriher-ties-with-mid-sweden-university-in-joint-research-and-student-faculty-exchange/",
+        "date": "2024-02-26"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "17.2.3",
+        "type": "PDF",
+        "pages": 5
+       }
+      ],
+      "ar": [
+       1.598,
+       1.095
+      ],
+      "px": [
+       1226400,
+       193200
+      ]
+     },
+     {
+      "code": "17.2.4",
+      "title": "International best practice",
+      "text": "SDG 17.6 international academic exchange and best-practice sharing: International MoUs, such as with the University of Alabama at Birmingham, and student exchanges with UK universities supported SDG best practice. Other agreements included a tri-institute collaboration with Manipal Academy and Bharati Vidyapeeth, an MoU with the National Institute of Speech and Hearing, Trivandrum, and a student placement agreement with the University of Toronto. The tri-institute collaboration includes common classes, shared publications and regular faculty development sessions.",
+      "photos": [
+       "/img/archive/2025/17/news-17.2.4-0.webp"
+      ],
+      "links": [],
+      "sources": [
+       {
+        "label": "Sriher And Colorado University To Offer Joint Programmes",
+        "url": "https://sriramachandra.edu/news/sriher-and-colorado-university-to-offer-joint-programmes/",
+        "date": "2024-03-01"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "17.2.4",
+        "type": "PDF",
+        "pages": 24
+       },
+       {
+        "name": "Anna Tuttle CAL",
+        "type": "PDF",
+        "pages": 1
+       },
+       {
+        "name": "Claire Louise Taylor CAL",
+        "type": "PDF",
+        "pages": 1
+       },
+       {
+        "name": "Daisy Johnson CAL",
+        "type": "PDF",
+        "pages": 1
+       },
+       {
+        "name": "Daniel Tidmarsh CAL",
+        "type": "PDF",
+        "pages": 1
+       },
+       {
+        "name": "Eloise Pheasant CAL",
+        "type": "PDF",
+        "pages": 1
+       },
+       {
+        "name": "Frederick Charles CAL",
+        "type": "PDF",
+        "pages": 1
+       },
+       {
+        "name": "Gabriella Maraschin CAL",
+        "type": "PDF",
+        "pages": 1
+       }
+      ],
+      "ar": [
+       2.284
+      ],
+      "px": [
+       858200
+      ]
+     },
+     {
+      "code": "17.2.5",
+      "title": "Working with NGOs on the SDGs",
+      "text": "SDG 17.17 partnerships with NGOs for the SDGs: NGO partners included the Schizophrenia Research Foundation, Rotary clubs and the MINErVA network of the Registrar General of India and AIIMS. With Rotary, SRIHER launched the Smt. Kamalam Udayar mobile mammography bus on 22 July 2023, a Rs. 2.85 crore project with mammography, ultrasound and pap-smear facilities that screens underprivileged women across Tamil Nadu.",
+      "photos": [
+       "/img/archive/2025/17/news-17.2.5-0.webp"
+      ],
+      "links": [],
+      "sources": [
+       {
+        "label": "Sriher Ties Up For Free Surgery For Inborn Facial Deformitie",
+        "url": "https://sriramachandra.edu/news/sriher-ties-up-for-free-surgery-for-inborn-facial-deformities/",
+        "date": "2024-05-27"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "17.2.5 1",
+        "type": "PDF",
+        "pages": 7
+       }
+      ],
+      "ar": [
+       1.054
+      ],
+      "px": [
+       435954
+      ]
+     },
+     {
+      "code": "17.3",
+      "title": "SDG reports for every goal",
+      "text": "SDG 17 transparent SDG reporting across every goal: SRIHER published reports on each SDG as part of this submission. Each report sets out the activities, policies and evidence for one goal, so progress on every SDG is open to students, partners and the public, not only the goals ranked in the submission. Taken together, the reports give a complete picture of the university's contribution to the 2030 Agenda, from health and education to gender equality, water, climate and partnerships. They draw on activities, policies and outreach between July 2023 and June 2024. Publishing all of them supports transparent and accountable SDG reporting and invites feedback from the communities and partners SRIHER works with.",
+      "photos": [
+       "/img/archive/2025/17/17-3-1.webp",
+       "/img/archive/2025/17/17-3-2.webp",
+       "/img/archive/2025/17/17-3-3.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "17.3.1 Rural entreprenership development",
+        "type": "PDF",
+        "pages": 16
+       },
+       {
+        "name": "17.3.10",
+        "type": "PDF",
+        "pages": 2
+       },
+       {
+        "name": "17.3.11",
+        "type": "PDF",
+        "pages": 1
+       },
+       {
+        "name": "17.3.12",
+        "type": "PDF",
+        "pages": 12
+       },
+       {
+        "name": "17.3.13",
+        "type": "PDF",
+        "pages": 66
+       },
+       {
+        "name": "17.3.14",
+        "type": "PDF",
+        "pages": 60
+       },
+       {
+        "name": "17.3.15",
+        "type": "PDF",
+        "pages": 60
+       },
+       {
+        "name": "17.3.16",
+        "type": "PDF",
+        "pages": 129
+       }
+      ],
+      "ar": [
+       1.566,
+       1.702,
+       1.955
+      ],
+      "px": [
+       1251600,
+       376000,
+       1002400
+      ]
+     },
+     {
+      "code": "17.4.2",
+      "title": "Courses on sustainability",
+      "text": "SDG 4.7 dedicated courses on sustainability and the SDGs: Programmes mapped to the SDGs range from Clinical Nutrition (SDG 2) to medicine and allied health sciences (SDG 3). Mapped programmes also include postgraduate degrees in Community Medicine, Sports Medicine, Emergency Medicine and Radiation Oncology. Other mapped programmes include M.D. degrees in Community Medicine, Psychiatry, Respiratory Medicine and Paediatrics, and D.M. programmes such as Neonatology and Critical Care Medicine, all linked to SDG 3. Because every programme is mapped to the goals it serves, students can see how their own field contributes to sustainable development, and the university can track how its teaching supports SDG 4.7 education for sustainable development.",
+      "photos": [
+       "/img/archive/2025/17/news-17.4.2-0.webp"
+      ],
+      "links": [],
+      "sources": [
+       {
+        "label": "Skill Shine Life Mastery Program-2024",
+        "url": "https://sriramachandra.edu/news/skill-shine-life-mastery-program-2024/",
+        "date": "2024-01-10"
+       }
+      ],
+      "evidence": [
+       {
+        "name": "17.4.2 Specific course on Sustainability",
+        "type": "PDF",
+        "pages": 12
+       }
+      ],
+      "ar": [
+       2.783
+      ],
+      "px": [
+       704200
+      ]
+     },
+     {
+      "code": "17.4.3",
+      "title": "SDG education in the wider community",
+      "text": "SDG 17 and SDG 4.7 education for sustainable development in the wider community: NSS ran multispecialty medical camps, village toilet surveys, vaccination drives and awareness programmes in the wider community. Activities also included menstrual hygiene awareness by NSS volunteers and dental hygiene demonstrations by dental students. Village surveys recorded each household's health conditions and vaccination status, helping volunteers plan camps where they were most needed. Students from audiology, dentistry and other faculties took part, so community members received practical advice on hearing, oral health and hygiene. These activities take health and sustainability education directly to communities, in line with SDG 4.7.",
+      "photos": [
+       "/img/archive/2025/17/17-4-3-1.webp",
+       "/img/archive/2025/17/17-4-3-2.webp",
+       "/img/archive/2025/17/17-4-3-3.webp"
+      ],
+      "links": [],
+      "evidence": [
+       {
+        "name": "17.4.3",
+        "type": "PDF",
+        "pages": 65
+       },
+       {
+        "name": "17.4.3 SDG 4",
+        "type": "PDF",
+        "pages": 31
+       },
+       {
+        "name": "17.4.3 SDG 5",
+        "type": "PDF",
+        "pages": 33
+       }
+      ],
+      "ar": [
+       1.333,
+       1.777,
+       1.729
+      ],
+      "px": [
+       817452,
+       1103200,
+       398400
+      ]
+     }
+    ],
+    "cover": "/img/archive/2025/17/17-2-1-2.webp"
+   }
+  }
+ }
+}

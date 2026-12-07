@@ -26,9 +26,9 @@ export default function Stories() {
             const g = getGoal(s.goal)!;
             return (
               <a key={s.url} href={s.url} target="_blank" rel="noopener noreferrer" className={`stc rv ${i === 0 ? "big" : ""}`} style={{ "--g": g.color, "--d": `${(i % 3) * 0.07}s` } as CSSProperties}>
-                <div className="ph"><Image src={s.img} alt="" fill sizes="(max-width: 700px) 100vw, 33vw" /></div>
+                <div className="ph"><Image src={s.img} alt={`SDG ${g.n} story at SRIHER: ${s.tag}`} fill sizes="(max-width: 700px) 100vw, 33vw" /></div>
                 <div className="tx">
-                  <span className="tag"><Image src={g.icon} alt="" width={22} height={22} /> SDG {g.n} · {s.tag}</span>
+                  <span className="tag"><Image src={g.icon} alt={`SDG ${g.n} icon`} width={22} height={22} /> SDG {g.n} · {s.tag}</span>
                   <h3>{s.title}</h3>
                   <span className="more">Read story ↗</span>
                 </div>

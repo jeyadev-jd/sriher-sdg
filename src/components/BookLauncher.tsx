@@ -10,6 +10,7 @@ const Book = dynamic(() => import("./Book"), { ssr: false });
 export default function BookLauncher() {
   const path = usePathname();
   const [open, setOpen] = useState(false);
+  const [asked, setAsked] = useState<number | undefined>();
   const m = path.match(/^\/sdg-(\d+)/);
   const goal = m ? Number(m[1]) : undefined;
 
@@ -22,7 +23,10 @@ export default function BookLauncher() {
   };
 
   useEffect(() => {
-    const h = () => launch();
+    const h = (e: Event) => {
+      setAsked((e as CustomEvent<{ goal?: number }>).detail?.goal);
+      launch();
+    };
     window.addEventListener("open-book", h);
     return () => window.removeEventListener("open-book", h);
   });
@@ -31,7 +35,7 @@ export default function BookLauncher() {
     <>
       <button
         className="book-fab"
-        onClick={launch}
+        onClick={() => { setAsked(undefined); launch(); }}
         onPointerEnter={() => import("./Book")}
         aria-label={goal ? `Open the SDG ${goal} report book` : "Open the SDG report book"}
       >
@@ -45,7 +49,7 @@ export default function BookLauncher() {
           <small>2025 – 26 · tap to read</small>
         </span>
       </button>
-      {open && <Book startGoal={goal} onClose={() => setOpen(false)} />}
+      {open && <Book startGoal={asked ?? goal} onClose={() => setOpen(false)} />}
     </>
   );
 }
