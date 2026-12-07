@@ -42,3 +42,6 @@ next-env.d.ts
 
 /out
 AGENTS.md
+
+# LaTeX report builder: kept on this computer only
+/latex/
