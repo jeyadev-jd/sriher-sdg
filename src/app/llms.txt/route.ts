@@ -8,7 +8,7 @@ import { reportPath, reports } from "@/lib/reports";
 export function GET() {
   const body = `# SRIHER SDG Impact
 
-> Official reporting site of ${ORG} (SRIHER), Porur, Chennai, India, on its work towards UN Sustainable Development Goals 3, 4, 5, 6, 9, 13 and 17 for the reporting period ${site.period}. Every figure links to an evidence document submitted to the Times Higher Education Impact Rankings.
+> Official reporting site of ${ORG} (SRIHER), Porur, Chennai, India, on its work towards UN Sustainable Development Goals 3, 4, 5, 6, 9, 13 and 17 for the reporting period ${site.period}. Every figure links to an evidence document submitted to the Times Higher Education (THE) Sustainability Impact Ratings (formerly Impact Rankings).
 
 Main university website: https://sriramachandra.edu
 

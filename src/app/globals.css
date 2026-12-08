@@ -1837,3 +1837,26 @@ body:has(.book-dd.on) .tip { display: none !important; }
 .goal-stories li a:hover { color: var(--red); }
 .goal-stories li span { font-size: .78rem; color: var(--muted, #5b6b7b); white-space: nowrap; }
 .goal-stories-all { font-weight: 700; color: var(--red); text-decoration: none; }
+/* footer: short goal names only on small screens */
+.footer .ft-short { display: none; }
+@media (max-width: 620px) {
+  .footer .ft-long { display: none; }
+  .footer .ft-short { display: inline; }
+  .footer .ft-grid { grid-template-columns: 1fr 1fr; column-gap: 1.2rem; row-gap: 1.8rem; padding: 2.4rem 0 1.6rem; }
+  .footer .ft-grid > :first-child { grid-column: 1 / -1; text-align: center; display: grid; justify-items: center; }
+  .footer .ft-grid > :first-child p { font-size: .86rem !important; margin-inline: auto; }
+  .footer .icons { flex-wrap: wrap; justify-content: center; }
+  .footer .icons img { width: 34px; height: 34px; }
+  .footer .social { justify-content: center; }
+  .footer .ft-grid > div:not(:first-child) a { white-space: normal; font-size: .86rem; padding: .32rem 0; line-height: 1.35; }
+  .footer .ft-h { margin-bottom: .6rem; font-size: .72rem; }
+  .footer .base { flex-direction: column; align-items: center; text-align: center; gap: .3rem; padding-bottom: 5.5rem; font-size: .75rem; }
+}
+@media (max-width: 420px) { .footer .ft-grid { grid-template-columns: 1fr 1fr; } }
+/* drawer: report years as compact year cards */
+.drawer-years { grid-template-columns: repeat(3, 1fr) !important; }
+.drawer-years a { display: grid !important; gap: .1rem; text-align: center; padding: .6rem .3rem !important; white-space: normal !important; }
+.drawer-years a b { font-size: .95rem; }
+.drawer-years a span { font-size: .66rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.drawer-years a:first-child { background: color-mix(in srgb, var(--red) 9%, #fff) !important; }
+.drawer-years a:first-child span { color: var(--red); font-weight: 700; }

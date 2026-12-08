@@ -54,7 +54,7 @@ function goalSummary(year: number, n: number) {
   const g = getGoal(n)!;
   if (year === CURRENT) return g.intro;
   const lead = A.reports[String(year)]?.[String(n)]?.lead ?? "";
-  return `${lead} This report sets out what SRIHER, Chennai submitted to THE Impact Rankings for SDG ${n} (${g.name}) for ${periodOf(year)}.`.trim();
+  return `${lead} This report sets out what SRIHER, Chennai submitted to ${year === 2027 ? "THE Sustainability Impact Ratings (formerly Impact Rankings)" : "THE Impact Rankings"} for SDG ${n} (${g.name}) for ${periodOf(year)}.`.trim();
 }
 
 export const reports: Report[] = Object.entries(B)

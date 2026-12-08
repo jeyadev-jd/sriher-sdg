@@ -14,7 +14,7 @@ export const MAIN = "https://sriramachandra.edu";
 export const coreKeywords = [
   "SRIHER SDG", "SRIHER sustainability", "Sri Ramachandra SDG", "Sri Ramachandra sustainability report",
   "Sustainable Development Goals university India", "SDG university Chennai", "THE Impact Rankings SRIHER",
-  "Times Higher Education Impact Rankings", "UN SDGs higher education", "university sustainability report 2025-26",
+  "Times Higher Education (THE) Sustainability Impact Ratings (formerly Impact Rankings)", "UN SDGs higher education", "university sustainability report 2025-26",
   "SDG 3 good health", "SDG 4 quality education", "SDG 5 gender equality", "SDG 6 clean water and sanitation",
   "SDG 9 industry innovation and infrastructure", "SDG 13 climate action", "SDG 17 partnerships for the goals", "green campus Chennai", "UI GreenMetric",
   "deemed university Porur", "NAAC A++ university Chennai",
@@ -176,7 +176,7 @@ export function evidenceLd() {
       {
         "@type": "Dataset", "@id": pageUrl("/evidence"), url: pageUrl("/evidence"),
         name: `SRIHER SDG evidence documents, ${site.period}`,
-        description: `${docs.length} evidence documents for SDG 3, 4, 5, 6, 9, 13 and 17, as submitted to the Times Higher Education Impact Rankings.`,
+        description: `${docs.length} evidence documents for SDG 3, 4, 5, 6, 9, 13 and 17, as submitted to the Times Higher Education (THE) Sustainability Impact Ratings (formerly Impact Rankings).`,
         creator: { "@id": `${MAIN}/#org` }, temporalCoverage: "2025-07/2026-06", isAccessibleForFree: true,
         keywords: ["SDG evidence", "THE Impact Rankings", ...goals.map((g) => `SDG ${g.n}`)],
         distribution: [{ "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${BASE}/sdg-data.json` }],

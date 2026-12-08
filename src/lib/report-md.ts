@@ -9,7 +9,7 @@ export function reportMd(r: Report) {
     `Publisher: ${ORG} (SRIHER), Chennai, India · Evidence period: ${r.period} · Pages: ${r.pages}`,
     `Report page: ${pageUrl(reportPath(r))}`,
     `PDF: ${BASE}${r.pdf}`,
-    `Submitted to: Times Higher Education (THE) Impact Rankings`,
+    `Submitted to: Times Higher Education (THE) Sustainability Impact Ratings (formerly Impact Rankings)`,
     `## Contents\n${r.highlights.map((h) => `- ${h.code}: ${h.title}`).join("\n")}`,
     `## Full text\n` + r.sections.map((x) => [
       `### ${x.code}: ${x.title}`,

@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { goals, site, slugOf } from "@/data/site";
+import { goals, shortName, site, slugOf } from "@/data/site";
 import { yearReports as yearBooks } from "@/lib/year-reports";
 
 /** SRIHER's official accounts, as linked from sriramachandra.edu */
@@ -15,7 +15,7 @@ const SOCIAL = [
 export default function Footer() {
   return (
     <footer className="footer">
-      <div className="wrap grid">
+      <div className="wrap grid ft-grid">
         <div>
           <span style={{ display: "inline-flex" }}>
             <Image src="/img/sriher-logo-hd-white.webp" alt="Sri Ramachandra Institute of Higher Education and Research logo" width={1582} height={181} style={{ width: 230, height: "auto" }} />
@@ -41,7 +41,7 @@ export default function Footer() {
         <div>
           <p className="ft-h">Goals</p>
           {goals.map((g) => (
-            <Link key={g.n} href={`/${slugOf(g.n)}`}>SDG {g.n} · {g.name}</Link>
+            <Link key={g.n} href={`/${slugOf(g.n)}`} title={`SDG ${g.n}: ${g.name}`}>SDG {g.n} · <span className="ft-long">{g.name}</span><span className="ft-short">{shortName[g.n]}</span></Link>
           ))}
         </div>
         <div>
@@ -57,7 +57,7 @@ export default function Footer() {
         <div>
           <p className="ft-h">Reports</p>
           {yearBooks.map((r) => (
-            <a key={r.year} href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${r.pdf}`} download>Download {r.label} (PDF)</a>
+            <a key={r.year} href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${r.pdf}`} download><span className="ft-long">Download </span>{r.label} PDF</a>
           ))}
           <Link href="/reports">All SDG reports</Link>
         </div>

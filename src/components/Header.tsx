@@ -166,8 +166,8 @@ export default function Header() {
           {all.map((l) => <Link key={l.href} href={l.href}>{l.label}</Link>)}
         </div>
         <span className="drawer-label">Impact reports</span>
-        <div className="drawer-links">
-          {yearBooks.map((r) => <Link key={r.year} href={r.href}>Impact Report {r.label}</Link>)}
+        <div className="drawer-links drawer-years">
+          {yearBooks.map((r, i) => <Link key={r.year} href={r.href}><b>{r.label}</b><span>{i === 0 ? "Current report" : "Impact Report"}</span></Link>)}
         </div>
         <div className="drawer-foot">
           <a className="drawer-main" href="https://sriramachandra.edu/">sriramachandra.edu ↗</a>
