@@ -41,9 +41,9 @@ export const metadata: Metadata = {
     type: "website", siteName: "SRIHER SDG Impact", locale: "en_IN", url: BASE,
     title: "SRIHER SDG Impact Report 2025–26",
     description: "Verified SDG 3, 4, 5, 6, 9, 13 and 17 activity at Sri Ramachandra, Chennai.",
-    images: [{ url: "/img/photos/campus-aerial.webp", width: 1024, height: 576, alt: "SRIHER campus, Porur, Chennai" }],
+    images: [{ url: "/img/og/img-photos-campus-aerial.jpg", width: 1200, height: 630, alt: "SRIHER campus, Porur, Chennai", type: "image/jpeg" }],
   },
-  twitter: { card: "summary_large_image", title: "SRIHER SDG Impact Report 2025–26", images: ["/img/photos/campus-aerial.webp"] },
+  twitter: { card: "summary_large_image", title: "SRIHER SDG Impact Report 2025–26", images: ["/img/og/img-photos-campus-aerial.jpg"] },
   icons: { icon: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/img/favicon-sriher.png`, apple: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/img/apple-icon-sriher.png` },
   formatDetection: { telephone: false },
   // location of the campus, for local search
@@ -73,7 +73,11 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={sans.variable} suppressHydrationWarning>
+    <html lang="en-IN" className={sans.variable} suppressHydrationWarning>
+      <head>
+        {/* no JavaScript (some crawlers, link previews, strict browsers): show every section and skip the splash */}
+        <noscript><style>{".rv,.rv-l,.rv-s,.rv-x,.rv-x li{opacity:1!important;transform:none!important;animation:none!important}.splash{display:none!important}"}</style></noscript>
+      </head>
       <body>
         {/* later pages of the same visit skip the splash (runs before it is painted) */}
         <script dangerouslySetInnerHTML={{ __html: 'try{if(sessionStorage.getItem("sdg-splash"))document.documentElement.classList.add("no-splash")}catch(e){}' }} />

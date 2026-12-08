@@ -1,4 +1,4 @@
-import { BASE, ORG } from "@/lib/seo";
+import { BASE, ORG, pageUrl } from "@/lib/seo";
 import { reportPath, type Report } from "@/lib/reports";
 
 /** Markdown copy of one Impact Report (e.g. /ai/report-sdg-4-impact-report-2025-26.md): full text, figures as written, PDF link. */
@@ -7,7 +7,7 @@ export function reportMd(r: Report) {
     `# ${r.title}`,
     `> ${r.summary}`,
     `Publisher: ${ORG} (SRIHER), Chennai, India · Evidence period: ${r.period} · Pages: ${r.pages}`,
-    `Report page: ${BASE}${reportPath(r)}`,
+    `Report page: ${pageUrl(reportPath(r))}`,
     `PDF: ${BASE}${r.pdf}`,
     `Submitted to: Times Higher Education (THE) Impact Rankings`,
     `## Contents\n${r.highlights.map((h) => `- ${h.code}: ${h.title}`).join("\n")}`,

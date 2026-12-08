@@ -4,10 +4,12 @@ import Gallery from "@/components/Gallery";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
+import { climateExplainer, ratingsName } from "@/data/extra";
+import storyList from "@/data/stories.json";
 import JsonLd from "@/components/JsonLd";
 import { goalFaq, goalKeywords, goalLd, pageMeta } from "@/lib/seo";
 import { targets } from "@/data/targets";
-import { getGoal, goals, goalHero, keywords, shortName, slugOf, tagline, site } from "@/data/site";
+import { getGoal, goals, photoAlt, goalHero, keywords, shortName, slugOf, tagline, site } from "@/data/site";
 
 export function generateStaticParams() {
   return goals.map((g) => ({ slug: slugOf(g.n) }));
@@ -18,21 +20,30 @@ const parse = (slug: string) => {
   return m ? getGoal(Number(m[1])) : undefined;
 };
 
+const metaTitle: Record<number, string> = {
+  3: "SDG 3 at SRIHER: Good Health & Well-being, Free Camps",
+  4: "SDG 4 at SRIHER: Quality Education & Open Learning",
+  5: "SDG 5 at SRIHER: Gender Equality & Women's Leadership",
+  6: "SDG 6 at SRIHER: Clean Water, Recycling & Lake Clean-ups",
+  9: "SDG 9 at SRIHER: Innovation, Patents & BioNEST Incubator",
+  13: "SDG 13 at SRIHER: Climate Action, Energy Audit & Trees",
+  17: "SDG 17 at SRIHER: Partnerships for the Goals",
+};
 const metaDesc: Record<number, string> = {
-  3: "SRIHER's SDG 3 work, 2025–26: 801 outreach activities reaching 63,992 people, free medical camps, student mental health support and a smoke-free campus.",
-  4: "SRIHER's SDG 4 work, 2025–26: free open learning resources, public lectures, lifelong and vocational training, and school outreach in Chennai, with evidence.",
-  5: "SRIHER's SDG 5 work, 2025–26: women's access and leadership, mentoring, anti-harassment policy, maternity and childcare support, with evidence documents.",
-  6: "SRIHER's SDG 6 work, 2025–26: a 149-acre campus recycling 53.4% of its water, rainwater harvesting, water-use tracking and community outreach.",
-  9: "SRIHER's SDG 9 work, 2025–26: AI digital health and robotic surgery partnerships, patents, a BIRAC BioNEST incubator with 40+ start-ups, GLP labs.",
-  13: "SRIHER's SDG 13 work, 2025–26: a Climate Action Plan, energy audits, climate and health research, and 4,045 saplings planted with NGO partners, with evidence.",
-  17: "SRIHER's SDG 17 work, 2025–26: government policy input, cross-sector dialogue, global research collaboration, NGO partnerships and SDG reporting.",
+  3: "SRIHER's SDG 3 work in 2025–26: 801 outreach activities reaching 63,992 people, free medical camps, student mental health support and a smoke-free campus.",
+  4: "SRIHER's SDG 4 work in 2025–26: free open learning resources, public lectures, lifelong and vocational training, and school outreach across Chennai.",
+  5: "SRIHER's SDG 5 work in 2025–26: women's access and leadership, mentoring, anti-harassment policy, maternity and childcare support, with evidence.",
+  6: "SRIHER's SDG 6 work in 2025–26: 53.4% of campus water recycled, rainwater harvesting, water-use tracking and lake restoration with Chennai communities.",
+  9: "SRIHER's SDG 9 work in 2025–26: AI digital health and robotic surgery partnerships, patents, GLP labs and a BIRAC BioNEST incubator with 40+ start-ups.",
+  13: "SRIHER's SDG 13 work in 2025–26: a Climate Action Plan, annual energy audits, climate and health research, and 4,045 saplings planted with NGO partners.",
+  17: "SRIHER's SDG 17 work in 2025–26: government policy input, global research collaborations, NGO partnerships and public SDG reporting, with evidence.",
 };
 
 export async function generateMetadata({ params }: PageProps<"/[slug]">): Promise<Metadata> {
   const g = parse((await params).slug);
   if (!g) return {};
   // full title kept under 60 characters (no " | SRIHER SDG" suffix)
-  const t = `SDG ${g.n}: ${g.name} | SRIHER${g.name.length < 34 ? " Chennai" : ""}`;
+  const t = metaTitle[g.n];
   const meta = pageMeta({
     path: `/${slugOf(g.n)}`,
     title: t,
@@ -61,9 +72,9 @@ export default async function GoalPage({ params }: PageProps<"/[slug]">) {
       <section className="ghero">
         <div className="bg"><Image src={goalHero[g.n]} alt={`SDG ${g.n} ${g.name} at SRIHER`} fill priority sizes="100vw" quality={70} /></div>
         <div className="wrap inner enter">
-          <span className="big">{g.n}</span>
+          <span className="big" aria-hidden>{g.n}</span>
           <div>
-            <h1 className="h-lg">{g.name}</h1>
+            <h1 className="ghero-h1"><span>SDG {g.n}:</span> {g.name} <span>at SRIHER</span></h1>
             <p>{tagline[g.n]}</p>
           </div>
         </div>
@@ -94,10 +105,25 @@ export default async function GoalPage({ params }: PageProps<"/[slug]">) {
             <div className="intro-card rv">
               <span className="eyebrow" style={{ width: "fit-content" }}>SDG {g.n} at SRIHER · {site.period}</span>
               <p>{g.intro}</p>
+              <p className="intro-note">Evidence for this goal is submitted to the {ratingsName}.</p>
               <div className="toc">
                 {g.sections.map((s, i) => <a key={s.title} href={`#h-${i}`}>{s.title}</a>)}
               </div>
             </div>
+
+            {g.n === 13 && (
+              <section className="climate-explain rv" aria-labelledby="what-climate">
+                <h2 id="what-climate" className="h-md">{climateExplainer.title}</h2>
+                {climateExplainer.paras.map((p) => <p key={p.slice(0, 20)}>{p}</p>)}
+                <div className="tree-drive">
+                  <div className="tree-num"><b>4,045</b><span>saplings planted</span></div>
+                  <div>
+                    <h3>{climateExplainer.treeTitle}</h3>
+                    <p>{climateExplainer.tree}</p>
+                  </div>
+                </div>
+              </section>
+            )}
 
             {g.sections.map((s, i) => (
               <article className={`hl ${s.photos.length ? "" : "nophoto"}`} id={`h-${i}`} key={s.title}>
@@ -107,7 +133,7 @@ export default async function GoalPage({ params }: PageProps<"/[slug]">) {
                     <span>{String(i + 1).padStart(2, "0")}</span>
                   </div>
                 ) : (
-                <Gallery photos={s.photos} className="rv-s" />
+                <Gallery photos={s.photos.map((p) => ({ ...p, alt: photoAlt(p.src, p.label) }))} className="rv-s" />
                 )}
                 <div className="rv">
                   <span className="idx">SDG {g.n} · Highlight {String(i + 1).padStart(2, "0")}</span>
@@ -123,6 +149,18 @@ export default async function GoalPage({ params }: PageProps<"/[slug]">) {
                 </div>
               </article>
             ))}
+
+            {storyList.some((x) => x.goal === g.n) && (
+              <section className="goal-stories" aria-labelledby="goal-stories">
+                <h2 id="goal-stories" className="h-md">SDG {g.n} stories from SRIHER</h2>
+                <ul>
+                  {storyList.filter((x) => x.goal === g.n).map((x) => (
+                    <li key={x.url}><a href={x.url} target="_blank" rel="noopener noreferrer">{x.title} <span aria-hidden>↗</span></a><span>{x.tag}</span></li>
+                  ))}
+                </ul>
+                <Link href="/stories" className="goal-stories-all">All SDG stories →</Link>
+              </section>
+            )}
 
             <div style={{ marginTop: "3rem" }}>
               <div className="sec-head" style={{ textAlign: "left", justifyItems: "start", marginBottom: "1.5rem" }}>

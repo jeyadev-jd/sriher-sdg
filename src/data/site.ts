@@ -1,7 +1,7 @@
 import raw from "./content.json";
 import dims from "./dims.json";
 
-export type Photo = { src: string; label: string };
+export type Photo = { src: string; label: string; alt?: string };
 export type Evidence = { code: string; title: string; url: string };
 export type Section = { title: string; brief: string; photos: Photo[]; evidence: Evidence[]; orig_title?: string; orig_brief?: string };
 export type Goal = {
@@ -34,6 +34,30 @@ export const goals: Goal[] = GOAL_NUMBERS.map((n) => {
 });
 
 export const getGoal = (n: number) => goals.find((g) => g.n === n);
+
+/** Alt text for every goal photo. A caption shared by several photos (e.g. "Water Policy, SRIHER, 2025–26") gets the
+ *  highlight it belongs to and its place in the set, so no two photos carry the same description. */
+const altBySrc = new Map<string, string>();
+{
+  const all = goals.flatMap((g) => g.sections.flatMap((s) => s.photos.map((p, i) => ({ g, s, p, i }))));
+  const uses = new Map<string, number>();
+  for (const { p } of all) uses.set(p.label, (uses.get(p.label) ?? 0) + 1);
+  for (const { g, s, p, i } of all) {
+    if (altBySrc.has(p.src)) continue;
+    const plain = p.label.replace(/, SRIHER, 20\d\d–\d\d$/, "");
+    altBySrc.set(p.src, (uses.get(p.label) ?? 0) > 1
+      ? `${s.title} at SRIHER, Chennai (SDG ${g.n}${plain !== s.title ? `, ${plain}` : ""}), photo ${i + 1} of ${s.photos.length}`
+      : p.label);
+  }
+}
+export const photoAlt = (src: string, fallback = "SDG activity at SRIHER, Chennai") => altBySrc.get(src) ?? fallback;
+
+/** Distinct evidence documents across all goals (a document shared by two goals counts once). One number used everywhere. */
+export const evidenceTotal = new Set(goals.flatMap((g) => g.reports.map((r) => r.url))).size;
+/** Number of goals reported, as a word for headings. */
+export const goalCountWord = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"][goals.length] ?? String(goals.length);
+// keep the published stat in step with the evidence list
+for (const st of site.stats) if (/evidence/i.test(st.label)) st.value = evidenceTotal;
 
 export const slugOf = (n: number) => `sdg-${n}`;
 
@@ -140,12 +164,12 @@ export const pillars = [
   { title: "Research", body: "Health, water and climate research carried from the lab into hospital wards and villages.", icon: "flask" },
   { title: "Learning & students", body: "Open courses, skill training and student volunteers who take the goals into the community.", icon: "cap" },
   { title: "Public engagement", body: "Camps, campaigns and partnerships with government, NGOs and schools.", icon: "people" },
-  { title: "Campus operations", body: "A 149-acre campus that recycles more than half its water and tracks its energy use.", icon: "leaf" },
+  { title: "Campus operations", body: "A 149 acre campus that recycles more than half its water and tracks its energy use.", icon: "leaf" },
 ] as const;
 
 export const heroSlides = [
   { src: "/img/photos/6-5-web0.webp", caption: "NSS volunteers after a lake clean-up drive" },
   { src: "/img/photos/13-1-web0.webp", caption: "Environment Day rally at SRIHER" },
-  { src: "/img/photos/hero-lake-rowing.webp", caption: "Water sports centre on the SRIHER campus lake" },
+  { src: "/img/photos/hero-lake-rowing.webp", caption: "Students rowing at the water sports centre on the SRIHER campus lake" },
   { src: "/img/photos/w-108.webp", caption: "Project VOICES: English training for school students" },
 ];

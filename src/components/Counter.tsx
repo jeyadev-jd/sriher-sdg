@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 export default function Counter({ value, suffix = "" }: { value: number; suffix?: string }) {
   const ref = useRef<HTMLElement>(null);
-  const [v, setV] = useState(0);
+  const [v, setV] = useState(value);
   const dec = value % 1 !== 0 ? 1 : 0;
   useEffect(() => {
     const el = ref.current;
@@ -12,6 +12,8 @@ export default function Counter({ value, suffix = "" }: { value: number; suffix?
     const io = new IntersectionObserver(([e]) => {
       if (!e.isIntersecting) return;
       io.disconnect();
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      setV(0);
       const t0 = performance.now();
       const dur = 1600;
       const tick = (t: number) => {

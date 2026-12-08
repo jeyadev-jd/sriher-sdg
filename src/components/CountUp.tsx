@@ -9,16 +9,17 @@ export default function CountUp({ text, className }: { text: string; className?:
   const target = m ? parseFloat(m[2].replace(/,/g, "")) : 0;
   const dec = m && m[2].includes(".") ? m[2].split(".")[1].length : 0;
   const grouped = m ? m[2].includes(",") : false;
-  const [v, setV] = useState(0);
+  const [v, setV] = useState(target);
   const ok = !!m;
 
   useEffect(() => {
     const el = ref.current;
     if (!el || !ok) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { setV(target); return; }
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const io = new IntersectionObserver(([e]) => {
       if (!e.isIntersecting) return;
       io.disconnect();
+      setV(0);
       const t0 = performance.now();
       const dur = 1800;
       const tick = (t: number) => {

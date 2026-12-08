@@ -7,7 +7,7 @@ import { useEffect } from "react";
 export default function RevealObserver() {
   const path = usePathname();
   useEffect(() => {
-    const els = document.querySelectorAll<HTMLElement>(".rv:not(.in), .rv-l:not(.in), .rv-s:not(.in)");
+    const els = document.querySelectorAll<HTMLElement>(".rv:not(.in), .rv-l:not(.in), .rv-s:not(.in), .rv-x:not(.in)");
     if (!("IntersectionObserver" in window)) {
       els.forEach((e) => e.classList.add("in"));
       return;

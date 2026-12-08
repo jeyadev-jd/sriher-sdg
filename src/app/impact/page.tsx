@@ -11,8 +11,8 @@ import { goals, shortName, site, slugOf } from "@/data/site";
 
 export const metadata: Metadata = pageMeta({
   path: "/impact",
-  title: "SDG impact in numbers",
-  description: "SRIHER SDG results, July 2025 – June 2026: 801 health outreach activities, 63,992 people reached, 53.4% of campus water recycled, 4,045 saplings planted.",
+  title: "SRIHER SDG Impact in Numbers 2025–26 | Key Results",
+  description: "SRIHER's verified SDG results for July 2025 – June 2026: 801 outreach activities, 63,992 people reached, 53.4% water recycled, 4,045 saplings planted.",
   image: "/img/photos/13-1-web0.webp",
   keywords: ["SDG impact metrics","university impact report","sustainability statistics"],
 });
@@ -27,7 +27,7 @@ export default function Impact() {
   return (
     <>
       <JsonLd data={pageLd({ path: "/impact", name: "SRIHER SDG impact in numbers", description: "Verified SDG results for July 2025 – June 2026.", items: goals.flatMap((g) => g.sections.map((s) => ({ name: `SDG ${g.n}: ${s.title}`, description: s.brief }))) })} />
-      <PageHero eyebrow="Impact" title={<>Our year <span style={{ color: "var(--sun)" }}>in numbers.</span></>} lead={`Verified results from ${site.period}, drawn from the evidence submitted to THE Impact Rankings.`} img="/img/photos/13-1-web0.webp" />
+      <PageHero eyebrow="Impact" h1="SRIHER's SDG impact in numbers, 2025–26" title={<>Our year <span style={{ color: "var(--sun)" }}>in numbers.</span></>} lead={`Verified results from ${site.period}, drawn from the evidence submitted to THE Impact Rankings.`} img="/img/photos/13-1-web0.webp" />
 
       <section className="stats" style={{ marginTop: "-3rem" }}>
         <div className="wrap">

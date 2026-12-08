@@ -5,6 +5,8 @@ import stories from "@/data/stories.json";
 
 // the address the site is served from: set SITE_URL at build time (the GitHub Pages workflow fills it in from the Pages settings)
 export const BASE = (process.env.SITE_URL || "https://sdg.sriramachandra.edu.in").replace(/\/+$/, "");
+/** Full address of a page, always with the trailing slash the site serves (sitemap, canonical, schema and llms.txt all agree). */
+export const pageUrl = (path = "/") => `${BASE}${path === "/" || path === "" ? "/" : path.replace(/\/?$/, "/")}`;
 export const ORG = "Sri Ramachandra Institute of Higher Education and Research";
 export const MAIN = "https://sriramachandra.edu";
 
@@ -30,20 +32,26 @@ export const goalKeywords = (n: number) => [
 
 type PageSeo = { path: string; title: string; description: string; image?: string; keywords?: string[] };
 
-/** One place that builds canonical, Open Graph, Twitter and keyword metadata for a page. */
+/** Share-preview file (1200x630 JPG) made from a page image by scripts/og-images.py. */
+export const ogImage = (src: string) => `/img/og/${src.toLowerCase().replace(/\.[a-z]+$/, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "")}.jpg`;
+
+/** One place that builds canonical, Open Graph, Twitter and keyword metadata for a page.
+ *  A title that already names SRIHER is used as the full title; others get " | SRIHER SDG". */
 export function pageMeta({ path, title, description, image = "/img/photos/campus-aerial.webp", keywords: kw = [] }: PageSeo): Metadata {
-  const url = `${BASE}${path}`;
+  const url = pageUrl(path);
+  const full = /SRIHER/.test(title) ? title : `${title} | SRIHER SDG`;
+  const og = ogImage(image);
   return {
-    title,
+    title: { absolute: full },
     description,
     keywords: [...kw, ...coreKeywords],
     alternates: { canonical: url },
     openGraph: {
       type: "website", url, siteName: "SRIHER SDG Impact", locale: "en_IN",
-      title: `${title} | SRIHER SDG`, description,
-      images: [{ url: image, width: 1200, height: 675, alt: title }],
+      title: full, description,
+      images: [{ url: og, width: 1200, height: 630, alt: title, type: "image/jpeg" }],
     },
-    twitter: { card: "summary_large_image", title: `${title} | SRIHER SDG`, description, images: [image] },
+    twitter: { card: "summary_large_image", title: full, description, images: [og] },
   };
 }
 
@@ -76,11 +84,11 @@ export function websiteLd() {
     "@graph": [
       orgLd,
       {
-        "@type": "WebSite", "@id": `${BASE}/#site`, url: BASE, name: "SRIHER SDG Impact",
+        "@type": "WebSite", "@id": `${BASE}/#site`, url: pageUrl("/"), name: "SRIHER SDG Impact",
         description: `How ${ORG} works on SDG 3, 4, 5, 6, 9, 13 and 17, verified activity and evidence for ${site.period}.`,
-        publisher: { "@id": `${MAIN}/#org` }, inLanguage: "en",
+        publisher: { "@id": `${MAIN}/#org` }, inLanguage: "en-IN",
         // site search box in Google results: the evidence page filters by query
-        potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: `${BASE}/evidence?q={search_term_string}` }, "query-input": "required name=search_term_string" },
+        potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: `${BASE}/evidence/?q={search_term_string}` }, "query-input": "required name=search_term_string" },
         about: goals.map((g) => ({ "@type": "Thing", name: `SDG ${g.n}: ${g.name}` })),
       },
     ],
@@ -90,7 +98,7 @@ export function websiteLd() {
 export function crumbs(items: [string, string][]) {
   return {
     "@type": "BreadcrumbList",
-    itemListElement: items.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: `${BASE}${path}` })),
+    itemListElement: items.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: pageUrl(path) })),
   };
 }
 
@@ -99,19 +107,19 @@ export function goalFaq(g: Goal) {
   const qa: [string, string][] = [
     [`What is SRIHER doing for SDG ${g.n} (${g.name})?`, g.intro],
     ...g.sections.map((s) => [`${s.title}: what has SRIHER done?`, s.brief] as [string, string]),
-    [`Where is the evidence for SRIHER's SDG ${g.n} work?`, `${g.reports.length} evidence documents for SDG ${g.n} are listed at ${BASE}/${slugOf(g.n)}, covering ${site.period}.`],
+    [`Where is the evidence for SRIHER's SDG ${g.n} work?`, `${g.reports.length} evidence documents for SDG ${g.n} are listed at ${pageUrl(`/${slugOf(g.n)}`)}, covering ${site.period}.`],
   ];
   return { "@type": "FAQPage", mainEntity: qa.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) };
 }
 
 export function goalLd(g: Goal) {
-  const url = `${BASE}/${slugOf(g.n)}`;
+  const url = pageUrl(`/${slugOf(g.n)}`);
   return {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "WebPage", "@id": url, url, name: `SDG ${g.n}: ${g.name} at SRIHER`,
-        description: g.intro, inLanguage: "en", isPartOf: { "@id": `${BASE}/#site` },
+        description: g.intro, inLanguage: "en-IN", isPartOf: { "@id": `${BASE}/#site` },
         about: { "@type": "Thing", name: `Sustainable Development Goal ${g.n}: ${g.name}`, description: tagline[g.n] },
         keywords: goalKeywords(g.n).join(", "), temporalCoverage: "2025-07/2026-06",
         publisher: { "@id": `${MAIN}/#org` },
@@ -127,12 +135,12 @@ export function goalLd(g: Goal) {
 
 /** Generic page graph: WebPage + breadcrumb, optionally with an ItemList of highlights. */
 export function pageLd(o: { path: string; name: string; description: string; type?: string; items?: { name: string; description?: string; url?: string; image?: string }[] }) {
-  const url = `${BASE}${o.path}`;
+  const url = pageUrl(o.path);
   return {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": o.type ?? "WebPage", "@id": url, url, name: o.name, description: o.description, inLanguage: "en",
+        "@type": o.type ?? "WebPage", "@id": url, url, name: o.name, description: o.description, inLanguage: "en-IN",
         isPartOf: { "@id": `${BASE}/#site` }, publisher: { "@id": `${MAIN}/#org` }, temporalCoverage: "2025-07/2026-06",
         about: goals.map((g) => ({ "@type": "Thing", name: `SDG ${g.n}: ${g.name}` })),
         ...(o.items ? { mainEntity: { "@type": "ItemList", numberOfItems: o.items.length, itemListElement: o.items.map((it, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "CreativeWork", ...it, ...(it.image ? { image: `${BASE}${it.image}` } : {}) } })) } } : {}),
@@ -147,17 +155,12 @@ export function storiesLd() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "CollectionPage", "@id": `${BASE}/stories`, url: `${BASE}/stories`, name: "SDG stories & news from SRIHER", isPartOf: { "@id": `${BASE}/#site` },
+        "@type": "CollectionPage", "@id": pageUrl("/stories"), url: pageUrl("/stories"), name: "SDG stories & news from SRIHER", isPartOf: { "@id": `${BASE}/#site` },
         mainEntity: {
           "@type": "ItemList",
-          itemListElement: stories.map((s, i) => ({
-            "@type": "ListItem", position: i + 1,
-            item: {
-              "@type": "NewsArticle", headline: s.title, url: s.url, image: `${BASE}${s.img}`,
-              about: { "@type": "Thing", name: `SDG ${s.goal}` }, keywords: [`SDG ${s.goal}`, s.tag, "SRIHER"].join(", "),
-              publisher: { "@id": `${MAIN}/#org` }, author: { "@id": `${MAIN}/#org` },
-            },
-          })),
+          // plain links to the stories on sriramachandra.edu (no publish dates on hand, so not NewsArticle)
+          numberOfItems: stories.length,
+          itemListElement: stories.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: s.title, url: s.url, image: `${BASE}${s.img}` })),
         },
       },
       crumbs([["Home", "/"], ["Stories", "/stories"]]),
@@ -171,7 +174,7 @@ export function evidenceLd() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Dataset", "@id": `${BASE}/evidence`, url: `${BASE}/evidence`,
+        "@type": "Dataset", "@id": pageUrl("/evidence"), url: pageUrl("/evidence"),
         name: `SRIHER SDG evidence documents, ${site.period}`,
         description: `${docs.length} evidence documents for SDG 3, 4, 5, 6, 9, 13 and 17, as submitted to the Times Higher Education Impact Rankings.`,
         creator: { "@id": `${MAIN}/#org` }, temporalCoverage: "2025-07/2026-06", isAccessibleForFree: true,

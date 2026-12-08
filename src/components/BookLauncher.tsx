@@ -16,6 +16,16 @@ const Book = dynamic(() => import("./Book"), { ssr: false });
 export default function BookLauncher() {
   const path = usePathname();
   const [menu, setMenu] = useState(false);
+  // phones: on the home page keep the floating button out of the hero (it covered the goal icons)
+  const [past, setPast] = useState(true);
+  useEffect(() => {
+    if (path !== "/") return;
+    const on = () => setPast(window.innerWidth > 700 || window.scrollY > window.innerHeight * 0.7);
+    const t = setTimeout(on, 0);
+    window.addEventListener("scroll", on, { passive: true });
+    window.addEventListener("resize", on);
+    return () => { clearTimeout(t); window.removeEventListener("scroll", on); window.removeEventListener("resize", on); };
+  }, [path]);
   const [open, setOpen] = useState<{ year: number; goal?: number; jump?: number } | null>(null);
   const wrap = useRef<HTMLDivElement>(null);
   const m = path.match(/^\/sdg-(\d+)/);
@@ -87,7 +97,7 @@ export default function BookLauncher() {
 
   return (
     <>
-      <div className={`book-dd ${menu ? "on" : ""}`} ref={wrap} onPointerEnter={hoverIn} onPointerLeave={hoverOut} style={g ? ({ "--g": g.color } as CSSProperties) : undefined}>
+      <div className={`book-dd ${menu ? "on" : ""} ${path === "/" && !past ? "away" : ""}`} ref={wrap} onPointerEnter={hoverIn} onPointerLeave={hoverOut} style={g ? ({ "--g": g.color } as CSSProperties) : undefined}>
         <button
           className="book-fab"
           onClick={(e) => (items.length === 1 ? read(items[0].year, goal) : e.detail === 0 || !window.matchMedia("(hover: hover)").matches ? setMenu((v) => !v) : setMenu(true))}
@@ -119,7 +129,7 @@ export default function BookLauncher() {
               onPointerEnter={() => preloadPdfBook(it.year)}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={it.thumb} alt="" width={34} height={48} loading="lazy" />
+              <img src={it.thumb} alt={`${it.title} cover`} width={34} height={48} loading="lazy" />
               <span>
                 <b>{it.title} {it.label}</b>
                 <small>{it.period}</small>

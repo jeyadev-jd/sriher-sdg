@@ -8,11 +8,11 @@ import GoalCarousel from "@/components/GoalCarousel";
 import HeroSlides from "@/components/HeroSlides";
 import Icon from "@/components/Icon";
 import KeywordTabs from "@/components/KeywordTabs";
-import { goals, heroSlides, keywords, pillars, shortName, site, slugOf, goalHero } from "@/data/site";
+import { evidenceTotal, photoAlt, goals, heroSlides, keywords, pillars, shortName, site, slugOf, goalHero } from "@/data/site";
 
 export const metadata: Metadata = {
-  ...pageMeta({ path: "/", title: "SRIHER SDG Impact Report 2025–26", description: "How SRIHER, Chennai, works on SDG 3, 4, 5, 6, 9, 13 and 17: verified 2025–26 activity in health, education, water, innovation and climate, with evidence." }),
-  title: { absolute: "SRIHER SDG" },
+  ...pageMeta({ path: "/", title: "SRIHER SDG Impact Report 2025–26", description: `How Sri Ramachandra (SRIHER), Chennai acts on seven UN SDGs: 801 health outreach activities, 53.4% of water recycled and ${evidenceTotal} evidence documents.` }),
+  title: { absolute: "SRIHER SDG Impact Report 2025–26 | Sri Ramachandra Chennai" },
 };
 
 export default function Home() {
@@ -34,14 +34,14 @@ export default function Home() {
         <HeroSlides slides={heroSlides} />
         <div className="wrap">
           <div className="content enter">
-            <span className="eyebrow light">Sustainability at SRIHER</span>
-            <h1 className="h-xl">
+            <h1 className="eyebrow light">SRIHER SDG Impact Report 2025–26</h1>
+            <p className="h-xl" role="doc-subtitle">
               Health for all.<br />
               <span style={{ color: "var(--sun)" }}>Action</span> for the planet.
-            </h1>
+            </p>
             <p>
               How Sri Ramachandra turns seven UN Sustainable Development Goals: <strong>SDG 3, 4, 5, 6, 9, 13 and 17</strong>, into everyday work:
-              in its hospital, its classrooms, its villages and its 149-acre green campus.
+              in its hospital, its classrooms, its villages and its 149 acre green campus.
             </p>
             <div className="ctas">
               <a href="#goals" className="btn btn-red">Explore the goals <span className="arrow">→</span></a>
@@ -76,7 +76,7 @@ export default function Home() {
           <div className="mosaic rv-s">
             {["/img/photos/w-33.webp", "/img/photos/w-133.webp", "/img/photos/w-1.webp", "/img/photos/w-53.webp"].map((src, i) => (
               <div className="m" key={src}>
-                <Image src={src} alt="Students and staff at SRIHER working on the SDGs" fill sizes="(max-width: 860px) 45vw, 22vw" style={{ transitionDelay: `${i * 60}ms` }} />
+                <Image src={src} alt={photoAlt(src, ["NSS volunteers at an SRIHER community drive", "SRIHER students and staff at an SDG event", "SRIHER outreach team with the community", "SRIHER students at a campus sustainability activity"][i])} fill sizes="(max-width: 860px) 45vw, 22vw" style={{ transitionDelay: `${i * 60}ms` }} />
               </div>
             ))}
           </div>
@@ -104,7 +104,7 @@ export default function Home() {
             <span className="eyebrow rv">Our seven goals</span>
             <h2 className="h-lg rv">Seven Sustainable Development Goals. <span className="accent">One shared commitment.</span></h2>
             <div className="squiggle rv" />
-            <p className="lead rv">Verified SDG work from {site.period} on good health, quality education, gender equality, clean water, industry and innovation, climate action and partnerships, with photographs and the evidence submitted to THE Impact Rankings.</p>
+            <p className="lead rv">Verified SDG work from {site.period} on good health, quality education, gender equality, clean water, industry and innovation, climate action and partnerships, with photographs and the evidence submitted to THE Sustainability Impact Ratings (formerly Impact Rankings).</p>
           </div>
           <GoalCarousel items={goals.map((g) => ({ n: g.n, name: g.name, short: shortName[g.n], icon: g.icon, color: g.color }))} label="SRIHER's seven Sustainable Development Goals">
             {goals.map((g) => (
@@ -135,7 +135,7 @@ export default function Home() {
           {stories.map(({ goal, sec }, i) => (
             <article key={goal.n} className={`story ${i % 2 ? "flip" : ""}`} style={{ "--g": goal.color } as CSSProperties}>
               <div className="story-media rv-s">
-                <Image src={sec.photos[0]?.src ?? goalHero[goal.n]} alt={sec.photos[0]?.label ?? ""} fill sizes="(max-width: 860px) 100vw, 55vw" />
+                <Image src={sec.photos[0]?.src ?? goalHero[goal.n]} alt={sec.photos[0] ? photoAlt(sec.photos[0].src, sec.photos[0].label) : `${sec.title} at SRIHER`} fill sizes="(max-width: 860px) 100vw, 55vw" />
                 <span className="tag"><i />SDG {goal.n} · {shortName[goal.n]}</span>
               </div>
               <div className="rv">

@@ -14,6 +14,7 @@ const nextConfig: NextConfig = pages
       turbopack: { rules: { "*.css": { loaders: ["@tailwindcss/turbopack"], as: "*.css" } } },
     }
   : {
+      trailingSlash: true,
       compress: true,
       poweredByHeader: false,
       images: {

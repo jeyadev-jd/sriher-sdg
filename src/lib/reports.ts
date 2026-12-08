@@ -1,6 +1,6 @@
 import books from "@/data/pdfbooks.json";
 import archive from "@/data/archive.json";
-import { getGoal, site } from "@/data/site";
+import { getGoal, photoAlt, site } from "@/data/site";
 
 /** Every published Impact Report (full year books and one per goal), each with its own crawlable page. */
 type Book = { label: string; pages: number; pdf: string; dir: string; goals: Record<string, { from: number; to: number; pdf: string }> };
@@ -13,7 +13,7 @@ export const CURRENT = Math.max(...Object.keys(B).map(Number));
 
 export type Report = {
   slug: string; year: number; label: string; period: string; current: boolean;
-  goal?: number; pdf: string; pages: number; firstPage: number; cover: string; thumbs: string[];
+  goal?: number; pdf: string; pages: number; firstPage: number; cover: string;
   title: string; summary: string; highlights: { code: string; title: string }[];
   /** full write-up of every highlight, with photo captions: the report's text as readable HTML */
   sections: { code: string; title: string; text: string; photos: { src: string; alt: string }[]; news: { label: string; url: string }[] }[];
@@ -37,7 +37,7 @@ function goalSections(year: number, n: number): Report["sections"] {
       const code = sec.evidence?.find((e) => /^\d+\.\d+\.\d+$/.test(e.code ?? ""))?.code ?? `Highlight ${String(i + 1).padStart(2, "0")}`;
       return {
         code, title: sec.title, text: sec.brief,
-        photos: sec.photos.map((p) => ({ src: p.src, alt: p.label || `${sec.title}, SDG ${n} at SRIHER` })),
+        photos: sec.photos.map((p) => ({ src: p.src, alt: photoAlt(p.src, p.label || `${sec.title}, SDG ${n} at SRIHER`) })),
         news: [],
       };
     });
@@ -65,7 +65,6 @@ export const reports: Report[] = Object.entries(B)
     const full: Report = {
       slug: `sdg-impact-report-${b.label}`, year, label: b.label, period, current,
       pdf: b.pdf, pages: b.pages, firstPage: 1, cover: page(b, 1),
-      thumbs: [2, 3, Math.ceil(b.pages / 2), b.pages - 1].map((k) => page(b, k, true)),
       title: `SRIHER SDG Impact Report ${b.label}`,
       summary: `Sri Ramachandra Institute of Higher Education and Research (SRIHER), Chennai: the SDG Impact Report for ${period}, covering ${goalNs.map((n) => `SDG ${n} ${getGoal(n)!.name}`).join(", ")}, as submitted to THE Impact Rankings.`,
       highlights: goalNs.map((n) => ({ code: `SDG ${n}`, title: getGoal(n)!.name })),
@@ -76,7 +75,6 @@ export const reports: Report[] = Object.entries(B)
       return {
         slug: `sdg-${n}-impact-report-${b.label}`, year, label: b.label, period, current, goal: n,
         pdf: r.pdf, pages: r.to - r.from + 1, firstPage: r.from, cover: page(b, r.from),
-        thumbs: Array.from({ length: Math.min(4, r.to - r.from) }, (_, i) => page(b, r.from + 1 + i, true)),
         title: `SDG ${n} ${g.name} Impact Report ${b.label}`,
         summary: goalSummary(year, n), highlights: goalHighlights(year, n), sections: goalSections(year, n),
       };

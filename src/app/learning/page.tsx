@@ -8,8 +8,8 @@ import StatTiles from "@/components/StatTiles";
 
 export const metadata: Metadata = pageMeta({
   path: "/learning",
-  title: "Learning & research for the SDGs",
-  description: "Open learning, lifelong education, NSS and NCC volunteering and climate-health research at SRIHER that take the Sustainable Development Goals into communities.",
+  title: "NSS Activities, SDG Learning & Research at SRIHER",
+  description: "Open courses, lifelong learning, NSS and NCC activities and climate-health research at SRIHER that take the Sustainable Development Goals to communities.",
   image: "/img/photos/w-108.webp",
   keywords: ["education for sustainable development","lifelong learning","NSS volunteers","community education","sustainability research"],
 });
@@ -18,7 +18,7 @@ export default function Learning() {
   return (
     <>
       <JsonLd data={pageLd({ path: "/learning", name: "Learning & research for the SDGs at SRIHER", description: "Open learning, lifelong education, student volunteering and research.", items: [{ name: getGoal(4)!.sections[0].title, description: getGoal(4)!.sections[0].brief },{ name: getGoal(4)!.sections[2].title, description: getGoal(4)!.sections[2].brief },{ name: getGoal(4)!.sections[3].title, description: getGoal(4)!.sections[3].brief },{ name: getGoal(17)!.sections[5].title, description: getGoal(17)!.sections[5].brief },{ name: getGoal(6)!.sections[5].title, description: getGoal(6)!.sections[5].brief },{ name: getGoal(13)!.sections[5].title, description: getGoal(13)!.sections[5].brief },{ name: getGoal(3)!.sections[1].title, description: getGoal(3)!.sections[1].brief },{ name: getGoal(13)!.sections[3].title, description: getGoal(13)!.sections[3].brief },{ name: getGoal(17)!.sections[2].title, description: getGoal(17)!.sections[2].brief },{ name: getGoal(3)!.sections[0].title, description: getGoal(3)!.sections[0].brief }] })} />
-      <PageHero eyebrow="Learning & research" title={<>Learning that <span style={{ color: "var(--sun)" }}>leaves the classroom.</span></>} lead="SDG 4 quality education and education for sustainable development: open resources, lifelong learning, NSS volunteers and research partnerships, July 2025 – June 2026." img="/img/photos/w-108.webp" />
+      <PageHero eyebrow="Learning & research" h1="SDG learning, NSS activities and research at SRIHER" title={<>Learning that <span style={{ color: "var(--sun)" }}>leaves the classroom.</span></>} lead="SDG 4 quality education and education for sustainable development: open resources, lifelong learning, NSS volunteers and research partnerships, July 2025 – June 2026." img="/img/photos/w-108.webp" />
       <section className="section tight">
         <div className="wrap">
           <StatTiles items={[

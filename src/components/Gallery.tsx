@@ -44,7 +44,7 @@ export default function Gallery({ photos, className = "" }: { photos: Photo[]; c
               const r = ratio(p.src);
               return (
                 <button key={p.src} className="gal-item" style={{ flex: `${r} 1 0`, aspectRatio: String(r) }} onClick={() => setOpen(i)} aria-label={`View photo: ${p.label}`}>
-                  <Image src={p.src} alt={p.label} fill sizes={i === 0 ? "(max-width: 760px) 92vw, 40vw" : "(max-width: 760px) 46vw, 20vw"} />
+                  <Image src={p.src} alt={p.alt ?? p.label} fill sizes={i === 0 ? "(max-width: 760px) 92vw, 40vw" : "(max-width: 760px) 46vw, 20vw"} />
                   {i === 4 && n > 5 && <span className="gal-more">+{n - 5}</span>}
                 </button>
               );
@@ -67,7 +67,7 @@ export default function Gallery({ photos, className = "" }: { photos: Photo[]; c
           }}
         >
           <figure onClick={(e) => e.stopPropagation()} key={open}>
-            <Image src={photos[open].src} alt={photos[open].label} fill sizes="100vw" quality={85} />
+            <Image src={photos[open].src} alt={photos[open].alt ?? photos[open].label} fill sizes="100vw" quality={85} />
           </figure>
           <p className="lb-cap" onClick={(e) => e.stopPropagation()}>
             {photos[open].label} <span>{open + 1} / {n}</span>

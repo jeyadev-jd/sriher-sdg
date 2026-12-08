@@ -1,7 +1,7 @@
 export const dynamic = "force-static";
 import { getGoal, goals, keywords, site, slugOf, tagline } from "@/data/site";
 import { extraKeywords, targets } from "@/data/targets";
-import { BASE, ORG } from "@/lib/seo";
+import { ORG, pageUrl } from "@/lib/seo";
 import { reportBySlug, reports } from "@/lib/reports";
 import { reportMd } from "@/lib/report-md";
 
@@ -20,7 +20,7 @@ export async function GET(_req: Request, ctx: { params: Promise<{ slug: string }
   const md = [
     `# SDG ${g.n}: ${g.name} at ${ORG} (SRIHER)`,
     `> ${tagline[g.n]}`,
-    `Reporting period: ${site.period} · Canonical page: ${BASE}/${slugOf(g.n)} · Main website: https://sriramachandra.edu`,
+    `Reporting period: ${site.period} · Canonical page: ${pageUrl(`/${slugOf(g.n)}`)} · Main website: https://sriramachandra.edu`,
     `## Summary\n${g.intro}`,
     `## Highlights\n` + g.sections.map((s, i) => `### ${i + 1}. ${s.title}\n${s.brief}\n\nEvidence: ${s.evidence.map((e) => `[${e.code}](${e.url})`).join(", ")}`).join("\n\n"),
     `## UN targets supported\n${targets[g.n].map(([t, l]) => `- ${t}: ${l}`).join("\n")}`,

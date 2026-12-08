@@ -6,8 +6,8 @@ import type { CSSProperties } from "react";
 import JsonLd from "@/components/JsonLd";
 import PageHero from "@/components/PageHero";
 import ReportReader from "@/components/ReportReader";
-import { getGoal, goalHero, slugOf } from "@/data/site";
-import { BASE, MAIN, ORG, crumbs, goalKeywords, pageMeta } from "@/lib/seo";
+import { getGoal, goalHero, shortName, slugOf } from "@/data/site";
+import { BASE, MAIN, ORG, crumbs, goalKeywords, pageMeta, pageUrl } from "@/lib/seo";
 import { reportBySlug, reportFor, reportPath, reports } from "@/lib/reports";
 
 export const dynamicParams = false;
@@ -30,10 +30,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   ];
   const meta = pageMeta({
     path: reportPath(r),
-    title: r.title,
+    title: g ? `SRIHER SDG ${g.n} ${shortName[g.n]} Impact Report ${r.label}` : r.title,
     description: g
-      ? `${r.title} from SRIHER (Sri Ramachandra), Chennai: ${r.highlights.length} highlights on ${g.name.toLowerCase()} for ${r.period}, as submitted to THE Impact Rankings. Read online or download the PDF.`
-      : `${r.title} from SRIHER (Sri Ramachandra), Chennai: SDG ${r.highlights.map((h) => h.code.replace("SDG ", "")).join(", ")} for ${r.period}, as submitted to THE Impact Rankings. Read online or download the PDF.`,
+      ? `SRIHER Chennai SDG ${g.n} ${g.name} Impact Report, ${r.period}: ${r.highlights.length} highlights. Read online or download the PDF.`
+      : `SRIHER Chennai SDG Impact Report, ${r.period}: SDG ${r.highlights.map((h) => h.code.replace("SDG ", "")).join(", ")}. Read online or download the PDF.`,
     image: r.cover,
     keywords: kw,
   });
@@ -46,7 +46,7 @@ export default async function ReportPage({ params }: Props) {
   const r = reportBySlug((await params).report);
   if (!r) notFound();
   const g = r.goal ? getGoal(r.goal)! : null;
-  const url = `${BASE}${reportPath(r)}`;
+  const url = pageUrl(reportPath(r));
   const full = reportFor(r.year);
   const sameGoal = g ? reports.filter((x) => x.goal === g.n && x.slug !== r.slug) : [];
   const sameYear = reports.filter((x) => x.year === r.year && x.goal && x.slug !== r.slug);
@@ -56,7 +56,7 @@ export default async function ReportPage({ params }: Props) {
     "@graph": [
       {
         "@type": "Report", "@id": `${url}#report`, url, name: r.title, headline: r.title, description: r.summary,
-        inLanguage: "en", thumbnailUrl: `${BASE}${r.cover}`,
+        inLanguage: "en-IN", thumbnailUrl: `${BASE}${r.cover}`,
         temporalCoverage: r.period, numberOfPages: r.pages, encodingFormat: "application/pdf",
         author: { "@id": `${MAIN}/#org` }, publisher: { "@id": `${MAIN}/#org` },
         sourceOrganization: { "@type": "CollegeOrUniversity", name: ORG, url: MAIN },
@@ -64,7 +64,7 @@ export default async function ReportPage({ params }: Props) {
           : [{ "@type": "Thing", name: "UN Sustainable Development Goals" }, { "@type": "Thing", name: "THE Impact Rankings" }],
         keywords: g ? `SDG ${g.n}, ${g.name}, SRIHER, THE Impact Rankings, ${r.label}` : `SDG report, SRIHER, THE Impact Rankings, ${r.label}`,
         associatedMedia: { "@type": "MediaObject", contentUrl: `${BASE}${r.pdf}`, encodingFormat: "application/pdf", name: `${r.title} (PDF)` },
-        ...(r.goal && full ? { isPartOf: { "@type": "Report", name: full.title, url: `${BASE}${reportPath(full)}` } } : {}),
+        ...(r.goal && full ? { isPartOf: { "@type": "Report", name: full.title, url: pageUrl(reportPath(full)) } } : {}),
         hasPart: r.sections.map((x) => ({ "@type": "CreativeWork", name: `${x.code}: ${x.title}`, ...(x.text ? { text: x.text } : {}) })),
         image: [
           { "@type": "ImageObject", contentUrl: `${BASE}${r.cover}`, caption: `Cover page of the ${r.title}`, representativeOfPage: true },
@@ -109,26 +109,55 @@ export default async function ReportPage({ params }: Props) {
       <section className="section tight">
         <div className="wrap">
           <h2 className="h-md">{g ? "What the report covers" : "Goals in this report"}</h2>
-          <ol className="rp-list">
-            {r.highlights.map((h) => {
-              const sub = !g ? reportFor(r.year, Number(h.code.replace("SDG ", ""))) : null;
-              return (
-                <li key={h.code + h.title}>
-                  <b>{h.code}</b>
-                  {sub ? <Link href={reportPath(sub)}>{h.title} Impact Report {r.label}</Link> : <span>{h.title}</span>}
-                </li>
-              );
-            })}
-          </ol>
-          {r.thumbs.length > 0 && (
-            <div className="rp-thumbs" aria-label="Sample pages">
-              {r.thumbs.map((t, i) => <Image key={t} src={t} alt={`${r.title}, sample page ${i + 1}`} width={200} height={283} sizes="160px" />)}
+          {g ? (
+            <div className="rp-acc" style={{ "--g": g.color } as CSSProperties}>
+              {r.sections.map((x, i) => (
+                <details key={x.code + x.title} className="rp-item" open={i === 0}>
+                  <summary><b>{x.code}</b><h3>{x.title}</h3><i aria-hidden /></summary>
+                  <div className="rp-item-in">
+                    {x.text && <p>{x.text}</p>}
+                    {x.photos.length > 0 && (
+                      <div className="rp-figs">
+                        {x.photos.map((p) => (
+                          <figure key={p.src}>
+                            <Image src={p.src} alt={p.alt} width={320} height={213} sizes="(max-width: 640px) 45vw, 220px" loading="lazy" />
+                            <figcaption>{p.alt}</figcaption>
+                          </figure>
+                        ))}
+                      </div>
+                    )}
+                    {x.news.length > 0 && (
+                      <ul className="rp-news">
+                        {x.news.map((nw) => <li key={nw.url}><a href={nw.url} target="_blank" rel="noopener noreferrer">{nw.label}</a></li>)}
+                      </ul>
+                    )}
+                  </div>
+                </details>
+              ))}
             </div>
+          ) : (
+            <ul className="rp-goals rv-x">
+              {r.highlights.map((h) => {
+                const n = Number(h.code.replace("SDG ", ""));
+                const gg = getGoal(n);
+                const sub = reportFor(r.year, n);
+                if (!gg || !sub) return null;
+                return (
+                  <li key={h.code}>
+                    <Link href={reportPath(sub)} style={{ "--g": gg.color } as CSSProperties}>
+                      <Image src={gg.icon} alt={`SDG ${n}: ${gg.name}`} width={64} height={64} />
+                      <span><b>SDG {n}</b><em>{gg.name}</em><small>Impact Report {r.label.replace("-", "–")} · {sub.pages} pages</small></span>
+                      <i aria-hidden>→</i>
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
           )}
         </div>
       </section>
 
-      {r.sections.length > 0 && (
+      {!g && r.sections.length > 0 && (
         <section className="section tight">
           <div className="wrap">
             <details className="rp-full">
@@ -165,19 +194,48 @@ export default async function ReportPage({ params }: Props) {
       <section className="section tight">
         <div className="wrap rp-more">
           {sameGoal.length > 0 && (
-            <div>
-              <h2 className="h-sm">SDG {g!.n} reports from other years</h2>
-              <ul>{sameGoal.map((x) => <li key={x.slug}><Link href={reportPath(x)}>{x.title}</Link></li>)}</ul>
+            <div className="rp-more-block">
+              <h2 className="h-sm">SDG {g!.n} in other years</h2>
+              <ul className="rp-goals rp-years rv-x">
+                {sameGoal.map((x) => (
+                  <li key={x.slug}>
+                    <Link href={reportPath(x)} style={{ "--g": g!.color } as CSSProperties}>
+                      <Image src={x.cover} alt={`${x.title} cover`} width={64} height={90} className="rp-cov" />
+                      <span><b>{x.label.replace("-", "–")}</b><em>SDG {g!.n} Impact Report</em><small>{x.period} · {x.pages} pages</small></span>
+                      <i aria-hidden>→</i>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </div>
           )}
-          <div>
-            <h2 className="h-sm">{g ? `Other goals in ${r.label}` : `Goal reports in ${r.label}`}</h2>
-            <ul>
-              {g && full && <li><Link href={reportPath(full)}>{full.title} (all goals)</Link></li>}
-              {sameYear.map((x) => <li key={x.slug}><Link href={reportPath(x)}>{x.title}</Link></li>)}
+          <div className="rp-more-block">
+            <h2 className="h-sm">{g ? `Other goals in ${r.label.replace("-", "–")}` : `Goal reports in ${r.label.replace("-", "–")}`}</h2>
+            <ul className="rp-goals rv-x">
+              {g && full && (
+                <li>
+                  <Link href={reportPath(full)} style={{ "--g": "#0b1f33" } as CSSProperties}>
+                    <Image src={full.cover} alt={`${full.title} cover`} width={64} height={90} className="rp-cov" />
+                    <span><b>All goals</b><em>Full Impact Report {r.label.replace("-", "–")}</em><small>{full.pages} pages</small></span>
+                    <i aria-hidden>→</i>
+                  </Link>
+                </li>
+              )}
+              {sameYear.map((x) => {
+                const gg = getGoal(x.goal!)!;
+                return (
+                  <li key={x.slug}>
+                    <Link href={reportPath(x)} style={{ "--g": gg.color } as CSSProperties}>
+                      <Image src={gg.icon} alt={`SDG ${gg.n}: ${gg.name}`} width={64} height={64} />
+                      <span><b>SDG {gg.n}</b><em>{gg.name}</em><small>Impact Report {r.label.replace("-", "–")} · {x.pages} pages</small></span>
+                      <i aria-hidden>→</i>
+                    </Link>
+                  </li>
+                );
+              })}
             </ul>
           </div>
-          <p><Link href="/reports">All SDG reports →</Link></p>
+          <p className="rp-all"><Link className="btn btn-red" href="/reports">All SDG reports →</Link></p>
         </div>
       </section>
     </>

@@ -2,6 +2,7 @@ import type { CSSProperties } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { goals, site, slugOf } from "@/data/site";
+import { yearReports as yearBooks } from "@/lib/year-reports";
 
 /** SRIHER's official accounts, as linked from sriramachandra.edu */
 const SOCIAL = [
@@ -52,7 +53,13 @@ export default function Footer() {
           <Link href="/recognition">Recognition &amp; partners</Link>
           <Link href="/stories">Stories</Link>
           <Link href="/evidence">Evidence &amp; reports</Link>
-          <a href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/reports/SRIHER-SDG-Impact-Report-2025-26.pdf`} download>Download report (PDF)</a>
+        </div>
+        <div>
+          <p className="ft-h">Reports</p>
+          {yearBooks.map((r) => (
+            <a key={r.year} href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${r.pdf}`} download>Download {r.label} (PDF)</a>
+          ))}
+          <Link href="/reports">All SDG reports</Link>
         </div>
         <div>
           <p className="ft-h">SRIHER</p>

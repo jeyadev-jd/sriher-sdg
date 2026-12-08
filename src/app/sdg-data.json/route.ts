@@ -1,6 +1,6 @@
 export const dynamic = "force-static";
 import { goals, site, slugOf } from "@/data/site";
-import { BASE, ORG } from "@/lib/seo";
+import { BASE, ORG, pageUrl } from "@/lib/seo";
 
 /** Open structured data of all goals, highlights and evidence links. */
 export function GET() {
@@ -8,7 +8,7 @@ export function GET() {
     {
       organisation: ORG, period: site.period, source: BASE, stats: site.stats,
       goals: goals.map((g) => ({
-        sdg: g.n, name: g.name, url: `${BASE}/${slugOf(g.n)}`, summary: g.intro,
+        sdg: g.n, name: g.name, url: pageUrl(`/${slugOf(g.n)}`), summary: g.intro,
         highlights: g.sections.map((s) => ({ title: s.title, summary: s.brief, evidence: s.evidence })),
         evidence: g.reports,
       })),

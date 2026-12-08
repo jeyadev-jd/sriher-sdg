@@ -2,10 +2,11 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { yearReports as yearBooks } from "@/lib/year-reports";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import type { CSSProperties } from "react";
-import { goals, shortName, slugOf, tagline } from "@/data/site";
+import { evidenceTotal, goalCountWord, goals, shortName, slugOf, tagline } from "@/data/site";
 
 const links = [
   { href: "/campus", label: "Campus" },
@@ -106,10 +107,20 @@ export default function Header() {
           </nav>
 
           <div className="hdr-cta">
-            <Link className={`hdr-book ${path === "/reports" ? "on" : ""}`} href="/reports">
+            <div className="hdr-rep">
+            <Link className={`hdr-book ${path.startsWith("/reports") ? "on" : ""}`} href="/reports">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M2 4h6a4 4 0 014 4v12a3 3 0 00-3-3H2zM22 4h-6a4 4 0 00-4 4v12a3 3 0 013-3h7z" /></svg>
               SDG Reports
             </Link>
+            <div className="hdr-rep-menu" role="menu" aria-label="SDG Impact Reports">
+              {yearBooks.map((r) => (
+                <Link key={r.year} href={r.href} role="menuitem">
+                  <b>Impact Report {r.label}</b><small>{r.period}{r.current ? " · Current" : ""}</small>
+                </Link>
+              ))}
+              <Link href="/reports" role="menuitem" className="all"><b>All reports &amp; goal books →</b></Link>
+            </div>
+            </div>
             <a className="hdr-contact" href="https://sriramachandra.edu/">Main site ↗</a>
             <button className="menu-btn" aria-label="Menu" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
               <div><span /><span /><span /></div>
@@ -120,8 +131,8 @@ export default function Header() {
         <div className={`mega ${mega ? "open" : ""}`} onMouseEnter={enter} onMouseLeave={leave} inert={!mega}>
           <div className="wrap mega-in">
             <div className="mega-intro">
-              <span className="eyebrow">Six goals · 2025–26</span>
-              <p>SRIHER reports on seven UN Sustainable Development Goals, with verified activity and {goals.reduce((n, g) => n + g.reports.length, 0)} evidence documents.</p>
+              <span className="eyebrow">{goalCountWord[0].toUpperCase() + goalCountWord.slice(1)} goals · 2025–26</span>
+              <p>SRIHER reports on seven UN Sustainable Development Goals, with verified activity and {evidenceTotal} evidence documents.</p>
               <Link href="/evidence" className="btn btn-navy">All evidence <span className="arrow">→</span></Link>
             </div>
             <div className="mega-grid">
@@ -153,6 +164,10 @@ export default function Header() {
         <span className="drawer-label">Explore</span>
         <div className="drawer-links">
           {all.map((l) => <Link key={l.href} href={l.href}>{l.label}</Link>)}
+        </div>
+        <span className="drawer-label">Impact reports</span>
+        <div className="drawer-links">
+          {yearBooks.map((r) => <Link key={r.year} href={r.href}>Impact Report {r.label}</Link>)}
         </div>
         <div className="drawer-foot">
           <a className="drawer-main" href="https://sriramachandra.edu/">sriramachandra.edu ↗</a>
