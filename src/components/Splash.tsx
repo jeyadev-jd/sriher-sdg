@@ -25,17 +25,13 @@ export function EmblemLoader({ size = 150 }: { size?: number }) {
 }
 
 export default function Splash() {
+  // The fade-out is pure CSS on a fixed timer (see .splash in globals.css), so the page is never held
+  // by slow JavaScript or images; a head script hides it on later pages of the same visit.
   const [state, setState] = useState<"on" | "out" | "gone">("on");
   useEffect(() => {
-    let t = 0;
-    const done = () => { setState("out"); t = window.setTimeout(() => setState("gone"), 750); };
-    const start = performance.now();
-    // show the full draw-in (about a second) even on a fast load, then leave
-    const finish = () => window.setTimeout(done, Math.max(0, 1100 - (performance.now() - start)));
-    if (document.readyState === "complete") finish();
-    else window.addEventListener("load", finish, { once: true });
-    const cap = window.setTimeout(done, 4500); // never hold the page for long
-    return () => { clearTimeout(cap); clearTimeout(t); };
+    try { sessionStorage.setItem("sdg-splash", "1"); } catch {}
+    const t = window.setTimeout(() => setState("gone"), 1300);
+    return () => clearTimeout(t);
   }, []);
   if (state === "gone") return null;
   return (

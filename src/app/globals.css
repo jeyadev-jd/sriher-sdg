@@ -1429,7 +1429,7 @@ body:has(.drawer.open) { overflow: hidden; }
 .tip[data-side="below"]::after { top: -4px; }
 
 /* loading: emblem inside a turning ring in the SDG colours */
-.splash { position: fixed; inset: 0; z-index: 9999; display: grid; place-content: center; justify-items: center; gap: 1.1rem; background: #fff; transition: opacity .55s ease, visibility .55s; }
+.splash { position: fixed; inset: 0; z-index: 9999; display: grid; place-content: center; justify-items: center; gap: 1.1rem; background: #fff; transition: opacity .35s ease, visibility .35s; }
 .splash.out { opacity: 0; visibility: hidden; }
 .splash-mark { position: relative; width: 132px; height: 132px; display: grid; place-items: center; }
 .splash-mark img { width: 84px; height: auto; animation: splashPulse 1.6s ease-in-out infinite; }
@@ -1574,3 +1574,7 @@ body:has(.bk-overlay) .book-fab, body:has(.bk-overlay) .tip { display: none !imp
 .gcar-pills button.on { background: color-mix(in srgb, var(--g) 56%, #0b1f33); border-color: color-mix(in srgb, var(--g) 56%, #0b1f33); color: #fff; }
 .bk-face .pg.pg-pdf.pg-inside-back, .pg.pg-inside-back { background: #091f33 !important; padding: 0 !important; }
 .bk-face .pg.pg-pdf.pg-inside-back:not(.pg-cover):not(.pg-div):not(.pg-back):not(.x) { background: #091f33 !important; background-color: #091f33 !important; }
+/* splash: lifts on a fixed CSS timer (about 1.1 s) whatever the network; skipped on later pages of a visit */
+.splash { animation: splashOut .35s ease .75s forwards; }
+@keyframes splashOut { to { opacity: 0; visibility: hidden; } }
+.no-splash .splash { display: none !important; }

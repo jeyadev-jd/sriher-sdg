@@ -73,8 +73,10 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={sans.variable}>
+    <html lang="en" className={sans.variable} suppressHydrationWarning>
       <body>
+        {/* later pages of the same visit skip the splash (runs before it is painted) */}
+        <script dangerouslySetInnerHTML={{ __html: 'try{if(sessionStorage.getItem("sdg-splash"))document.documentElement.classList.add("no-splash")}catch(e){}' }} />
         <Splash />
         <Tips />
         <JsonLd data={websiteLd()} />
