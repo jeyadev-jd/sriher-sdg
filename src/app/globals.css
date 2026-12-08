@@ -1578,3 +1578,8 @@ body:has(.bk-overlay) .book-fab, body:has(.bk-overlay) .tip { display: none !imp
 .splash { animation: splashOut .35s ease .75s forwards; }
 @keyframes splashOut { to { opacity: 0; visibility: hidden; } }
 .no-splash .splash { display: none !important; }
+/* active menu item on the dark header: red (a lighter red so it stays readable on navy) */
+.hdr-nav > a[aria-current="page"], .hdr-dd > button.active { color: #ff5a5f !important; }
+.hdr-nav > a[aria-current="page"]::after, .hdr-dd > button.active::after, .hdr.dark .hdr-nav > a[aria-current="page"]::after, .hdr.dark .hdr-dd > button.active::after { background: #ff5a5f !important; }
+.hdr.light .hdr-nav > a[aria-current="page"], .hdr.light .hdr-dd > button.active { color: var(--red) !important; }
+.hdr.light .hdr-nav > a[aria-current="page"]::after, .hdr.light .hdr-dd > button.active::after { background: var(--red) !important; }
