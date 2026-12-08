@@ -1,5 +1,5 @@
 // Builds the site as plain files in ./out for any web server (cPanel, Apache, Nginx, IIS, GitHub Pages).
-// Usage: SITE_URL=https://sdg.sriramachandra.edu.in npm run build:static
+// Usage: SITE_URL=https://sdg.sriramachandra.edu npm run build:static
 //        add BASE_PATH=/sdg if the site sits in a sub-folder.
 // src/proxy.ts needs a Node.js server, so it is set aside for this build and put back afterwards.
 import { execSync } from "node:child_process";
@@ -7,7 +7,7 @@ import { existsSync, readFileSync, renameSync } from "node:fs";
 
 const proxy = "src/proxy.ts", parked = "src/proxy.ts.static-build";
 if (!process.env.SITE_URL) {
-  console.error("\nSITE_URL is not set. Set it to the address visitors will use, for example:\n  SITE_URL=https://sdg.sriramachandra.edu.in npm run build:static\n(see DEPLOY-CHECKLIST.md)\n");
+  console.error("\nSITE_URL is not set. Set it to the address visitors will use, for example:\n  SITE_URL=https://sdg.sriramachandra.edu npm run build:static\n(see DEPLOY-CHECKLIST.md)\n");
   process.exit(1);
 }
 const site = process.env.SITE_URL.replace(/\/+$/, "");

@@ -5,14 +5,14 @@ no database, no PHP, no Node.js on the server. Follow the parts in order. Tick e
 
 > **The one rule:** the site's address (`SITE_URL`) must be set at build time and must match the address
 > visitors use. If it is wrong the site still opens, but Google indexes the wrong address.
-> Planned address: `https://sdg.sriramachandra.edu.in`
+> Planned address: `https://sdg.sriramachandra.edu`
 
 ---
 
 ## Part 1 — Decide (before anything else)
 
-- [ ] **Step 1.1** Confirm the final address. If it is not `https://sdg.sriramachandra.edu.in`, use the new one everywhere below.
-- [ ] **Step 1.2** Sub-domain (`sdg.sriramachandra.edu.in`, simpler) or sub-folder (`sriramachandra.edu.in/sdg/`).
+- [ ] **Step 1.1** Confirm the final address. If it is not `https://sdg.sriramachandra.edu`, use the new one everywhere below.
+- [ ] **Step 1.2** Sub-domain (`sdg.sriramachandra.edu`, simpler) or sub-folder (`sriramachandra.edu.in/sdg/`).
       For a sub-folder also set `BASE_PATH=/sdg`.
 - [ ] **Step 1.3** Choose ONE host from Part 3. Settings for each are already in the project:
 
@@ -42,11 +42,11 @@ Skip for GitHub Pages, Amplify, Azure, Netlify and Cloudflare: they build by the
   ```
 - [ ] **Step 2.3** Build with the final address:
   ```bash
-  SITE_URL=https://sdg.sriramachandra.edu.in npm run build:static
+  SITE_URL=https://sdg.sriramachandra.edu npm run build:static
   ```
   Windows PowerShell:
   ```powershell
-  $env:SITE_URL="https://sdg.sriramachandra.edu.in"; npm run build:static
+  $env:SITE_URL="https://sdg.sriramachandra.edu"; npm run build:static
   ```
   Sub-folder: also set `BASE_PATH=/sdg` (PowerShell: `$env:BASE_PATH="/sdg";`).
 - [ ] **Step 2.4** Read the last lines. All six must say `OK`:
@@ -67,14 +67,14 @@ Skip for GitHub Pages, Amplify, Azure, Netlify and Cloudflare: they build by the
 
 ### 3A. GitHub Pages (already live at https://jeyadev-jd.github.io/sriher-sdg/)
 
-1. [ ] SRIHER IT adds DNS: `sdg.sriramachandra.edu.in  CNAME  jeyadev-jd.github.io`
-2. [ ] GitHub repo → **Settings → Pages → Custom domain** → `sdg.sriramachandra.edu.in` → **Save**.
+1. [ ] SRIHER IT adds DNS: `sdg.sriramachandra.edu  CNAME  jeyadev-jd.github.io`
+2. [ ] GitHub repo → **Settings → Pages → Custom domain** → `sdg.sriramachandra.edu` → **Save**.
 3. [ ] Wait for the green DNS check, then tick **Enforce HTTPS** (up to 1 hour).
 4. [ ] **Actions → Deploy to GitHub Pages → Run workflow**. The address switches everywhere by itself.
 
 ### 3B. cPanel / Apache (shared hosting or SRIHER's web server)
 
-1. [ ] DNS: `sdg.sriramachandra.edu.in  A  <server IP>` (or create the sub-domain in cPanel → **Domains**).
+1. [ ] DNS: `sdg.sriramachandra.edu  A  <server IP>` (or create the sub-domain in cPanel → **Domains**).
 2. [ ] cPanel → **SSL/TLS Status** → run **AutoSSL** for the sub-domain.
 3. [ ] Do Part 2.
 4. [ ] cPanel → **File Manager** → Settings → tick **Show hidden files**.
@@ -85,18 +85,18 @@ Skip for GitHub Pages, Amplify, Azure, Netlify and Cloudflare: they build by the
 
 ### 3C. Nginx on a VPS or cloud VM (AWS EC2, AWS Lightsail, Azure VM, Google Compute, DigitalOcean)
 
-1. [ ] DNS: `sdg.sriramachandra.edu.in  A  <server public IP>`. Open ports 80 and 443 in the firewall / security group.
+1. [ ] DNS: `sdg.sriramachandra.edu  A  <server public IP>`. Open ports 80 and 443 in the firewall / security group.
 2. [ ] Install (Ubuntu/Debian): `sudo apt install nginx certbot python3-certbot-nginx`
 3. [ ] Do Part 2, then copy: `rsync -av --delete out/ user@server:/var/www/sdg/out/`
 4. [ ] Copy `deploy/nginx/sdg.conf` to `/etc/nginx/sites-available/sdg.conf`; check `server_name` and `root`.
 5. [ ] `sudo ln -s /etc/nginx/sites-available/sdg.conf /etc/nginx/sites-enabled/`
-6. [ ] Certificate: `sudo certbot --nginx -d sdg.sriramachandra.edu.in`
+6. [ ] Certificate: `sudo certbot --nginx -d sdg.sriramachandra.edu`
 7. [ ] `sudo nginx -t && sudo systemctl reload nginx`
 
 ### 3D. Windows Server IIS
 
 1. [ ] Install the **IIS URL Rewrite** module (https://www.iis.net/downloads/microsoft/url-rewrite).
-2. [ ] IIS Manager → **Add Website** → physical path e.g. `C:\inetpub\sdg`, host name `sdg.sriramachandra.edu.in`, HTTPS binding with the certificate.
+2. [ ] IIS Manager → **Add Website** → physical path e.g. `C:\inetpub\sdg`, host name `sdg.sriramachandra.edu`, HTTPS binding with the certificate.
 3. [ ] Do Part 2, copy the contents of `out` into `C:\inetpub\sdg`. `web.config` is included (HTTPS redirect, 404, `/sdg6`, WebP type, caching, headers).
 4. [ ] DNS: `A` record to the server IP.
 
@@ -108,32 +108,32 @@ Skip for GitHub Pages, Amplify, Azure, Netlify and Cloudflare: they build by the
    aws s3 sync out/ s3://sdg-sriramachandra-edu-in/ --delete
    ```
 3. [ ] **ACM (Certificate Manager)** → switch region to **us-east-1** → Request public certificate for
-       `sdg.sriramachandra.edu.in` → DNS validation → add the CNAME it gives to SRIHER DNS → wait for *Issued*.
+       `sdg.sriramachandra.edu` → DNS validation → add the CNAME it gives to SRIHER DNS → wait for *Issued*.
 4. [ ] **CloudFront → Functions** → Create `sdg-urls`, paste `deploy/aws/cloudfront-function.js`, **Publish**.
 5. [ ] **CloudFront → Create distribution**:
    - Origin: the S3 bucket, **Origin access control (OAC)** → create → copy the bucket policy it shows into S3 → Permissions.
    - Viewer protocol: **Redirect HTTP to HTTPS**. Compress objects: **Yes**.
    - Response headers policy: **SecurityHeadersPolicy** (managed).
    - Function associations → Viewer request → CloudFront Function `sdg-urls`.
-   - Alternate domain name: `sdg.sriramachandra.edu.in`; certificate: the ACM one.
+   - Alternate domain name: `sdg.sriramachandra.edu`; certificate: the ACM one.
    - Default root object: `index.html`.
 6. [ ] Distribution → **Error pages** → 403 and 404 → `/404.html`, response code 404.
-7. [ ] DNS: `sdg.sriramachandra.edu.in  CNAME  <dxxxx.cloudfront.net>` (Route 53: **A alias** to the distribution).
+7. [ ] DNS: `sdg.sriramachandra.edu  CNAME  <dxxxx.cloudfront.net>` (Route 53: **A alias** to the distribution).
 8. [ ] After every later upload: `aws cloudfront create-invalidation --distribution-id <ID> --paths "/*"`
 
 ### 3F. AWS Amplify Hosting (simplest on AWS, builds from GitHub)
 
 1. [ ] Amplify console → **Create new app** → GitHub → repo `sriher-sdg`, branch `main`.
 2. [ ] Build settings: it detects `amplify.yml` (already in the repo). Keep it.
-3. [ ] **Environment variables** → add `SITE_URL` = `https://sdg.sriramachandra.edu.in`.
-4. [ ] Deploy. Then **Hosting → Custom domains** → add `sdg.sriramachandra.edu.in`, add the DNS records it shows.
+3. [ ] **Environment variables** → add `SITE_URL` = `https://sdg.sriramachandra.edu`.
+4. [ ] Deploy. Then **Hosting → Custom domains** → add `sdg.sriramachandra.edu`, add the DNS records it shows.
 5. [ ] **Hosting → Rewrites and redirects** → 404 → `/404.html` (404); optionally `/sdg6` → `/sdg-6/` (301) for each goal.
 
 ### 3G. Azure Static Web Apps
 
 1. [ ] Azure portal → **Static Web Apps → Create** → GitHub → repo `sriher-sdg`, branch `main`.
 2. [ ] Build preset **Custom**: App location `/`, Output location `out`, App build command `npm run build:static`.
-3. [ ] In the GitHub workflow Azure adds, under the build step, add `env:` → `SITE_URL: https://sdg.sriramachandra.edu.in`.
+3. [ ] In the GitHub workflow Azure adds, under the build step, add `env:` → `SITE_URL: https://sdg.sriramachandra.edu`.
 4. [ ] `staticwebapp.config.json` (in the build) gives the 404 page, `/sdg6` redirects and security headers.
 5. [ ] **Custom domains** → add the sub-domain, add the CNAME it shows.
 
@@ -141,7 +141,7 @@ Skip for GitHub Pages, Amplify, Azure, Netlify and Cloudflare: they build by the
 
 1. [ ] New site from GitHub → repo `sriher-sdg`.
 2. [ ] Build command `npm run build:static`, publish/output directory `out`, Node version 22.
-3. [ ] Environment variable `SITE_URL` = `https://sdg.sriramachandra.edu.in`.
+3. [ ] Environment variable `SITE_URL` = `https://sdg.sriramachandra.edu`.
 4. [ ] `_headers` and `_redirects` (in the build) give headers, caching and `/sdg6` redirects; `404.html` is used by itself.
 5. [ ] Add the custom domain, add the DNS record shown.
 
@@ -154,18 +154,18 @@ Skip for GitHub Pages, Amplify, Azure, Netlify and Cloudflare: they build by the
 ### 3J. Node.js server (only if SRIHER prefers it)
 
 1. [ ] `npm ci && npm run build`
-2. [ ] `SITE_URL=https://sdg.sriramachandra.edu.in PORT=3000 npm start` (keep alive with PM2: `pm2 start npm --name sdg -- start`).
+2. [ ] `SITE_URL=https://sdg.sriramachandra.edu PORT=3000 npm start` (keep alive with PM2: `pm2 start npm --name sdg -- start`).
 3. [ ] Put Nginx in front with HTTPS (`proxy_pass http://127.0.0.1:3000;`).
 
 ---
 
 ## Part 4 — Check the live site (10 minutes)
 
-- [ ] **4.1** `https://sdg.sriramachandra.edu.in/` opens; `http://` redirects to `https://`.
+- [ ] **4.1** `https://sdg.sriramachandra.edu/` opens; `http://` redirects to `https://`.
 - [ ] **4.2** Open `/sdg-3/`, `/sdg-9/`, `/sdg-17/`, `/reports/`, `/evidence/`, `/contact/`.
 - [ ] **4.3** `/about` (no slash) opens About; `/sdg6` opens SDG 6.
 - [ ] **4.4** `/this-does-not-exist/` shows the site's own "not found" page.
-- [ ] **4.5** `/sitemap.xml` and `/robots.txt` show **sdg.sriramachandra.edu.in**, not `github.io` or `localhost`.
+- [ ] **4.5** `/sitemap.xml` and `/robots.txt` show **sdg.sriramachandra.edu**, not `github.io` or `localhost`.
 - [ ] **4.6** Home page → right-click **View page source** → find `rel="canonical"` → it shows the final address.
 - [ ] **4.7** Reports: open a book, turn pages, download a PDF.
 - [ ] **4.8** On a phone: menu, report flipbook, contact page and map.
@@ -184,7 +184,7 @@ Skip for GitHub Pages, Amplify, Azure, Netlify and Cloudflare: they build by the
 - [ ] **5.4** Bing Webmaster Tools → **Import from Google Search Console** (or the same steps with `BING_SITE_VERIFICATION`).
 - [ ] **5.5** Not on GitHub Pages? Tell Bing / IndexNow once (key file already in the build):
   ```bash
-  curl "https://api.indexnow.org/indexnow?url=https://sdg.sriramachandra.edu.in/&key=45dd64a91513ecbf7ca872651c3b19d8"
+  curl "https://api.indexnow.org/indexnow?url=https://sdg.sriramachandra.edu/&key=45dd64a91513ecbf7ca872651c3b19d8"
   ```
 - [ ] **5.6** Add an "SDG Impact" link on sriramachandra.edu.in (menu or footer). Biggest single help for ranking.
 - [ ] **5.7** Add the link to SRIHER's Instagram / LinkedIn / Facebook bios or a post.

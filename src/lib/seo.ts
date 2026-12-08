@@ -4,7 +4,7 @@ import { extraKeywords, targets } from "@/data/targets";
 import stories from "@/data/stories.json";
 
 // the address the site is served from: set SITE_URL at build time (the GitHub Pages workflow fills it in from the Pages settings)
-export const BASE = (process.env.SITE_URL || "https://sdg.sriramachandra.edu.in").replace(/\/+$/, "");
+export const BASE = (process.env.SITE_URL || "https://sdg.sriramachandra.edu").replace(/\/+$/, "");
 /** Full address of a page, always with the trailing slash the site serves (sitemap, canonical, schema and llms.txt all agree). */
 export const pageUrl = (path = "/") => `${BASE}${path === "/" || path === "" ? "/" : path.replace(/\/?$/, "/")}`;
 export const ORG = "Sri Ramachandra Institute of Higher Education and Research";

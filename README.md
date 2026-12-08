@@ -7,7 +7,7 @@ Built with Next.js 16. The finished site is **plain files** (HTML, images, PDFs)
 no Node.js, database or VPS is needed on the server.
 
 Live preview: https://jeyadev-jd.github.io/sriher-sdg/
-Planned address: https://sdg.sriramachandra.edu.in
+Planned address: https://sdg.sriramachandra.edu
 
 **IT team: start with `DEPLOY-CHECKLIST.md`** — what to set, add and check before going live.
 
@@ -45,11 +45,11 @@ breaks for visitors, but search engines are sent to the wrong address.
 Already set up. Every push to `main` builds and publishes the site (`.github/workflows/pages.yml`).
 The workflow reads the address from the GitHub Pages settings, so nothing needs editing.
 
-To move it to `sdg.sriramachandra.edu.in`:
+To move it to `sdg.sriramachandra.edu`:
 
 1. SRIHER IT adds one DNS record:
-   `sdg.sriramachandra.edu.in   CNAME   jeyadev-jd.github.io`
-2. GitHub repo → **Settings → Pages → Custom domain**: enter `sdg.sriramachandra.edu.in`, save,
+   `sdg.sriramachandra.edu   CNAME   jeyadev-jd.github.io`
+2. GitHub repo → **Settings → Pages → Custom domain**: enter `sdg.sriramachandra.edu`, save,
    then tick **Enforce HTTPS** once it is offered (can take up to an hour).
 3. Push any commit (or **Actions → Deploy to GitHub Pages → Run workflow**).
    The site, sitemap and canonical links switch to the new address by themselves.
@@ -59,17 +59,17 @@ To move it to `sdg.sriramachandra.edu.in`:
 Build the files on your computer:
 
 ```bash
-SITE_URL=https://sdg.sriramachandra.edu.in npm run build:static
+SITE_URL=https://sdg.sriramachandra.edu npm run build:static
 ```
 
 Windows (PowerShell):
 
 ```powershell
-$env:SITE_URL="https://sdg.sriramachandra.edu.in"; npm run build:static
+$env:SITE_URL="https://sdg.sriramachandra.edu"; npm run build:static
 ```
 
 Then upload **everything inside the `out` folder** (including the hidden `.htaccess` file) to the web root of
-`sdg.sriramachandra.edu.in`, for example `public_html/` in cPanel. That is all.
+`sdg.sriramachandra.edu`, for example `public_html/` in cPanel. That is all.
 
 If the site has to live in a sub-folder instead of its own sub-domain
 (for example `https://sriramachandra.edu.in/sdg/`), add the folder:
@@ -98,7 +98,7 @@ location ~* \.pdf$ { expires 30d; }
 
 ```bash
 npm run build
-SITE_URL=https://sdg.sriramachandra.edu.in PORT=3000 npm start
+SITE_URL=https://sdg.sriramachandra.edu PORT=3000 npm start
 ```
 
 This also sends the security headers from `next.config.ts` and uses `src/proxy.ts` for real 404s.
@@ -113,7 +113,7 @@ Keep it running with a process manager such as PM2 behind Nginx.
    - GitHub Pages: repo **Settings → Secrets and variables → Actions → Variables**, add
      `GOOGLE_SITE_VERIFICATION` with that code, then re-run the deploy.
    - Own server: build with `GOOGLE_SITE_VERIFICATION=<code> SITE_URL=... npm run build:static`.
-   Then submit `https://sdg.sriramachandra.edu.in/sitemap.xml` in Search Console.
+   Then submit `https://sdg.sriramachandra.edu/sitemap.xml` in Search Console.
 2. **Bing Webmaster Tools**: same, with the variable `BING_SITE_VERIFICATION`.
 3. Link to the SDG site from sriramachandra.edu.in (menu or footer). This helps ranking more than anything else.
 
