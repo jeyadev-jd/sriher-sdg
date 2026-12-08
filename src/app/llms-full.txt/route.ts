@@ -3,6 +3,8 @@ import { goals, keywords, site, slugOf, tagline } from "@/data/site";
 import { extraKeywords, targets } from "@/data/targets";
 import stories from "@/data/stories.json";
 import { BASE, ORG } from "@/lib/seo";
+import { reports } from "@/lib/reports";
+import { reportMd } from "@/lib/report-md";
 
 /** Every verified highlight, figure and evidence link as clean Markdown, so AI answers can quote and cite it. */
 export function GET() {
@@ -24,6 +26,8 @@ export function GET() {
     ),
     `## Recognition\n- NAAC A++ accreditation (valid to 24.01.2028)\n- UGC Category I deemed-to-be university\n- Ministry of Education Green Champion Award\n- WHO Collaborating Centre for Occupational and Environmental Health\n- Evidence submitted to the Times Higher Education Impact Rankings`,
     `## Stories\n${stories.map((x) => `- ${x.title} (SDG ${x.goal}): ${x.url}`).join("\n")}`,
+    // every goal report of every year in full (the full-year books only repeat them)
+    `# Impact Reports: full text\n\n` + reports.filter((r) => r.goal).map((r) => reportMd(r).replace(/^# /, "## ").replace(/\n### /g, "\n#### ").replace(/\n## /g, "\n### ")).join("\n\n---\n\n"),
   ];
   return new Response(parts.join("\n\n"), { headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=86400" } });
 }

@@ -20,7 +20,7 @@ if (existsSync(proxy)) renameSync(proxy, parked);
 try {
   execSync("npx next build", {
     stdio: "inherit",
-    env: { ...process.env, GITHUB_PAGES: "1", SITE_URL: site, NEXT_PUBLIC_BASE_PATH: base },
+    env: { ...process.env, GITHUB_PAGES: "1", SITE_URL: site + base, NEXT_PUBLIC_BASE_PATH: base },
   });
   // check the build points at the right address before anyone uploads it
   const want = `${site}${base}`;

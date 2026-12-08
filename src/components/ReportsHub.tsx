@@ -5,9 +5,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { CSSProperties } from "react";
-import { getGoal, goalHero, goals, site, slugOf } from "@/data/site";
+import { getGoal, goalHero, goals, site } from "@/data/site";
 import { archiveFor, archiveYears, editionGoals } from "./archiveBook";
 import { buildPdfBook, pdfOf, preloadPdfBook, warmPdfBooks } from "./pdfBook";
+import { reportFor, reportPath } from "@/lib/reports";
 import { ReportCover } from "./Book";
 
 const Book = dynamic(() => import("./Book"), { ssr: false });
@@ -123,6 +124,7 @@ export default function ReportsHub() {
                     <button className="btn btn-red" onClick={() => read(e.year)}>Read book</button>
                     <a className="btn rh-ghost" href={`${BASE}${pdfOf(e.year)}`} download>PDF</a>
                   </div>
+                  {reportFor(e.year) && <Link className="rh-goal-link" href={reportPath(reportFor(e.year)!)}>About this report →</Link>}
                   <button className="rh-pick" aria-pressed={sel === e.year} onClick={() => choose(e.year)}>
                     {sel === e.year ? "Showing its SDG books ↓" : "Show its SDG books ↓"}
                   </button>
@@ -175,7 +177,7 @@ export default function ReportsHub() {
                     <div className="arch-btns">
                       <button className="btn btn-primary" onClick={() => read(ed.year, n)}>Read</button>
                       {pdfOf(ed.year, n) && <a className="btn btn-ghost" href={`${BASE}${pdfOf(ed.year, n)}`} download>PDF</a>}
-                      {ed.current && <Link className="rh-goal-link" href={`/${slugOf(n)}`}>SDG {n} page →</Link>}
+                      {reportFor(ed.year, n) && <Link className="rh-goal-link" href={reportPath(reportFor(ed.year, n)!)}>Report page →</Link>}
                     </div>
                   </div>
                 </article>

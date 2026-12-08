@@ -1,5 +1,6 @@
 import type { PageDef } from "./Book";
 import books from "@/data/pdfbooks.json";
+import { getGoal } from "@/data/site";
 
 /** Flipbook pages made from the published report PDFs (page images in /reports/pages). */
 type Link = { u: string; x: number; y: number; w: number; h: number };
@@ -38,6 +39,11 @@ export function warmPdfBooks() {
   });
 }
 
+/** every published year, newest first, with what it holds (for the report-book menu) */
+export const bookYears = Object.entries(M)
+  .map(([y, b]) => ({ year: Number(y), label: b.label, goals: Object.keys(b.goals).map(Number), thumb: `${BASE}${b.dir}/t/001.webp`, goalThumb: (g: number) => (b.goals[String(g)] ? `${BASE}${b.dir}/t/${String(b.goals[String(g)].from).padStart(3, "0")}.webp` : "") }))
+  .sort((a, b) => b.year - a.year);
+
 export const pdfOf = (year: number, goal?: number) => {
   const b = M[String(year)];
   return goal ? b?.goals[String(goal)]?.pdf : b?.pdf;
@@ -48,11 +54,20 @@ export function buildPdfBook(year: number, goal?: number): { pages: PageDef[]; c
   const nums = goal && b.goals[String(goal)]
     ? [1, ...Array.from({ length: b.goals[String(goal)].to - b.goals[String(goal)].from + 1 }, (_, i) => b.goals[String(goal)].from + i), b.pages]
     : Array.from({ length: b.pages }, (_, i) => i + 1);
+  // alt text: which goal each page belongs to, so the page images describe themselves
+  const about = (k: number) => {
+    const hit = Object.entries(b.goals).find(([, r]) => k >= r.from && k <= r.to);
+    const g = hit ? getGoal(Number(hit[0])) : undefined;
+    if (g) return `SRIHER SDG Impact Report ${b.label}, page ${k}: SDG ${g.n} ${g.name}`;
+    if (k === 1) return `SRIHER SDG Impact Report ${b.label}, front cover`;
+    if (k === b.pages) return `SRIHER SDG Impact Report ${b.label}, back cover`;
+    return `SRIHER SDG Impact Report ${b.label}, page ${k}`;
+  };
   const pages: PageDef[] = nums.map((k) => ({
     key: `${b.label}-${k}`,
     render: () => (
       <div className="pg pg-pdf" style={{ backgroundImage: `url(${BASE}${b.dir}/t/${String(k).padStart(3, "0")}.webp)` }}>
-        <img src={`${BASE}${b.dir}/${String(k).padStart(3, "0")}.webp`} alt={`${b.label} report, page ${k}`} loading="eager" decoding="async" fetchPriority="high" draggable={false}
+        <img src={`${BASE}${b.dir}/${String(k).padStart(3, "0")}.webp`} alt={about(k)} loading="eager" decoding="async" fetchPriority="high" draggable={false}
           onLoad={(e) => e.currentTarget.classList.add("in")} ref={(el) => { if (el?.complete && el.naturalWidth) el.classList.add("in"); }} />
         {(b.links?.[String(k)] ?? []).map((l, i) => (
           <a key={i} className="pg-link" href={l.u} target="_blank" rel="noopener noreferrer" title={l.u}

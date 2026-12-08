@@ -2,6 +2,7 @@ export const dynamic = "force-static";
 import { goals, site, slugOf, tagline } from "@/data/site";
 import { BASE, ORG } from "@/lib/seo";
 import stories from "@/data/stories.json";
+import { reportPath, reports } from "@/lib/reports";
 
 /** llms.txt: a plain-text map of the site for AI assistants (llmstxt.org format). */
 export function GET() {
@@ -22,6 +23,9 @@ ${goals.map((g) => `- [SDG ${g.n}: ${g.name}](${BASE}/${slugOf(g.n)}): ${tagline
 - [Evidence & reports](${BASE}/evidence): every evidence document, searchable
 - [Stories](${BASE}/stories): news of SDG action
 - [About](${BASE}/about): approach and reporting method
+
+## Impact Reports (flipbook + PDF)
+${reports.map((r) => `- [${r.title}](${BASE}${reportPath(r)}): ${r.period}, ${r.pages} pages. PDF: ${BASE}${r.pdf} · Full text (Markdown): ${BASE}/ai/report-${r.slug}.md`).join("\n")}
 
 ## Key figures (${site.period})
 ${site.stats.map((x) => `- ${x.value.toLocaleString("en-IN")}${x.suffix} ${x.label.toLowerCase()}`).join("\n")}

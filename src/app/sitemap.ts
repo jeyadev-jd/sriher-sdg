@@ -4,6 +4,7 @@ import { goalHero, goals, slugOf } from "@/data/site";
 import stories from "@/data/stories.json";
 import { BASE } from "@/lib/seo";
 import books from "@/data/pdfbooks.json";
+import { reportPageImages, reportPath, reports } from "@/lib/reports";
 
 const updated = new Date("2026-12-08");
 const abs = (p: string) => `${BASE}${p}`;
@@ -20,10 +21,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: abs(`/${slugOf(g.n)}`), lastModified: updated, changeFrequency: "monthly" as const, priority: 0.9,
       images: [goalHero[g.n], ...g.sections.flatMap((s) => s.photos.slice(0, 2).map((p) => p.src))].map(abs),
     })),
+    // one page per Impact Report (full year and each goal)
+    ...reports.map((r) => ({
+      url: abs(reportPath(r)), lastModified: updated, changeFrequency: "yearly" as const,
+      priority: r.current ? 0.85 : 0.7,
+      images: [...new Set([r.cover, ...r.sections.flatMap((x) => x.photos.map((p) => p.src)), ...reportPageImages(r)])].map(abs),
+    })),
     // the downloadable Impact Report PDFs, full books and one per goal
     ...Object.values(books as Record<string, { pdf: string; goals: Record<string, { pdf: string }> }>).flatMap((b) => [
-      { url: abs(b.pdf), lastModified: updated, changeFrequency: "yearly" as const, priority: 0.6 },
-      ...Object.values(b.goals).map((x) => ({ url: abs(x.pdf), lastModified: updated, changeFrequency: "yearly" as const, priority: 0.4 })),
+      { url: abs(b.pdf), lastModified: updated, changeFrequency: "yearly" as const, priority: 0.75 },
+      ...Object.values(b.goals).map((x) => ({ url: abs(x.pdf), lastModified: updated, changeFrequency: "yearly" as const, priority: 0.65 })),
     ]),
   ];
 }
