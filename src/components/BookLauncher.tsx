@@ -2,7 +2,9 @@
 
 import dynamic from "next/dynamic";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { site } from "@/data/site";
+import { buildPdfBook, CURRENT_YEAR, pdfOf, preloadPdfBook } from "./pdfBook";
 
 const Book = dynamic(() => import("./Book"), { ssr: false });
 
@@ -14,7 +16,10 @@ export default function BookLauncher() {
   const m = path.match(/^\/sdg-(\d+)/);
   const goal = m ? Number(m[1]) : undefined;
 
+  // the current year's published report (same book as on the Reports page)
+  const book = useMemo(() => (open ? buildPdfBook(CURRENT_YEAR) : undefined), [open]);
   const launch = () => {
+    preloadPdfBook(CURRENT_YEAR);
     setOpen(true);
     const el = document.documentElement;
     if (el.requestFullscreen && window.matchMedia("(min-width: 700px)").matches) {
@@ -36,7 +41,7 @@ export default function BookLauncher() {
       <button
         className="book-fab"
         onClick={() => { setAsked(undefined); launch(); }}
-        onPointerEnter={() => import("./Book")}
+        onPointerEnter={() => { import("./Book"); preloadPdfBook(CURRENT_YEAR); }}
         aria-label={goal ? `Open the SDG ${goal} report book` : "Open the SDG report book"}
       >
         <span className="mini" aria-hidden>
@@ -49,7 +54,9 @@ export default function BookLauncher() {
           <small>2025 – 26 · tap to read</small>
         </span>
       </button>
-      {open && <Book startGoal={asked ?? goal} onClose={() => setOpen(false)} />}
+      {open && book && (
+        <Book book={book} startGoal={asked ?? goal} title={`SDG Impact Report · ${site.period}`} pdf={pdfOf(CURRENT_YEAR)} onClose={() => setOpen(false)} />
+      )}
     </>
   );
 }

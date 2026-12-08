@@ -6,7 +6,7 @@ type Link = { u: string; x: number; y: number; w: number; h: number };
 type Man = { links?: Record<string, Link[]>; label: string; pages: number; pdf: string; dir: string; goals: Record<string, { from: number; to: number; pdf: string }> };
 const M = books as Record<string, Man>;
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
-const CURRENT_YEAR = Math.max(...Object.keys(M).map(Number));
+export const CURRENT_YEAR = Math.max(...Object.keys(M).map(Number));
 
 /** load the first pages at once, then fetch the rest one by one in the background, so the book opens fast */
 const started = new Set<number>();
