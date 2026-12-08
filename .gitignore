@@ -46,3 +46,9 @@ AGENTS.md
 # LaTeX report builder: kept on this computer only
 /latex/
 src/proxy.ts.static-build
+
+# old report PDFs kept on this computer only (site uses public/reports/SRIHER-*.pdf)
+/public/sriher-sdg-report-*.pdf
+/public/reports/sriher-sdg-*.pdf
+/public/img/sriher-emblem-hd.png
+/public/img/sriher-logo-hd-white.png

@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { CSSProperties } from "react";
-import { getGoal, goalHero, goals, shortName, site, slugOf } from "@/data/site";
+import { getGoal, goalHero, goals, site, slugOf } from "@/data/site";
 import { archiveFor, archiveYears, editionGoals } from "./archiveBook";
 import { buildPdfBook, pdfOf, preloadPdfBook, warmPdfBooks } from "./pdfBook";
 import { ReportCover } from "./Book";

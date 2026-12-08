@@ -30,6 +30,7 @@ export default function Recognition() {
       <JsonLd data={pageLd({ path: "/recognition", name: "Recognition & partnerships", description: "Accreditations, awards and SDG partnerships of SRIHER.", items: [...marks.map((m) => ({ name: m.t, description: m.d })), ...[{ name: getGoal(3)!.sections[0].title, description: getGoal(3)!.sections[0].brief },{ name: getGoal(17)!.sections[0].title, description: getGoal(17)!.sections[0].brief },{ name: getGoal(17)!.sections[3].title, description: getGoal(17)!.sections[3].brief },{ name: getGoal(17)!.sections[4].title, description: getGoal(17)!.sections[4].brief },{ name: getGoal(13)!.sections[5].title, description: getGoal(13)!.sections[5].brief }]] })} />
       <PageHero eyebrow="Recognition & partnerships" title={<>Recognised for impact. <span style={{ color: "var(--sun)" }}>Stronger together.</span></>} lead="Accreditations, sustainability awards and SDG 17 partnerships with government, universities, industry and NGOs." img="/img/photos/17-2-web0.webp" />
       <section className="section tight">
+        <h2 className="sr-only">Rankings and accreditation at SRIHER</h2>
         <div className="wrap">
           <ol className="honours">
             {marks.map((m, i) => (

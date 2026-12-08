@@ -17,7 +17,7 @@ export default function Footer() {
       <div className="wrap grid">
         <div>
           <span style={{ display: "inline-flex" }}>
-            <Image src="/img/sriher-logo-hd-white.png" alt="Sri Ramachandra Institute of Higher Education and Research logo" width={1582} height={181} style={{ width: 230, height: "auto" }} />
+            <Image src="/img/sriher-logo-hd-white.webp" alt="Sri Ramachandra Institute of Higher Education and Research logo" width={1582} height={181} style={{ width: 230, height: "auto" }} />
           </span>
           <p style={{ marginTop: "1rem", lineHeight: 1.7, fontSize: ".92rem", maxWidth: "44ch" }}>
             {site.university} (Deemed to be University), Porur, Chennai. NAAC A++, UGC Category I.
@@ -38,13 +38,13 @@ export default function Footer() {
           </div>
         </div>
         <div>
-          <h4>Goals</h4>
+          <p className="ft-h">Goals</p>
           {goals.map((g) => (
             <Link key={g.n} href={`/${slugOf(g.n)}`}>SDG {g.n} · {g.name}</Link>
           ))}
         </div>
         <div>
-          <h4>Explore</h4>
+          <p className="ft-h">Explore</p>
           <Link href="/about">About</Link>
           <Link href="/impact">Impact</Link>
           <Link href="/campus">Sustainable campus</Link>
@@ -55,7 +55,7 @@ export default function Footer() {
           <a href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/reports/SRIHER-SDG-Impact-Report-2025-26.pdf`} download>Download report (PDF)</a>
         </div>
         <div>
-          <h4>SRIHER</h4>
+          <p className="ft-h">SRIHER</p>
           <a href="https://sriramachandra.edu/" target="_blank" rel="noopener noreferrer">sriramachandra.edu</a>
           <a href="https://sriramachandra.edu/national-service-scheme/" target="_blank" rel="noopener noreferrer">National Service Scheme</a>
           <Link href="/contact">Contact</Link>

@@ -21,6 +21,7 @@ export default function Stories() {
       <JsonLd data={storiesLd()} />
       <PageHero eyebrow="Stories" title={<>Stories of <span style={{ color: "var(--sun)" }}>change.</span></>} lead="SDG action at SRIHER: health camps, lake clean-ups, climate awareness, women's empowerment and global partnerships. Each story opens on sriramachandra.edu." img="/img/photos/13-1-web0.webp" />
       <section className="section tight">
+        <h2 className="sr-only">SDG stories from SRIHER</h2>
         <div className="wrap story-grid">
           {stories.map((s, i) => {
             const g = getGoal(s.goal)!;

@@ -19,7 +19,7 @@ export function EmblemLoader({ size = 150 }: { size?: number }) {
       </svg>
       <span className="ld-glow" aria-hidden />
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className="ld-emblem" src={`${BASE}/img/sriher-emblem-hd.png`} alt="Sri Ramachandra Institute of Higher Education and Research emblem" width={size * 0.52} height={size * 0.52} />
+      <img className="ld-emblem" src={`${BASE}/img/sriher-emblem-hd.webp`} alt="Sri Ramachandra Institute of Higher Education and Research emblem" width={size * 0.52} height={size * 0.52} />
     </div>
   );
 }

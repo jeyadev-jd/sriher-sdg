@@ -13,7 +13,7 @@ export default function PrintArchive({ goal, year }: { goal?: number; year: numb
     run();
     document.fonts?.ready.then(run);
     const iv = setInterval(run, 400);
-    const stop = setTimeout(() => clearInterval(iv), 5000);
+    setTimeout(() => clearInterval(iv), 5000);
     document.querySelectorAll(".pg-arch-one img").forEach((i) => i.addEventListener("load", run, { once: true }));
   }, []);
   return (

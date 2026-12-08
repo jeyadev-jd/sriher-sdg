@@ -20,7 +20,7 @@ export default function ReportsPage() {
         description: "SRIHER's SDG Impact Reports 2023–24 to 2025–26, as flipbooks and PDFs, with a book for every goal.",
         hasPart: Object.values(books as Record<string, { pdf: string; label: string; pages: number }>).map((b) => ({
           "@type": "Report", name: `SRIHER SDG Impact Report ${b.label}`, encodingFormat: "application/pdf", url: `${BASE}${b.pdf}`,
-          numberOfPages: b.pages, inLanguage: "en-IN", publisher: { "@type": "CollegeOrUniversity", name: "Sri Ramachandra Institute of Higher Education and Research" },
+          numberOfPages: b.pages, inLanguage: "en", publisher: { "@type": "CollegeOrUniversity", name: "Sri Ramachandra Institute of Higher Education and Research" },
           about: "UN Sustainable Development Goals, THE Impact Rankings",
         })),
       }} />

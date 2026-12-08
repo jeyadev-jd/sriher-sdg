@@ -79,7 +79,6 @@ function goalChapter(goal: number, year: number, offset: number, kp: string): Pa
   // photos (main photo and small images) or key facts on the facing page.
   r.items.forEach((it, i) => {
     at[it.code] = offset + pages.length;
-    const main = it.photos[0];
     const links = (it.sources ?? []).map((s) => ({ label: `News · ${fmtDate(s.date)}`, url: s.url }));
     // best one or two photos: highest resolution first, small/thumbnail images dropped
     const ranked = it.photos
@@ -93,9 +92,6 @@ function goalChapter(goal: number, year: number, offset: number, kp: string): Pa
     const arOf = (p: string) => it.ar?.[it.photos.indexOf(p)] ?? 1.33;
     // Layout decided per indicator from its own text length and photo shapes (A4 page,
     // content box about 667 x 880 px at the standard text size).
-    const W = 667, H = 880;
-    const textH = 120 + Math.ceil(it.text.length / 62) * 40;
-    const leadH = imgs.length ? W / arOf(imgs[0]) : 0;
     // a tall, important photo (collage/portrait) gets its own page when the text is long
     const split = false;
     // rows: two portraits side by side, landscapes one per row
@@ -221,7 +217,7 @@ function backPage(key: string, title: string, year: number, period: string): Pag
     key,
     render: () => (
       <div className="pg pg-back">
-        <Image src="/img/sriher-logo-hd.png" alt="Sri Ramachandra Institute of Higher Education and Research logo" width={1582} height={181} style={{ width: "70%", height: "auto" }} />
+        <Image src="/img/sriher-logo-hd.webp" alt="Sri Ramachandra Institute of Higher Education and Research logo" width={1582} height={181} style={{ width: "70%", height: "auto" }} />
         <h2>{title}</h2>
         <p>Evidence submitted to THE Impact Rankings {year}, covering {period}.</p>
         <p>sriramachandra.edu</p>
@@ -232,7 +228,6 @@ function backPage(key: string, title: string, year: number, period: string): Pag
 
 /** Flipbook pages for one goal's report in one previous year. */
 export function buildArchivePages(goal: number, year: number): { pages: PageDef[]; chapter: Record<number, number> } {
-  const g = getGoal(goal)!;
   const y = archiveYears.find((x) => x.year === year)!;
   const pages: PageDef[] = [];
   pages.push({

@@ -59,7 +59,6 @@ export const metadata: Metadata = {
     site: "SRIHER SDG",
     copyright: `Copyright © ${new Date().getFullYear()}, Sri Ramachandra Institute of Higher Education and Research`,
     distribution: "Global",
-    language: "English",
     "revisit-after": "7 days",
     rating: "General",
     audience: "All",

@@ -24,9 +24,9 @@ export function ReportCover({ photo, badge, kicker = "Sustainable Development Go
       </div>
       <div className="cv-stripe">{gs.map((g) => <i key={g.n} style={{ background: g.color }} />)}</div>
       <div className="cv-body">
-        <Image className="cv-logo" src="/img/sriher-logo-hd.png" alt="Sri Ramachandra Institute of Higher Education and Research" width={1582} height={181} />
+        <Image className="cv-logo" src="/img/sriher-logo-hd.webp" alt="Sri Ramachandra Institute of Higher Education and Research" width={1582} height={181} />
         <span className="cv-kicker">{kicker}</span>
-        <h1>{title ?? <>Impact <em>Report</em></>}</h1>
+        <div className="cv-h">{title ?? <>Impact <em>Report</em></>}</div>
         <p>{line}</p>
         <div className="cv-goals">
           {gs.map((g) => (
@@ -250,10 +250,20 @@ export default function Book({ startGoal, onClose, book, title, pdf, fullscreen 
     window.addEventListener("resize", run);
     return () => { clearTimeout(t); mo.disconnect(); document.removeEventListener("load", run, true); window.removeEventListener("resize", run); };
   }, []);
-  const { pages, chapter } = useMemo(() => book ?? buildPages(), [book]);
+  const built = useMemo(() => book ?? buildPages(), [book]);
+  const chapter = built.chapter;
   const isMain = !book;
   const stage = useRef<HTMLDivElement>(null);
   const [dim, setDim] = useState({ w: 0, h: 0, single: false });
+  // Two-page view: with an odd page count the back cover would sit on the right and turning it
+  // leaves a blank page. Add a plain page in the back-cover colour just before it, so the last
+  // spread is "last page | inside of the back cover" and the book closes on the back cover.
+  const pages = useMemo(() => {
+    const p = built.pages;
+    if (dim.single || p.length < 3 || p.length % 2 === 0) return p;
+    const filler: PageDef = { key: "inside-back", render: () => <div className="pg pg-pdf pg-inside-back" /> };
+    return [...p.slice(0, -1), filler, p[p.length - 1]];
+  }, [built, dim.single]);
   const [flipped, setFlipped] = useState(0);
   const [turning, setTurning] = useState<number | null>(null);
   const [closing, setClosing] = useState(false);
@@ -283,7 +293,7 @@ export default function Book({ startGoal, onClose, book, title, pdf, fullscreen 
 
   // leaves: two pages per leaf in spread view, one in single view
   const leaves = useMemo(() => {
-    if (dim.single) return pages.map((p, i) => ({ front: i, back: -1 }));
+    if (dim.single) return pages.map((_, i) => ({ front: i, back: -1 }));
     const out: { front: number; back: number }[] = [];
     for (let i = 0; i < pages.length; i += 2) out.push({ front: i, back: i + 1 < pages.length ? i + 1 : -1 });
     return out;
@@ -366,7 +376,10 @@ export default function Book({ startGoal, onClose, book, title, pdf, fullscreen 
     start.current = null;
     if (!s) return;
     const dx = e.clientX - s.x;
-    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(e.clientY - s.y)) (dx < 0 ? next : prev)();
+    const dy = e.clientY - s.y;
+    // sideways swipe, or (on phones) an up/down scroll gesture, turns the page
+    if (Math.abs(dx) > 45 && Math.abs(dx) >= Math.abs(dy)) (dx < 0 ? next : prev)();
+    else if (dim.single && Math.abs(dy) > 45) (dy < 0 ? next : prev)();
   };
 
   // visible page numbers (for counter + chapter highlight)
@@ -473,7 +486,7 @@ export default function Book({ startGoal, onClose, book, title, pdf, fullscreen 
 export function Foot({ no, label }: { no: number; label: string }) {
   return (
     <div className="pg-foot">
-      <Image className="pf-logo" src="/img/sriher-emblem-hd.png" alt="Sri Ramachandra Institute of Higher Education and Research emblem" width={300} height={176} />
+      <Image className="pf-logo" src="/img/sriher-emblem-hd.webp" alt="Sri Ramachandra Institute of Higher Education and Research emblem" width={300} height={176} />
       <span className="pf-line" />
       <span className="pf-txt">{label}</span>
       <span className="pf-no">{no}</span>

@@ -309,8 +309,8 @@ img { max-width: 100%; height: auto; }
 /* ───────── Footer ───────── */
 .footer { background: var(--navy-900); color: rgba(255,255,255,.75); margin-top: clamp(3rem, 7vw, 5rem); position: relative; clip-path: polygon(0 28px, 50% 0, 100% 28px, 100% 100%, 0 100%); padding-top: 28px; }
 .footer .grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; padding: 3.5rem 0 2.5rem; }
-.footer h4 { color: #fff; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 800; margin-bottom: 1rem; }
-.footer h4::after { content: ""; display: inline-block; width: 14px; height: 2px; margin-left: .5em; vertical-align: middle; background: var(--coral); }
+.footer .ft-h { color: #fff; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 800; margin: 0 0 1rem; }
+.footer .ft-h::after { content: ""; display: inline-block; width: 14px; height: 2px; margin-left: .5em; vertical-align: middle; background: var(--coral); }
 .footer a { display: block; padding: .3rem 0; font-size: .92rem; transition: color .2s, transform .3s var(--ease); }
 .footer a:hover { color: #fff; transform: translateX(3px); }
 .footer .base { border-top: 1px solid rgba(255,255,255,.1); padding: 1.25rem 0; font-size: .8rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
@@ -423,8 +423,8 @@ img { max-width: 100%; height: auto; }
 .pg-cover .ov { position: absolute; inset: 0; background: linear-gradient(160deg, rgba(16,92,142,.85), rgba(8,31,51,.95) 60%, rgba(191,34,40,.75)); }
 .pg-cover .in { position: relative; z-index: 2; height: 100%; display: flex; flex-direction: column; padding: 9% 9%; }
 .pg-cover .logo { background: #fff; border-radius: 10px; padding: 6px 10px; width: fit-content; }
-.pg-cover h1 { margin-top: auto; font-size: 2.6em; font-weight: 800; letter-spacing: -0.04em; line-height: 1; }
-.pg-cover h1 em { font-style: normal; color: var(--sun); }
+.pg-cover .cv-h { margin-top: auto; font-size: 2.6em; font-weight: 800; letter-spacing: -0.04em; line-height: 1; }
+.pg-cover .cv-h em { font-style: normal; color: var(--sun); }
 .pg-cover p { margin-top: .8em; font-size: .9em; opacity: .85; }
 .pg-cover .icons { display: flex; gap: .35em; margin-top: 1.2em; }
 .pg-cover .icons img { border-radius: 5px; }
@@ -727,8 +727,8 @@ a.hdr-tag:hover { opacity: 1; }
 .pg-cover .cv-body { flex: 1; display: flex; flex-direction: column; padding: 7% 9% 8%; }
 .pg-cover .cv-logo { width: 72%; height: auto; }
 .pg-cover .cv-kicker { margin-top: auto; font-size: .62em; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: var(--red); }
-.pg-cover h1 { margin-top: .25em; font-size: 3em; font-weight: 800; letter-spacing: -0.05em; line-height: .92; color: var(--navy-900); }
-.pg-cover h1 em { font-style: normal; color: var(--navy); }
+.pg-cover .cv-h { margin-top: .25em; font-size: 3em; font-weight: 800; letter-spacing: -0.05em; line-height: .92; color: var(--navy-900); }
+.pg-cover .cv-h em { font-style: normal; color: var(--navy); }
 .pg-cover p { margin-top: .7em; font-size: .78em; color: var(--muted); opacity: 1; }
 .pg-cover .cv-goals { display: flex; gap: .35em; margin-top: 1.1em; padding-top: 1em; border-top: 1px solid var(--line); }
 .pg-cover .cv-goals img { border-radius: 5px; display: block; }
@@ -740,7 +740,7 @@ a.hdr-tag:hover { opacity: 1; }
 .pg.pg-cover::after { display: none; }
 .pg-cover .cv-photo { flex-basis: 46%; }
 .pg-cover .cv-body { padding: 6% 9% 6%; min-height: 0; }
-.pg-cover h1 { font-size: 2.6em; }
+.pg-cover .cv-h { font-size: 2.6em; }
 .pg-cover .cv-goals img { width: 26px; height: 26px; }
 .pg.pg-div { padding-bottom: 0; } .pg.pg-div::after { border-color: rgba(255,255,255,.25); }
 .pg-cover .cv-year { line-height: 1; white-space: nowrap; padding: .55em 1em; font-size: .62em; letter-spacing: .1em; border-radius: 999px; text-align: center; }
@@ -948,7 +948,7 @@ body:has(.print-book) main { padding: 0; }
 /* cover: kicker sits right under logo, icons go to bottom */
 .pg-cover .cv-kicker { margin-top: 1.1em; }
 .pg-cover .cv-goals { margin-top: auto; }
-.pg-cover h1 { font-size: 2.3em; white-space: nowrap; }
+.pg-cover .cv-h { font-size: 2.3em; white-space: nowrap; }
 .pg p.mid { font-size: .62em; line-height: 1.5; }
 .pg p.long { font-size: .57em; line-height: 1.45; }
 /* ───── Mobile drawer v2: full sheet under header, compact, CTA pinned ───── */
@@ -1438,7 +1438,6 @@ body:has(.drawer.open) { overflow: hidden; }
 .splash-t b { color: #c5192d; }
 .splash-mark.small { width: 86px; height: 86px; }
 .splash-mark.small img { width: 56px; }
-.route-load { min-height: 60vh; display: grid; place-items: center; }
 @keyframes splashSpin { to { transform: rotate(360deg); } }
 @keyframes splashPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(.9); } }
 @media (prefers-reduced-motion: reduce) { .splash-ring, .splash-mark img { animation-duration: 3s; } }
@@ -1568,3 +1567,10 @@ body:has(.bk-overlay) .book-fab, body:has(.bk-overlay) .tip { display: none !imp
   .hero .chips img { width: 100% !important; height: 100% !important; }
   .hero::after { background: linear-gradient(180deg, rgba(6,22,38,.55) 0%, rgba(6,22,38,.62) 40%, rgba(6,22,38,.82) 100%) !important; backdrop-filter: blur(2.5px); -webkit-backdrop-filter: blur(2.5px); }
 }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+/* contrast: goal-coloured text darkened so light goal colours (SDG 6 blue, SDG 9 orange) stay readable (WCAG AA) */
+.gcard .more { color: color-mix(in srgb, var(--g) 52%, #0b1f33); }
+.gcar-pills button { color: color-mix(in srgb, var(--g) 40%, #0b1f33); }
+.gcar-pills button.on { background: color-mix(in srgb, var(--g) 56%, #0b1f33); border-color: color-mix(in srgb, var(--g) 56%, #0b1f33); color: #fff; }
+.bk-face .pg.pg-pdf.pg-inside-back, .pg.pg-inside-back { background: #091f33 !important; padding: 0 !important; }
+.bk-face .pg.pg-pdf.pg-inside-back:not(.pg-cover):not(.pg-div):not(.pg-back):not(.x) { background: #091f33 !important; background-color: #091f33 !important; }

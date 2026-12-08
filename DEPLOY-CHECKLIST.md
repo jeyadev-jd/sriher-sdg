@@ -198,6 +198,7 @@ Skip for GitHub Pages, Amplify, Azure, Netlify and Cloudflare: they build by the
 ## Part 7 — Later updates
 
 1. Edit content (`README.md` section 5: `src/data/content.json`, `site.ts`, `stories.json`).
+   - **New or replaced photos** in `public/img/photos/`: run `python3 scripts/img-variants.py` (needs Python with Pillow: `pip install pillow`) and commit the files it writes in `public/img/sz/`. These are the smaller copies phones download; without them the new photo shows as a broken image.
 2. GitHub Pages / Amplify / Azure / Netlify / Cloudflare: push to `main`; it rebuilds in about 3 minutes.
 3. Own server, S3, IIS, Firebase: repeat Part 2 with the **same** `SITE_URL`, upload again (S3: also invalidate CloudFront).
 4. Run Part 4 quickly after each update.

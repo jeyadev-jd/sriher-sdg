@@ -26,7 +26,6 @@ export const openBook = (goal?: number) => window.dispatchEvent(new CustomEvent(
 export default function Header() {
   const path = usePathname();
   const [solid, setSolid] = useState(false);
-  const [hide, setHide] = useState(false);
   const [open, setOpen] = useState(false);
   const [mega, setMega] = useState(false);
   const [moreOpen, setMoreOpen] = useState(false);
@@ -51,16 +50,12 @@ export default function Header() {
   }, [moreOpen]);
 
   useEffect(() => {
-    let last = window.scrollY;
     let raf = 0;
     const onScroll = () => {
       cancelAnimationFrame(raf);
       raf = requestAnimationFrame(() => {
         const y = window.scrollY;
         setSolid(y > 40);
-        if (y > 400 && y > last + 4) setHide(true);
-        if (y < last - 4) setHide(false);
-        last = y;
         const max = document.documentElement.scrollHeight - window.innerHeight;
         if (bar.current) bar.current.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
       });
@@ -82,7 +77,7 @@ export default function Header() {
         <div className="wrap hdr-bar">
           <div className="hdr-brand">
             <a href="https://sriramachandra.edu/" aria-label="Sri Ramachandra main website">
-            <Image src={onDark ? "/img/sriher-logo-hd-white.png" : "/img/sriher-logo-hd.png"} alt="Sri Ramachandra Institute of Higher Education and Research" width={1582} height={181} priority />
+            <Image src={onDark ? "/img/sriher-logo-hd-white.webp" : "/img/sriher-logo-hd.webp"} alt="Sri Ramachandra Institute of Higher Education and Research" width={1582} height={181} priority />
             </a>
             <Link href="/" className="hdr-tag" aria-label="SDG Impact home">SDG<br />Impact</Link>
           </div>

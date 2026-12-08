@@ -78,7 +78,7 @@ export function websiteLd() {
       {
         "@type": "WebSite", "@id": `${BASE}/#site`, url: BASE, name: "SRIHER SDG Impact",
         description: `How ${ORG} works on SDG 3, 4, 5, 6, 9, 13 and 17, verified activity and evidence for ${site.period}.`,
-        publisher: { "@id": `${MAIN}/#org` }, inLanguage: "en-IN",
+        publisher: { "@id": `${MAIN}/#org` }, inLanguage: "en",
         // site search box in Google results: the evidence page filters by query
         potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: `${BASE}/evidence?q={search_term_string}` }, "query-input": "required name=search_term_string" },
         about: goals.map((g) => ({ "@type": "Thing", name: `SDG ${g.n}: ${g.name}` })),
@@ -111,7 +111,7 @@ export function goalLd(g: Goal) {
     "@graph": [
       {
         "@type": "WebPage", "@id": url, url, name: `SDG ${g.n}: ${g.name} at SRIHER`,
-        description: g.intro, inLanguage: "en-IN", isPartOf: { "@id": `${BASE}/#site` },
+        description: g.intro, inLanguage: "en", isPartOf: { "@id": `${BASE}/#site` },
         about: { "@type": "Thing", name: `Sustainable Development Goal ${g.n}: ${g.name}`, description: tagline[g.n] },
         keywords: goalKeywords(g.n).join(", "), temporalCoverage: "2025-07/2026-06",
         publisher: { "@id": `${MAIN}/#org` },
@@ -132,7 +132,7 @@ export function pageLd(o: { path: string; name: string; description: string; typ
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": o.type ?? "WebPage", "@id": url, url, name: o.name, description: o.description, inLanguage: "en-IN",
+        "@type": o.type ?? "WebPage", "@id": url, url, name: o.name, description: o.description, inLanguage: "en",
         isPartOf: { "@id": `${BASE}/#site` }, publisher: { "@id": `${MAIN}/#org` }, temporalCoverage: "2025-07/2026-06",
         about: goals.map((g) => ({ "@type": "Thing", name: `SDG ${g.n}: ${g.name}` })),
         ...(o.items ? { mainEntity: { "@type": "ItemList", numberOfItems: o.items.length, itemListElement: o.items.map((it, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "CreativeWork", ...it, ...(it.image ? { image: `${BASE}${it.image}` } : {}) } })) } } : {}),
