@@ -1860,3 +1860,8 @@ body:has(.book-dd.on) .tip { display: none !important; }
 .drawer-years a span { font-size: .66rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
 .drawer-years a:first-child { background: color-mix(in srgb, var(--red) 9%, #fff) !important; }
 .drawer-years a:first-child span { color: var(--red); font-weight: 700; }
+/* big screens: wider content and slightly larger type, so 1080p+ monitors and TVs are not a narrow strip */
+@media (min-width: 1600px) { html { font-size: 17px; } .wrap { width: min(1360px, 100% - 4rem); } }
+@media (min-width: 1920px) { html { font-size: 18px; } .wrap { width: min(1500px, 100% - 5rem); } }
+@media (min-width: 2400px) { html { font-size: 20px; } .wrap { width: min(1680px, 100% - 6rem); } }
+@media (min-width: 3200px) { html { font-size: 24px; } .wrap { width: min(2000px, 100% - 8rem); } }
