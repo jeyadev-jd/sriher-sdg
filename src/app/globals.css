@@ -1583,3 +1583,5 @@ body:has(.bk-overlay) .book-fab, body:has(.bk-overlay) .tip { display: none !imp
 .hdr-nav > a[aria-current="page"]::after, .hdr-dd > button.active::after, .hdr.dark .hdr-nav > a[aria-current="page"]::after, .hdr.dark .hdr-dd > button.active::after { background: #ff5a5f !important; }
 .hdr.light .hdr-nav > a[aria-current="page"], .hdr.light .hdr-dd > button.active { color: var(--red) !important; }
 .hdr.light .hdr-nav > a[aria-current="page"]::after, .hdr.light .hdr-dd > button.active::after { background: var(--red) !important; }
+/* goal banners are wide and short: keep the upper part (faces) in frame instead of the middle */
+.ghero .bg img { object-position: center 24%; }
